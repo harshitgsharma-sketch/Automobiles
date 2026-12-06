@@ -34,7 +34,14 @@ Adapted from the Time-Cycles skill of the same name (same browser method; the do
 
 Pick ~15–25 videos per channel: the most-viewed reviews and comparisons, every long-term/ownership video you can, the buying guides, and a spread of old and new so changes in taste show up. Prefer cars still on sale.
 
-For each: `navigate`, run `scripts/transcript_extract.js` (`MODE = 'method'` for reviews/explainers, `'calls'` for buying guides, launches and predictions, `'full'` sliced for Hindi). Batch 3–6 videos per `browser_batch`. Also capture the description (sponsor disclosures, prices quoted).
+For each: `navigate`, run `scripts/transcript_extract.js`. Default `MODE = 'verdict'` (closing lines + English/Hindi problem and verdict words, ~3,000 chars): car reviewers state the verdict in the last 1–2 minutes, so this captures most of the value cheaply. Use `'method'` for explainers, `'calls'` for launches and predictions, `'full'` sliced only when a video is central. Batch 4 videos per `browser_batch`. Also capture the description (sponsor disclosures, prices quoted).
+
+Learned on the first run (2026-12-06):
+- Many Hindi videos get **English auto-translated captions** in the transcript panel; others stay Devanagari. Both read fine.
+- In the English output, drop "no problem / not a problem" lines from the keyword hits: MotorOctane says it constantly, and those lines drown out the real issues.
+- **"Top 5" / ranking videos:** the ranks are spoken ("नंबर थ्री", "number three"). Find the segments with नंबर/number and pull the Latin-script brand names from the next 2–3 segments: `t.match(/नंबर \S+|number \S+|[A-Z][\w-]+( [A-Z0-9][\w-]+)*/g)`.
+- Inventory helper for big channels: define `window.__S = async (handle, queries) => …` that fetches `/@handle/search?query=q`, parses `var ytInitialData = {...};` and walks it for `videoRenderer` (id, publishedTimeText, viewCountText, lengthText, title). Drop Shorts by `lengthText` under 2:00. Eight queries (review, comparison, vs, long term, ownership, which car to buy, top 5, problems) were enough for each channel.
+- Record dates as approximate months from "N months ago" (today minus N).
 
 Record:
 - **Judging framework:** the criteria they always check and how they weigh them (e.g. ride quality over features; safety rating as a gate; resale; service network; running cost per km). One line each.

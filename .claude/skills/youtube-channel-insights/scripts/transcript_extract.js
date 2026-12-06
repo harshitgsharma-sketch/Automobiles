@@ -6,9 +6,10 @@
 // prediction word (sales/share/price forecasts, buy/sell, "by 2030"), plus the closing lines, where creators usually
 // state their view. 'full' returns everything (long videos are big). The filters are English-only: for Hindi or
 // Hinglish transcripts use 'full' and slice, e.g. T.slice(0, 70).
+// 'verdict' (default) = closing lines + verdict/problem keyword hits in English or Hindi; best for car reviews.
 // Adapted from the Time-Cycles skill of the same name (same page logic, automotive keywords).
-const MODE = 'method';
-const CAP = 9000;
+const MODE = 'verdict';
+const CAP = 3400;
 const sleep = ms => new Promise(r => setTimeout(r, ms)); await sleep(3000);
 if (document.body.innerText.includes('Members-only content')) { 'MEMBERS ONLY' } else {
   document.querySelector('#description-inline-expander #expand, tp-yt-paper-button#expand')?.click(); await sleep(700);
@@ -18,6 +19,14 @@ if (document.body.innerText.includes('Members-only content')) { 'MEMBERS ONLY' }
   let body;
   if (!T.length) body = 'NO TRANSCRIPT';
   else if (MODE === 'full') body = T.join(' ');
+  else if (MODE === 'verdict') {
+    // Best mode for car reviews in any language: the closing lines (where the verdict is) plus earlier lines that hit
+    // English or Devanagari-Hinglish verdict/problem words. Keeps ~3,000 chars per video.
+    const kw = /verdict|recommend|worth|value for money|problem|issue|complain|negative|positive|drawback|should buy|don.t buy|avoid|best|worst|प्रॉब्लम|प्रॉब्लम्स|नेगेटिव|पॉजिटिव|कंप्लेंट|इशू|रिकमेंड|वर्थ|वैल्यू फॉर मनी|खरीद|लेनी चाहिए|मत लो|नहीं लेनी|बेस्ट|वर्स्ट|कमी|दिक्कत|परेशानी|ड्रॉबैक|माइनस|प्लस पॉइंट|सर्विस|रिलायबिलिटी|माइलेज/i;
+    const tail = T.slice(-28).join(' ');
+    const hits = T.slice(0, -28).filter(t => kw.test(t)).join(' ');
+    body = 'HITS: ' + hits.slice(0, 1400) + '\nEND: ' + tail.slice(-1800);
+  }
   else if (MODE === 'method') {
     const kw = /verdict|recommend|should (you )?buy|worth|value for money|vfm|pros|cons|plus|minus|problem|issue|complain|ride|handling|steering|suspension|nvh|refinement|gearbox|dct|amt|cvt|torque|power|boot|rear seat|ground clearance|build quality|features|adas|service|maintenance|variant|on.road|ex.showroom|because|reason|the way (i|we)|framework|checklist|compare|versus|\bvs\b|depreciat|resale|ownership|running cost|cost per|mileage|range|efficien|battery|cell|charging|hybrid|\bev\b|electric|ice\b|platform|supplier|margin|ebitda|volume|sales|market share|dispatch|registration|vahan|siada|inventory|discount|price hike|valuation|p\/?e\b|order book|capex|subsid|pli|fame|tariff|duty|emission|safety|ncap|recall|cycle|season|festive|repeat|pattern|indicator|signal|ratio/i;
     const keep = new Set(); T.forEach((t, i) => { if (kw.test(t)) { keep.add(i - 1); keep.add(i); keep.add(i + 1); } });

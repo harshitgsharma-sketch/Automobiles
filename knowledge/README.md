@@ -12,3 +12,15 @@ Rule of thumb: one reviewer's verdict is an opinion; agreement across independen
 
 | Channel | Studied | Videos listed / read | Takeaway |
 |---|---|---|---|
+| [MotorOctane](channels/motoroctane.md) | 2026-12-06 | ~4.3K / 9 | Checklist MAHA comparisons; practicality and value first; pushes paid consultancy |
+| [Biturbo Media](channels/biturbomedia.md) | 2026-12-06 | ~300 / 5 | Reliability and service first; wary of GDI turbos and Tata service |
+| [Autocar India](channels/autocarindia1.md) | 2026-12-06 | ~6.6K / 8 | Magazine road tests and long termers; refinement and dynamics weigh more |
+
+## Cross-channel view (mid-size and compact SUVs, Dec 2026)
+
+- **Agreement:** the Kia Seltos is the safe all-rounder (best value on MotorOctane, Biturbo's pick for most people, Autocar says it builds on a winning formula). The Victoris is dependable but underpowered.
+- **The Tata Sierra splits on ownership, not product:** MotorOctane and Autocar put it at or near the top; Biturbo agrees on the product but discounts Tata service and the NA engine.
+- **Showroom checklist vs 10-year view:** Toyota Hyryder comes last on MotorOctane's feature/score test and first on Biturbo's dependability list. Which channel to trust depends on what you value.
+- **Compact SUVs:** no consensus: Nexon (value, MotorOctane), Venue (all-round, Autocar), Brezza (dependability, Biturbo), Kylaq (fun, Autocar).
+
+Per-model files: [cars/](cars/). Open predictions: [predictions.csv](predictions.csv).
