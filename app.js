@@ -167,12 +167,14 @@ function about() {
     <h2>Update it</h2><p>Edit <code>scripts/build_data.py</code> and run <code>python3 scripts/build_data.py</code>; study a new channel by giving Claude its @handle.</p></section>`;
 }
 
-const routes = { ladder, afford, reviewers, predictions, about };
+const routes = { stories: () => storiesIndex(), ladder, afford, reviewers, predictions, about };
 function route() {
-  const r = (location.hash.slice(1) || 'ladder').split('-')[0];
-  const key = routes[r] ? r : 'ladder';
+  hideTT();
+  const h = location.hash.slice(1) || 'stories';
+  const r = h.split('-')[0];
+  const key = r === 'story' ? 'stories' : routes[r] ? r : (r === 'seg' ? 'ladder' : 'stories');
   document.querySelectorAll('#tabs a').forEach(a => { const on = a.getAttribute('href') === '#' + key; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
-  routes[key]();
+  if (r === 'story') storyPage(h.slice(6)); else routes[key]();
 }
 
 document.addEventListener('click', e => {
@@ -182,8 +184,173 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 window.addEventListener('hashchange', route);
 
-fetch('data/cars.json').then(r => r.json()).then(d => {
-  D = d;
+Promise.all([fetch('data/cars.json').then(r => r.json()), fetch('data/stories.json').then(r => r.json())]).then(([d, st]) => {
+  D = d; ST = st;
   $('#foot').innerHTML = `Data updated ${esc(d.updated)} · Reviewer notes from MotorOctane, Biturbo Media and Autocar India · <a href="https://github.com/harshitgsharma-sketch/Automobiles">Source on GitHub</a>`;
   route();
-}).catch(() => { $('#view').innerHTML = '<div class="card">Could not load data/cars.json.</div>'; });
+}).catch(() => { $('#view').innerHTML = '<div class="card">Could not load the dashboard data.</div>'; });
+
+// ---------- Stories ----------
+let ST = null;
+const tt = (() => { const d = document.createElement('div'); d.className = 'tt'; d.setAttribute('role', 'tooltip'); document.body.appendChild(d); return d; })();
+function showTT(e, html) {
+  tt.innerHTML = html; tt.style.display = 'block';
+  const r = e.target.getBoundingClientRect ? e.target.getBoundingClientRect() : { left: e.clientX, top: e.clientY, width: 0 };
+  const x = (e.clientX ?? r.left + r.width / 2), y = (e.clientY ?? r.top);
+  const w = tt.offsetWidth, h = tt.offsetHeight;
+  tt.style.left = Math.max(8, Math.min(innerWidth - w - 8, x - w / 2)) + 'px';
+  tt.style.top = Math.max(8, y - h - 12) + 'px';
+}
+const hideTT = () => { tt.style.display = 'none'; };
+const NS = 'http://www.w3.org/2000/svg';
+const COLS = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)'];
+const nice = v => { const p = Math.pow(10, Math.floor(Math.log10(v))); const n = v / p; return [1, 1.2, 1.6, 2, 2.4, 3, 4, 5, 6, 8, 10].find(s => s >= n) * p; };
+const tag = (t, flag) => flag === 'fc' ? ' <i>(forecast)</i>' : flag ? ' <i>(approx.)</i>' : '';
+function svgEl(name, attrs, parent) { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; }
+function hover(el, html) {
+  el.setAttribute('tabindex', '0');
+  el.addEventListener('mousemove', e => showTT(e, html));
+  el.addEventListener('mouseleave', hideTT);
+  el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); showTT({ clientX: r.left + r.width / 2, clientY: r.top, target: el }, html); });
+  el.addEventListener('blur', hideTT);
+}
+function axisY(svg, m, W, H, max, unit, steps = 4) {
+  for (let i = 0; i <= steps; i++) {
+    const v = max * i / steps, y = H - m.b - (H - m.t - m.b) * i / steps;
+    svgEl('line', { x1: m.l, x2: W - m.r, y1: y, y2: y, class: 'grid' }, svg);
+    const t = svgEl('text', { x: m.l - 6, y: y + 4, 'text-anchor': 'end' }, svg); t.textContent = (+v.toFixed(2)) + (unit === '%' ? '%' : '');
+  }
+}
+function drawBars(host, c) {
+  const W = host.clientWidth, H = 240, m = { l: 40, r: 8, t: 16, b: 28 };
+  const svg = svgEl('svg', { width: W, height: H, role: 'img', 'aria-label': c.title }); host.appendChild(svg);
+  const max = nice(Math.max(...c.data.map(d => d[1])) * 1.08);
+  axisY(svg, m, W, H, max, c.unit);
+  const band = (W - m.l - m.r) / c.data.length, bw = Math.min(24, band * 0.62);
+  const every = band < 30 ? 2 : 1;
+  c.data.forEach(([x, v, f], i) => {
+    const h = (H - m.t - m.b) * v / max, X = m.l + band * i + (band - bw) / 2, Y = H - m.b - h;
+    const r = Math.min(4, h / 2), fc = f === 'fc';
+    svgEl('path', { d: `M${X},${H - m.b}V${Y + r}q0,-${r} ${r},-${r}h${bw - 2 * r}q${r},0 ${r},${r}V${H - m.b}Z`, class: fc ? 'fcbar' : f ? 'estbar' : 'bar' }, svg);
+    if (i % every === 0 || i === c.data.length - 1) { const t = svgEl('text', { x: X + bw / 2, y: H - m.b + 16, 'text-anchor': 'middle' }, svg); t.textContent = x; }
+    if (i === c.data.length - 1 || (i === c.data.length - 2 && c.data[c.data.length - 1][2] === 'fc') || c.data.length <= 3) { const t = svgEl('text', { x: X + bw / 2, y: Y - 6, 'text-anchor': 'middle', class: 'val' }, svg); t.textContent = v + (c.unit === '%' ? '%' : c.unit); }
+    const hit = svgEl('rect', { x: m.l + band * i, y: m.t, width: band, height: H - m.t - m.b, class: 'hit' }, svg);
+    hover(hit, `<b>${esc(x)}</b>: ${v}${c.unit === '%' ? '%' : ' ' + c.unit}${tag(x, f)}`);
+  });
+}
+function drawLines(host, c) {
+  const W = host.clientWidth, H = 260, m = { l: 40, r: 96, t: 16, b: 28 };
+  const svg = svgEl('svg', { width: W, height: H, role: 'img', 'aria-label': c.title }); host.appendChild(svg);
+  const all = c.series.flatMap(s => s.pts.map(p => p[1]).concat((s.fc || []).map(p => p[1])));
+  const max = nice(Math.max(...all) * 1.05);
+  axisY(svg, m, W, H, max, c.unit);
+  const X = yr => m.l + (W - m.l - m.r) * (yr - c.xmin) / (c.xmax - c.xmin), Y = v => H - m.b - (H - m.t - m.b) * v / max;
+  const span = c.xmax - c.xmin, ppy = (W - m.l - m.r) / span, stepYr = [1, 2, 3, 5, 10, 15].find(s => ppy * s >= 46) || 20;
+  for (let yr = c.xmin; yr <= c.xmax; yr += stepYr) { const t = svgEl('text', { x: X(yr), y: H - m.b + 16, 'text-anchor': 'middle' }, svg); t.textContent = yr; }
+  const lbls = [];
+  c.series.forEach((s, si) => {
+    const col = COLS[si];
+    svgEl('path', { d: s.pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ',' + Y(p[1])).join(''), class: 'ln', style: `stroke:${col}` }, svg);
+    if (s.fc) svgEl('path', { d: s.fc.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ',' + Y(p[1])).join(''), class: 'ln fcln', style: `stroke:${col}` }, svg);
+    s.pts.forEach(p => {
+      const g = svgEl('circle', { cx: X(p[0]), cy: Y(p[1]), r: 4.5, class: p[2] ? 'pt est' : 'pt', style: `${p[2] ? 'stroke' : 'fill'}:${col}` }, svg);
+      const hit = svgEl('circle', { cx: X(p[0]), cy: Y(p[1]), r: 12, class: 'hit' }, svg);
+      hover(hit, `<b>${esc(s.name)}</b>, ${p[0]}: ${p[1]}${c.unit}${tag(0, p[2])}`);
+    });
+    if (s.fc) { const p = s.fc[s.fc.length - 1]; svgEl('circle', { cx: X(p[0]), cy: Y(p[1]), r: 4.5, class: 'pt est', style: `stroke:${col}` }, svg); const hit = svgEl('circle', { cx: X(p[0]), cy: Y(p[1]), r: 12, class: 'hit' }, svg); hover(hit, `<b>${esc(s.name)}</b>, ${p[0]}: ~${p[1]}${c.unit} <i>(scenario)</i>`); }
+    const last = s.fc ? s.fc[s.fc.length - 1] : s.pts[s.pts.length - 1];
+    lbls.push({ y: Y(last[1]), x: X(last[0]), text: `${s.name} ${last[1]}${c.unit}` });
+  });
+  lbls.sort((a, b) => a.y - b.y); for (let i = 1; i < lbls.length; i++) if (lbls[i].y - lbls[i - 1].y < 14) lbls[i].y = lbls[i - 1].y + 14;
+  lbls.forEach(l => { const t = svgEl('text', { x: l.x + 8, y: l.y + 4, class: 'dl' }, svg); t.textContent = l.text; });
+}
+function drawStack(host, c) {
+  const W = host.clientWidth, rowH = 30, gap = 14, m = { l: Math.min(96, W * 0.26), r: 4, t: 4 };
+  const H = m.t + c.rows.length * (rowH + gap);
+  const svg = svgEl('svg', { width: W, height: H, role: 'img', 'aria-label': c.title }); host.appendChild(svg);
+  const iw = W - m.l - m.r;
+  c.rows.forEach(([lab, vals, f], ri) => {
+    const y = m.t + ri * (rowH + gap), tot = vals.reduce((a, b) => a + b, 0);
+    const t = svgEl('text', { x: 0, y: y + rowH / 2 + 4 }, svg); t.textContent = lab + (f === 'fc' ? ' *' : f ? ' ≈' : '');
+    let x = m.l;
+    vals.forEach((v, i) => {
+      if (!v) return;
+      const w = iw * v / tot, ww = Math.max(0, w - 2);
+      svgEl('rect', { x, y, width: ww, height: rowH, rx: 3, style: `fill:${COLS[i]}`, class: f === 'fc' ? 'fcseg' : '' }, svg);
+      if (ww > 34) { const tx = svgEl('text', { x: x + ww / 2, y: y + rowH / 2 + 4, 'text-anchor': 'middle', class: (i >= 3 || f === 'fc') ? 'inl ondk' : 'inl' }, svg); tx.textContent = Math.round(v) + '%'; }
+      const hit = svgEl('rect', { x, y, width: Math.max(ww, 6), height: rowH, class: 'hit' }, svg);
+      hover(hit, `<b>${esc(lab)}</b> · ${esc(c.keys[i])}: ${v}%${tag(0, f)}`);
+      x += w;
+    });
+  });
+}
+function drawPairs(host, c) {
+  const W = host.clientWidth, H = 240, m = { l: 40, r: 8, t: 18, b: 28 };
+  const svg = svgEl('svg', { width: W, height: H, role: 'img', 'aria-label': c.title }); host.appendChild(svg);
+  const max = nice(Math.max(...c.rows.flatMap(r => r[1])) * 1.1);
+  axisY(svg, m, W, H, max, c.unit);
+  const band = (W - m.l - m.r) / c.rows.length, bw = Math.min(24, band / 4);
+  c.rows.forEach(([lab, vals, f], i) => {
+    const cx = m.l + band * i + band / 2;
+    vals.forEach((v, k) => {
+      const h = (H - m.t - m.b) * v / max, X = cx - bw - 1 + k * (bw + 2), Y = H - m.b - h, r = 4;
+      svgEl('path', { d: `M${X},${H - m.b}V${Y + r}q0,-${r} ${r},-${r}h${bw - 2 * r}q${r},0 ${r},${r}V${H - m.b}Z`, style: f === 'fc' ? `fill:var(--surface);stroke:${COLS[k]};stroke-width:2` : `fill:${COLS[k]}` }, svg);
+      const t = svgEl('text', { x: X + bw / 2, y: Y - 6, 'text-anchor': 'middle', class: 'val' }, svg); t.textContent = v + c.unit;
+      const hit = svgEl('rect', { x: X - 3, y: m.t, width: bw + 6, height: H - m.t - m.b, class: 'hit' }, svg);
+      hover(hit, `<b>${esc(lab)}</b> · ${esc(c.keys[k])}: ${v} ${c.unit}${tag(0, f)}`);
+    });
+    const t = svgEl('text', { x: cx, y: H - m.b + 16, 'text-anchor': 'middle' }, svg); t.textContent = lab + (f === 'fc' ? ' (forecast)' : '');
+  });
+}
+function chartLegend(c) {
+  const keys = c.type === 'lines' ? c.series.map(s => s.name) : c.keys || [];
+  if (keys.length < 2) return '';
+  return `<div class="clegend">${keys.map((k, i) => `<span><i class="sw" style="background:${COLS[i]}"></i>${esc(k)}</span>`).join('')}</div>`;
+}
+function chartTable(c) {
+  const fl = f => f === 'fc' ? 'forecast' : f ? 'approx.' : '';
+  let rows;
+  if (c.type === 'bars') rows = `<tr><th>Period</th><th>Value</th><th></th></tr>` + c.data.map(d => `<tr><td>${esc(d[0])}</td><td>${d[1]}${c.unit === '%' ? '%' : ' ' + c.unit}</td><td>${fl(d[2])}</td></tr>`).join('');
+  else if (c.type === 'lines') rows = `<tr><th>Series</th><th>Year</th><th>Value</th><th></th></tr>` + c.series.flatMap(s => s.pts.map(p => `<tr><td>${esc(s.name)}</td><td>${p[0]}</td><td>${p[1]}${c.unit}</td><td>${fl(p[2])}</td></tr>`).concat(s.fc ? [`<tr><td>${esc(s.name)}</td><td>${s.fc[s.fc.length - 1][0]}</td><td>~${s.fc[s.fc.length - 1][1]}${c.unit}</td><td>scenario</td></tr>`] : [])).join('');
+  else rows = `<tr><th></th>${c.keys.map(k => `<th>${esc(k)}</th>`).join('')}<th></th></tr>` + c.rows.map(r => `<tr><td>${esc(r[0])}</td>${r[1].map(v => `<td>${v}</td>`).join('')}<td>${fl(r[2])}</td></tr>`).join('');
+  return `<details class="dt"><summary>Show data table</summary><div class="tw"><table>${rows}</table></div></details>`;
+}
+const DRAW = { bars: drawBars, lines: drawLines, stack: drawStack, pairs: drawPairs };
+function renderCharts() { document.querySelectorAll('[data-chart]').forEach(h => { const s = ST.stories.find(x => x.id === h.dataset.chart); h.innerHTML = ''; DRAW[s.chart.type](h, s.chart); }); }
+let rzT; window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { if (document.querySelector('[data-chart]')) renderCharts(); }, 150); });
+
+function storiesIndex() {
+  $('#view').innerHTML = `<section class="intro"><h2>How India's car market got here, and where it is going</h2>
+    <p>Six stories, each covering about 25 years of history (2000–2026) and an outlook to the early 2030s with three scenarios. Numbers come from SIAM, FADA and industry reports and are linked in each story; approximate figures are marked.</p></section>
+    <div class="stgrid">${ST.stories.map((s, i) => `<a class="card stc" href="#story-${s.id}"><div class="count">Story ${i + 1}</div><h2>${esc(s.title)}</h2>
+      <div class="big2">${esc(s.hero[0][0])}</div><div class="count">${esc(s.hero[0][1])}</div><p class="blurb">${esc(s.deck)}</p><span class="more">Read the story →</span></a>`).join('')}</div>`;
+}
+function storyPage(id) {
+  const i = ST.stories.findIndex(s => s.id === id); if (i < 0) return storiesIndex();
+  const s = ST.stories[i], prev = ST.stories[i - 1], next = ST.stories[i + 1];
+  const est = s.chart.type === 'lines' ? s.chart.series.some(x => x.pts.some(p => p[2])) : (s.chart.data || s.chart.rows).some(r => r[2] === 1);
+  const segName = id => (D.segments.find(x => x.id === id) || {}).name || id;
+  $('#view').innerHTML = `<a class="back" href="#stories">← All stories</a>
+    <div class="count" style="margin-top:8px">Story ${i + 1} of ${ST.stories.length}</div>
+    <h2 class="sth">${esc(s.title)}</h2><p class="deck">${esc(s.deck)}</p>
+    <div class="kpis k3">${s.hero.map(h => `<div class="card kpi"><div class="v">${esc(h[0])}</div><div class="l">${esc(h[1])}</div></div>`).join('')}</div>
+    <section class="card"><h2>${esc(s.chart.title)}</h2>
+      <p class="hint">${est ? 'Lighter or hollow marks are approximate. ' : ''}${JSON.stringify(s.chart).includes('"fc"') ? 'Outlined or dashed marks are forecasts or scenarios. ' : ''}Hover or tab to a mark for its value.</p>
+      ${chartLegend(s.chart)}<div class="chart" data-chart="${s.id}"></div>${chartTable(s.chart)}</section>
+    <div class="g2 mt"><section class="card"><h3 class="h3t">Then · 2000s</h3><p>${esc(s.then)}</p><h3 class="h3t">Now · 2026</h3><p>${esc(s.now)}</p></section>
+      <section class="card"><h3 class="h3t">Timeline</h3><ol class="tl">${s.timeline.map(t => `<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></section></div>
+    <section class="card mt"><h3 class="h3t">Next 5–10 years</h3><p>${esc(s.next)}</p>
+      <div class="scn">${s.scenarios.map((sc, k) => `<div class="sc ${k === 1 ? 'base' : ''}"><div class="count">${esc(sc[0])}</div><div class="scv">${esc(sc[1])}</div><div class="blurb">${esc(sc[2])}</div></div>`).join('')}</div>
+      <h3 class="h3t">Signals to watch</h3><ul class="watch">${s.watch.map(w => `<li>${esc(w)}</li>`).join('')}</ul></section>
+    <section class="card mt"><h3 class="h3t">On the ladder today</h3><p class="blurb">${esc(s.links.text)}</p><div class="chips">${s.links.segs.map(g => `<button class="btn" data-goseg="${g}">${esc(segName(g))} →</button>`).join('')}</div>
+      <h3 class="h3t">Sources</h3><ul class="src">${s.sources.map(x => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul></section>
+    <nav class="pn" aria-label="More stories">${prev ? `<a href="#story-${prev.id}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#story-${next.id}">${esc(next.title)} →</a>` : ''}</nav>`;
+  renderCharts();
+  window.scrollTo(0, 0);
+}
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-goseg]');
+  if (!g) return;
+  location.hash = 'ladder';
+  setTimeout(() => document.getElementById('seg-' + g.dataset.goseg)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+});
