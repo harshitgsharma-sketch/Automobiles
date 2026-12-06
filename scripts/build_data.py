@@ -1,0 +1,236 @@
+"""Build data/cars.json for the dashboard.
+
+Source of truth for the segment ladder. Prices are approximate starting ex-showroom prices in
+lakh rupees, December 2026. p="l" = seen in a 2026 listing or review during research;
+p="e" = estimate (no current listing found); treat as indicative only.
+Reviewer verdicts mirror knowledge/cars/*.md and knowledge/channels/*.md.
+Run: python3 scripts/build_data.py
+"""
+import json, pathlib, datetime
+
+CH = {
+ "MO": {"name": "MotorOctane", "handle": "motoroctane", "file": "knowledge/channels/motoroctane.md",
+        "style": "Hinglish checklist 'MAHA comparisons' scoring 70+ tests; practicality and value first.",
+        "weighs": ["Value for money", "Rear-seat space for three", "Ease of entry for elderly", "Features", "Boot (CNG tanks)"],
+        "bias": "Every long video ends with a pitch for its paid car-consultancy calls; car-loan link in descriptions. Rarely negative.",
+        "subs": "5.31M", "videos": "~4.3K", "read": 9},
+ "BT": {"name": "Biturbo Media", "handle": "Biturbomedia", "file": "knowledge/channels/biturbomedia.md",
+        "style": "Hindi 'decode' and 'I ranked' videos; ten-year ownership view.",
+        "weighs": ["Engine reliability", "Service quality (Toyota > Honda > Hyundai ≈ Maruti > Renault ≈ Skoda > Tata)", "Avoids GDI turbo-petrols long term", "Running cost vs income"],
+        "bias": "Strong reliability prior marks Tata and Skoda-VW down whatever the car. Sells a course; one ad for global investing, one for bonds.",
+        "subs": "738K", "videos": "~300", "read": 7},
+ "AC": {"name": "Autocar India", "handle": "autocarindia1", "file": "knowledge/channels/autocarindia1.md",
+        "style": "English magazine road tests, group tests and long-term fleet.",
+        "weighs": ["Refinement and NVH", "Driving dynamics", "Cabin quality", "Real fuel economy (long termers)"],
+        "bias": "First drives come from manufacturer events, often before prices; verdicts hedge on introductory pricing.",
+        "subs": "2.56M", "videos": "~6.6K", "read": 10},
+}
+
+def V(ch, vid, date, verdict, pros="", cons=""):
+    return {"ch": ch, "vid": vid, "date": date, "v": verdict, "pros": pros, "cons": cons}
+
+# (id, name, segment, from_lakh, price_quality, fuels, verdicts, note)
+M = []
+def m(id, name, seg, frm, p, fuels, verdicts=(), note=""):
+    M.append({"id": id, "name": name, "seg": seg, "from": frm, "p": p, "fuels": fuels, "verdicts": list(verdicts), "note": note})
+
+# 1 Entry hatchbacks
+m("spresso","Maruti S-Presso","entry",3.50,"l",["Petrol","CNG"])
+m("altok10","Maruti Alto K10","entry",3.70,"l",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#1 most dependable small car for 10 years","ultimate small car, tough plastics","")])
+m("kwid","Renault Kwid","entry",4.30,"l",["Petrol"],[V("BT","1TVJcf1ewfk","2026-06","Left out: weaker long-term reputation","","long-term reputation")])
+m("tiago","Tata Tiago","entry",4.57,"l",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#3 most dependable small car","engine has no major complaints","")])
+m("celerio","Maruti Celerio","entry",4.70,"l",["Petrol","CNG"])
+m("wagonr","Maruti Wagon R","entry",4.99,"e",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#2 most dependable small car","solid fundamentals","")],"Among the top three sellers of 2026 (Focus2move YTD Oct).")
+# 2 Premium / B-segment hatchbacks
+m("citroenc3","Citroën C3","hatch",5.0,"e",["Petrol"])
+m("grandi10","Hyundai Grand i10 Nios","hatch",5.5,"e",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#2 dependable hatchback","Hyundai service rated above Maruti","")])
+m("swift","Maruti Swift","hatch",5.79,"e",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#1 dependable hatchback","Maruti predictability","body strength a touch behind i10"),V("BT","NCjp0b-TYO8","2026-11","Pick for ₹50–75k monthly income (base variant)","bigger than most hatchbacks, entry-level running cost, fun","")])
+m("baleno","Maruti Baleno (2026 facelift)","hatch",5.99,"l",["Petrol","CNG"],[V("AC","O384UwOzkNs","2026-10","The go-to premium hatchback; update makes it sweeter","space, comfort, features, safety kit, Maruti peace of mind","3-cylinder lacks some pep; AMT not smooth"),V("BT","NCjp0b-TYO8","2026-11","Pick for ₹75k–1L monthly income (Delta)","big yet very frugal","")],"Top-5 seller in 2026.")
+m("i20","Hyundai i20","hatch",6.0,"l",["Petrol"])
+m("altroz","Tata Altroz","hatch",6.30,"l",["Petrol","Diesel","CNG"])
+m("glanza","Toyota Glanza","hatch",6.73,"l",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#1 dependable B2 hatchback","Toyota service quality (best in India)","")])
+# 3 Compact sedans
+m("aura","Hyundai Aura","sedan4m",5.98,"l",["Petrol","CNG"])
+m("dzire","Maruti Dzire","sedan4m",6.30,"e",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#2 compact sedan, 'one of the best picks'","Maruti did a very good job on the new Dzire","")],"India's best-selling car of 2026 so far (Autopunditz, Jan–Sep dispatches).")
+m("amaze","Honda Amaze","sedan4m",7.0,"e",["Petrol"],[V("BT","1TVJcf1ewfk","2026-06","#1 compact sedan for the long term","CVT reliable long term, Honda service",""),V("BT","NCjp0b-TYO8","2026-11","Pick for ₹1–1.5L monthly income (VX)","refined NA engine, low surprises","bouncy at highway speed, ~12 km/l city")])
+# 4 Micro SUVs and crossovers
+m("punch","Tata Punch","micro",5.59,"l",["Petrol","CNG"],[],"Second best-selling car of 2026 YTD (Focus2move).")
+m("magnite","Nissan Magnite","micro",5.6,"e",["Petrol","CNG"])
+m("exter","Hyundai Exter","micro",5.64,"l",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#3 dependable small car","Hyundai service","")])
+m("kiger","Renault Kiger","micro",5.8,"e",["Petrol"])
+m("taisor","Toyota Taisor","micro",7.2,"e",["Petrol","CNG"])
+m("fronx","Maruti Fronx","micro",7.51,"l",["Petrol","CNG"])
+# 5 Sub-4m compact SUVs
+m("kylaq","Skoda Kylaq","csuv",7.9,"e",["Petrol"],[V("AC","eHhFbfwYADo","2026-03","Most fun compact SUV to drive","sharp handling, engine-gearbox, price","tight for three at the back, no ADAS"),V("BT","1TVJcf1ewfk","2026-06","#3 dependable compact SUV despite GDI","","GDI engine long-term risk")])
+m("venue","Hyundai Venue (new)","csuv",7.94,"l",["Petrol","Diesel"],[V("AC","eHhFbfwYADo","2026-03","Pick of the compact SUVs","does everything well, rear room now on par, tech","pricier"),V("MO","6Gre7JVfCdA","2026-06","A good proposition","","")])
+m("sonet","Kia Sonet","csuv",7.99,"l",["Petrol","Diesel"])
+m("nexon","Tata Nexon","csuv",8.15,"l",["Petrol","Diesel","CNG"],[V("MO","6Gre7JVfCdA","2026-06","Best value for money in the class","value, three-abreast rear","tall to step into")])
+m("brezza","Maruti Brezza","csuv",8.19,"l",["Petrol","CNG"],[V("BT","1TVJcf1ewfk","2026-06","#1 most dependable compact SUV","reliable engine, Maruti service",""),V("MO","6Gre7JVfCdA","2026-06","Doesn't stand out now; wait for the update","","CNG tank eats the boot"),V("BT","NCjp0b-TYO8","2026-11","Pick for ₹1–1.5L income (ZXi CNG)","18–20 km/kg, low service cost","")])
+m("xuv3xo","Mahindra XUV 3XO","csuv",8.49,"l",["Petrol","Diesel","CNG"],[V("AC","eHhFbfwYADo","2026-03","Well-rounded package","best performance, ride and handling, roomy, tough","dated interior, no ventilated seats"),V("MO","6Gre7JVfCdA","2026-06","RevX A variant is good value","wide, easy to get in","")])
+m("syros","Kia Syros","csuv",8.7,"e",["Petrol","Diesel"],[V("AC","eHhFbfwYADo","2026-03","Roomiest, best cabin","space, quality, rear ventilation","expensive, polarising looks"),V("MO","6Gre7JVfCdA","2026-06","A very good choice","","")])
+# 6 Mid-size sedans
+m("slavia","Skoda Slavia","sedan",10.0,"l",["Petrol"],[V("BT","1TVJcf1ewfk","2026-06","Skipped for long-term ownership","","GDI turbo engines"),V("MO","CV0NbEyvIEw","2026-10","#4 in top 5 under ₹20L (with Virtus)","","")])
+m("virtus","Volkswagen Virtus","sedan",10.71,"l",["Petrol"],[V("BT","1TVJcf1ewfk","2026-06","Skipped for long-term ownership","","GDI turbo engines")])
+m("verna","Hyundai Verna","sedan",10.99,"l",["Petrol"],[V("BT","1TVJcf1ewfk","2026-06","Recommended for the long term","reliable NA engine","")])
+m("city","Honda City (2026 facelift)","sedan",12.0,"l",["Petrol","Hybrid"],[V("MO","n_aPq-yxyVM","2026-10","#1 in top 5 under ₹15L","","" ),V("BT","1TVJcf1ewfk","2026-06","Recommended for the long term","reliable NA engine, Honda service","")])
+# 7 Mid-size SUVs
+m("duster","Renault Duster (new)","msuv",9.86,"l",["Petrol","Hybrid"],[V("MO","MqouZVi_Osg","2026-10","#2 on total score of 8","",""),V("BT","uvef6HRk2MQ","2026-04","Not a Creta killer, but something bigger","dynamics, butch design, manual on top variant","rear seat slightly tight"),V("BT","NCjp0b-TYO8","2026-11","Pick for ₹1.5–2L income (1.3 turbo)","","turbo less predictable long term")])
+m("curvv","Tata Curvv","msuv",10.0,"e",["Petrol","Diesel"])
+m("victoris","Maruti Victoris","msuv",10.5,"l",["Petrol","CNG","Hybrid"],[V("AC","7FIvX3Jgnig","2025-12","A sensible Grand Vitara in a new suit","price, efficiency, features, 5-star safety","weak engine, carried-over switchgear"),V("AC","mXidGHkxeZc","2026-05","Long term: dependable, fuss-free","comfort, ride","underpowered; 13.7 km/l highway, 8.9 city; fuel gauge failed"),V("BT","1TVJcf1ewfk","2026-06","#3 most dependable C-SUV","cabin better than Grand Vitara","")])
+m("creta","Hyundai Creta","msuv",10.79,"l",["Petrol","Diesel"],[V("AC","-zxqBNRZrsI","2026-04","Loses narrowly to the Sierra","better to drive, N Line manual","less space and presence"),V("AC","SdOEiO6PKAs","2025-12","Long term: trouble-free, 'continues to rule'","comfort, 10–11 km/l","small UX annoyances"),V("MO","CV0NbEyvIEw","2026-10","#5 under ₹20L (used to top the list)","","ageing vs new rivals")])
+m("seltos","Kia Seltos (2nd gen)","msuv",10.79,"l",["Petrol","Diesel"],[V("MO","MqouZVi_Osg","2026-10","Best value of 8 mid-size SUVs","value, interior quality",""),V("BT","iAzdfstdxs8","2026-06","Makes the most sense for most people","top-scoring engines, all-round",""),V("AC","dwlskRKYd18","2026-01","Builds on a winning formula","much better ride, bigger, well-tuned ADAS","not revolutionary; lost HUD and purifier")])
+m("grandvitara","Maruti Grand Vitara","msuv",10.8,"e",["Petrol","CNG","Hybrid"],[],"The only top-25 seller with lower sales than last year (Focus2move, YTD Oct 2026).")
+m("hyryder","Toyota Hyryder","msuv",10.9,"e",["Petrol","CNG","Hybrid"],[V("BT","1TVJcf1ewfk","2026-06","#1 most dependable C-SUV","Toyota service, proven hybrid","not for fast driving"),V("MO","MqouZVi_Osg","2026-10","Last of 8 on total score","","")])
+m("kushaq","Skoda Kushaq","msuv",10.6,"e",["Petrol"])
+m("taigun","Volkswagen Taigun","msuv",10.6,"e",["Petrol"])
+m("sierra","Tata Sierra","msuv",11.49,"l",["Petrol","Diesel"],[V("MO","MqouZVi_Osg","2026-10","Wins the 8-car test on total score","space, wheelbase, features",""),V("AC","-zxqBNRZrsI","2026-04","'Tata has finally beaten the segment champ'","space, presence, comfort, headroom","quality issues on early cars"),V("BT","4u0jMB1uE9A","2026-01","Can become the segment leader","strong turbo, presence, high seat","mileage glitch; NA engine issues; Tata service last")],"Crossed 20,000 deliveries (GoDigit).")
+m("elevate","Honda Elevate (2026 facelift)","msuv",11.6,"l",["Petrol"],[V("MO","CV0NbEyvIEw","2026-10","#1 in top 5 under ₹20L","more features after facelift","lowest value score in the 8-car test"),V("BT","1TVJcf1ewfk","2026-06","#2 most dependable C-SUV","engine reliability, Honda service",""),V("AC","esSG1CF66GE","2026-11","Still good; for no-nonsense buyers","superbly engineered, excellent engine","NVH not fully fixed")])
+# 8 MPVs
+m("triber","Renault Triber","mpv",5.8,"e",["Petrol"])
+m("ertiga","Maruti Ertiga","mpv",8.80,"l",["Petrol","CNG"],[],"Top-5 seller in 2026; 3-star Global NCAP.")
+m("rumion","Toyota Rumion","mpv",10.4,"e",["Petrol","CNG"])
+m("carens","Kia Carens / Carens Clavis","mpv",11.1,"l",["Petrol","Diesel"])
+m("xl6","Maruti XL6","mpv",11.5,"e",["Petrol","CNG"])
+m("hycross","Toyota Innova Hycross","mpv",19.5,"l",["Petrol","Hybrid"],[V("MO","L1u1xbwUvts","2026-05","Third of three: less cabin insulation","widest second row",""),V("BT","1TVJcf1ewfk","2026-06","Most dependable MPV","proven hybrid, Toyota service","")],"5-star Bharat NCAP.")
+m("invicto","Maruti Invicto","mpv",25.0,"e",["Hybrid"])
+# 9 Three-row and large SUVs
+m("safari","Tata Safari","lsuv",13.29,"l",["Petrol","Diesel"],[V("MO","L1u1xbwUvts","2026-05","Pick if you want petrol","'perfect petrol engine', good efficiency","")],"5-star Bharat NCAP.")
+m("scorpion","Mahindra Scorpio N","lsuv",13.49,"l",["Petrol","Diesel"])
+m("xuv7xo","Mahindra XUV 7XO","lsuv",13.66,"l",["Petrol","Diesel"],[V("MO","L1u1xbwUvts","2026-05","Diesel leader: refinement, handling, insulation","ADAS, high-speed stability","thin space-saver spare")],"XUV700 facelift, launched 5 Jan 2026.")
+m("harrier","Tata Harrier","lsuv",14.0,"l",["Petrol","Diesel"])
+m("hector","MG Hector","lsuv",14.0,"e",["Petrol","Diesel"])
+m("alcazar","Hyundai Alcazar","lsuv",14.99,"l",["Petrol","Diesel"])
+# 10 Off-road and ladder-frame
+m("thar","Mahindra Thar (3-door)","offroad",10.0,"e",["Petrol","Diesel"])
+m("jimny","Maruti Jimny","offroad",12.3,"e",["Petrol"])
+m("tharroxx","Mahindra Thar Roxx","offroad",12.52,"l",["Petrol","Diesel"],[V("MO","CV0NbEyvIEw","2026-10","#3 in top 5 under ₹20L (MX3)","fun to drive","")])
+m("gurkha","Force Gurkha","offroad",15.95,"l",["Diesel"])
+m("hilux","Toyota Hilux (new)","offroad",30.0,"e",["Diesel"],[V("AC","ijFIZHdoik8","2026-08","Tough as nails pick-up in an all-new avatar","","")])
+m("fortuner","Toyota Fortuner","offroad",34.76,"l",["Petrol","Diesel"])
+m("gloster","MG Gloster","offroad",39.0,"e",["Diesel"])
+# 11 EVs
+m("tiagoev","Tata Tiago EV","ev",6.99,"l",["EV"])
+m("cometev","MG Comet EV","ev",7.0,"e",["EV"])
+m("punchev","Tata Punch EV","ev",9.79,"l",["EV"])
+m("nexonev","Tata Nexon EV","ev",12.49,"l",["EV"])
+m("windsor","MG Windsor EV","ev",14.85,"l",["EV"])
+m("evitara","Maruti e Vitara","ev",16.19,"l",["EV"])
+m("curvvev","Tata Curvv EV","ev",17.5,"e",["EV"],[V("AC","oZ0d5PGVakg","2026-04","Long term: easy in the city, not trouble-free","360 camera, wades floods","highway range below expectations; power dead zone")])
+m("cretaev","Hyundai Creta Electric","ev",17.99,"l",["EV"])
+m("sierraev","Tata Sierra EV","ev",18.79,"l",["EV"])
+m("be6","Mahindra BE 6","ev",18.90,"l",["EV"])
+m("harrierev","Tata Harrier EV","ev",21.79,"l",["EV"],[V("MO","c8B9wN_eKEU","2026-04","Owner: 'very happy', would recommend","power, cabin tech","")])
+m("xev9e","Mahindra XEV 9e","ev",21.90,"l",["EV"],[V("MO","VvPwNjdSZSs","2026-08","10,000 km: good with caveats","highway stability, adaptive suspension","paint quality, ~1h25 fast charge, steering controls")])
+# 12 Entry luxury
+m("q3","Audi Q3","lux1",44.0,"e",["Petrol"])
+m("kodiaq","Skoda Kodiaq","lux1",46.0,"e",["Petrol"])
+m("a4","Audi A4","lux1",46.0,"e",["Petrol"])
+m("camry","Toyota Camry","lux1",47.0,"e",["Hybrid"],[V("AC","GnhtS07b6Qo","2025-12","'A Lexus for less'","","")])
+m("gla","Mercedes-Benz GLA","lux1",50.0,"e",["Petrol","Diesel"],[V("AC","OXUzH_V2r8c","2024","Easier sell than the X1 for most","quicker, more fun","louder engine, firm ride")])
+m("x1","BMW X1","lux1",50.9,"l",["Petrol","Diesel","EV"],[V("AC","OXUzH_V2r8c","2024","Rich interior, but 150 hp and no AWD","SUV stance, cabin, refinement","low power for the price")])
+m("cclass","Mercedes-Benz C-Class","lux1",56.0,"e",["Petrol","Diesel"])
+m("3series","BMW 3 Series LWB","lux1",62.7,"l",["Petrol","Diesel"])
+m("a6","Audi A6","lux1",64.0,"l",["Petrol"])
+m("q5","Audi Q5","lux1",65.0,"l",["Petrol"])
+# 13 Luxury
+m("x3","BMW X3","lux2",72.0,"l",["Petrol","Diesel"])
+m("5series","BMW 5 Series LWB","lux2",72.9,"l",["Petrol"])
+m("glc","Mercedes-Benz GLC","lux2",77.0,"l",["Petrol","Diesel"])
+m("eclass","Mercedes-Benz E-Class LWB","lux2",78.5,"l",["Petrol","Diesel"])
+m("velar","Range Rover Velar","lux2",81.0,"l",["Petrol","Diesel"])
+m("q7","Audi Q7","lux2",87.2,"l",["Petrol"])
+m("x5","BMW X5","lux2",97.0,"e",["Petrol","Diesel"])
+m("defender","Land Rover Defender","lux2",98.0,"e",["Petrol","Diesel"],[V("BT","VKPc1pawi5A","2025-12","'A little overhyped' (status buyers), still very capable","capability, brand","")],"Sold 1,000+ units in 2024 above ₹1 crore (Biturbo).")
+m("gle","Mercedes-Benz GLE","lux2",100.0,"l",["Petrol","Diesel"])
+m("cayenne","Porsche Cayenne","lux2",140.0,"e",["Petrol","Hybrid"])
+m("rrsport","Range Rover Sport","lux2",140.0,"l",["Petrol","Diesel"])
+# 14 Flagship luxury
+m("x7","BMW X7","lux3",126.0,"l",["Petrol","Diesel"])
+m("gls","Mercedes-Benz GLS","lux3",130.0,"e",["Petrol","Diesel"])
+m("7series","BMW 7 Series","lux3",180.0,"e",["Petrol","EV"])
+m("911","Porsche 911","lux3",200.0,"e",["Petrol"])
+m("sclass","Mercedes-Benz S-Class","lux3",220.0,"l",["Petrol","Diesel"])
+m("rangerover","Range Rover","lux3",231.0,"l",["Petrol","Diesel"])
+m("maybachs","Mercedes-Maybach S-Class","lux3",270.0,"e",["Petrol"])
+m("lx","Lexus LX","lux3",280.0,"e",["Petrol"])
+# 15 Ultra-luxury and supercars
+m("roma","Ferrari (entry: Roma / Amalfi)","ultra",400.0,"e",["Petrol"])
+m("urus","Lamborghini Urus","ultra",418.0,"l",["Petrol","Hybrid"])
+m("bentayga","Bentley Bentayga","ultra",600.0,"e",["Petrol","Hybrid"])
+m("temerario","Lamborghini Temerario","ultra",600.0,"l",["Hybrid"])
+m("sf90","Ferrari SF90 Stradale","ultra",750.0,"l",["Hybrid"])
+m("revuelto","Lamborghini Revuelto","ultra",889.0,"l",["Hybrid"])
+m("cullinan","Rolls-Royce Cullinan","ultra",1050.0,"l",["Petrol"])
+
+SEG = [
+ ("entry","Entry hatchbacks","Under ₹6.5 lakh","First cars and city runabouts. CNG versions keep running costs lowest.",
+   ["Biturbo: buy new only above ~₹50k/month income; below that, a ₹2–3 lakh used CNG car.","Maruti dominates; Tiago is the non-Maruti pick for dependability."]),
+ ("hatch","Premium hatchbacks","₹5–10 lakh","More space and features than entry hatches; Baleno and Swift are perennial top sellers.",
+   ["Autocar: Baleno is the go-to choice after the 2026 update.","Biturbo: Swift (hatch) and Glanza (B2, Toyota service) for 10-year ownership."]),
+ ("sedan4m","Compact sedans","₹6–10 lakh","Sub-4-metre sedans with big boots; the Dzire is India's best-selling car of 2026.",
+   ["Biturbo ranks the Amaze CVT above the Dzire for the long term."]),
+ ("micro","Micro SUVs and crossovers","₹5.5–13 lakh","SUV styling and ground clearance at hatchback prices.",
+   ["The Punch is the No. 2 seller of 2026."]),
+ ("csuv","Compact SUVs (sub-4 m)","₹7.5–15 lakh","India's largest segment, with the most choice and the least reviewer agreement.",
+   ["No consensus: MotorOctane says Nexon (value), Autocar says Venue (all-round), Biturbo says Brezza (dependability).","Kylaq is the most fun; Syros the roomiest."]),
+ ("sedan","Mid-size sedans","₹10–21 lakh","City, Verna, Slavia, Virtus: better to drive and quieter than equivalent SUVs.",
+   ["Biturbo recommends City and Verna only; Slavia/Virtus skipped for GDI engines."]),
+ ("msuv","Mid-size SUVs","₹10–20 lakh","The most contested segment of 2026: new Sierra, Seltos, Victoris, Duster and an updated Elevate against the Creta.",
+   ["Consensus all-rounder: Seltos.","Sierra wins comparisons; ownership (service, NA engine) is the open question.","Hyryder: last on features, first on dependability."]),
+ ("mpv","MPVs","₹6–30 lakh","People movers from the Triber to the Innova Hycross.",
+   ["Biturbo: Hycross is the most dependable MPV."]),
+ ("lsuv","Three-row and large SUVs","₹13–27 lakh","Monocoque 7-seaters and big five-seaters.",
+   ["MotorOctane: Safari if petrol, XUV 7XO if diesel."]),
+ ("offroad","Off-roaders and ladder-frame SUVs","₹10–45 lakh","Body-on-frame 4x4s from the Thar to the Fortuner.",
+   ["Biturbo: the Sierra suits some ladder-frame buyers who only want the high seat, with a better ride."]),
+ ("ev","Electric cars","₹7–30 lakh","Mainstream EVs across segments; Tata and Mahindra lead.",
+   ["Biturbo: an EV makes most sense as a city or second car; watch the 'financial traps'.","Long-term reports flag highway range (Curvv EV) and fast-charge times (XEV 9e)."]),
+ ("lux1","Entry luxury","₹44–70 lakh","First luxury badge: X1, GLA, Q3, A4, 3 Series, plus Camry and Kodiaq as premium alternatives.",
+   ["Autocar: GLA is the easier sell over the X1 for most buyers."]),
+ ("lux2","Luxury","₹70 lakh–1.5 crore","Executive sedans and mid-size luxury SUVs.",
+   ["Biturbo: the Defender is 'a little overhyped'."]),
+ ("lux3","Flagship luxury","₹1.25–3 crore","Full-size luxury SUVs and limousines.", []),
+ ("ultra","Ultra-luxury and supercars","₹4 crore and up","Lamborghini, Ferrari, Bentley, Rolls-Royce. Prices vary by city and options.", []),
+]
+segs = []
+for i,(id,name,band,blurb,notes) in enumerate(SEG):
+    segs.append({"id": id, "rank": i+1, "name": name, "band": band, "blurb": blurb, "notes": notes})
+
+SALARY = {
+ "video": "NCjp0b-TYO8", "ch": "BT",
+ "rules": ["Monthly EMI no more than 15% of take-home income.", "EMI plus fuel, insurance and tyres around 20–25% of income.", "Below ~₹50k a month, skip a new car; a ₹2–3 lakh used CNG car instead."],
+ "slabs": [
+   {"income": "Under ₹50k", "picks": "Used car, ₹2–3 lakh, CNG"},
+   {"income": "₹50k–75k", "picks": "Maruti Swift (base) and other entry CNG hatchbacks"},
+   {"income": "₹75k–1 lakh", "picks": "Maruti Baleno Delta (~₹8L on-road) and similar premium hatchbacks"},
+   {"income": "₹1–1.5 lakh", "picks": "Brezza ZXi CNG, Honda Amaze VX; or Kylaq, XUV 3XO, Venue, Curvv; an EV as a city or second car"},
+   {"income": "₹1.5–2 lakh", "picks": "Renault Duster 1.3 turbo, a mid-size sedan; first turbo cars make sense here"},
+ ]}
+
+PRED = []
+import csv
+with open("knowledge/predictions.csv") as f:
+    for r in csv.DictReader(f): PRED.append(r)
+
+out = {"updated": datetime.date.today().isoformat(), "channels": CH, "segments": segs, "models": M, "salary": SALARY, "predictions": PRED,
+       "sources": [
+   {"t":"Cars24: cheapest cars in India 2026","u":"https://www.cars24.com/article/cheapest-cars-in-india/"},
+   {"t":"GoDigit: best SUVs under ₹20 lakh","u":"https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india"},
+   {"t":"Times Bull: compact SUVs under ₹15 lakh 2026","u":"https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html"},
+   {"t":"CarWale: 7-seater cars, December 2026","u":"https://www.carwale.com/new/7-seater-cars/"},
+   {"t":"ZigWheels: electric cars in India 2026","u":"https://www.zigwheels.com/newcars/electric-cars"},
+   {"t":"Autocar India: 2026 Baleno vs rivals","u":"https://www.autocarindia.com/auto-features/2026-maruti-baleno-vs-rivals-price-specifications-compared-441032"},
+   {"t":"Autocar India: 2026 Honda City launched at ₹12 lakh","u":"https://www.autocarindia.com/car-news/2026-honda-city-launched-at-rs-12-lakh-439789"},
+   {"t":"Autocar India: Fortuner price","u":"https://www.autocarindia.com/cars/toyota/fortuner/price-in-mumbai"},
+   {"t":"carbike360: luxury cars in India 2026","u":"https://www.carbike360.com/cars/best-luxury-cars"},
+   {"t":"Fleet Together: premium cars in India","u":"https://fleettogether.com/top-10-premium-cars-in-india-for-luxury-and-comfort/"},
+   {"t":"CarDekho: cars above ₹1 crore","u":"https://www.cardekho.com/new-cars+above-1-crore"},
+   {"t":"ICICI Lombard: most expensive cars in India","u":"https://www.icicilombard.com/motor-insurance/car-insurance/car-guide/blogs/most-expensive-cars-in-india"},
+   {"t":"Focus2move: India best-selling cars 2026","u":"https://www.focus2move.com/india-best-selling-cars/"},
+   {"t":"Autopunditz: top 25 selling cars H1 2026","u":"https://www.autopunditz.com/post/top-25-selling-cars-india-h1-2026"},
+ ]}
+ids = {s["id"] for s in segs}
+assert all(x["seg"] in ids for x in M), "unknown segment"
+assert len({x["id"] for x in M}) == len(M), "duplicate model id"
+pathlib.Path("data/cars.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+print(len(segs), "segments,", len(M), "models,", sum(len(x["verdicts"]) for x in M), "verdicts")
