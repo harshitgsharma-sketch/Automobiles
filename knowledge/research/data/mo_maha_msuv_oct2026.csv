@@ -1,0 +1,11 @@
+model,mo_rank,launch_or_update,age_years_oct2026,oct2026_sales,biturbo_dependable_rank_note
+Tata Sierra,1,2025-11,0.9,7205,
+Renault Duster,2,2026-03,0.6,601,
+Kia Seltos,3,2026-01,0.8,13423,recommended
+Mahindra Thar Roxx,4,2024-08,2.2,6551,
+Maruti Victoris,5,2025-09,1.1,16792,#3
+Skoda Kushaq / VW Taigun,6,2026-03,0.6,2036,skipped (GDI)
+Hyundai Creta,7,2024-01,2.8,17955,
+Honda Elevate (pre-facelift),8,2023-09,3.1,3673,#2
+Maruti Grand Vitara,9,2022-09,4.1,11200,
+Toyota Hyryder,10,2022-08,4.2,7797,#1

@@ -1,0 +1,2826 @@
+{
+ "newness": {
+  "rows": [
+   {
+    "model": "Tata Sierra",
+    "rank": 1,
+    "launch": "2025-11",
+    "age": 0.9,
+    "sales": 7205,
+    "bt": ""
+   },
+   {
+    "model": "Renault Duster",
+    "rank": 2,
+    "launch": "2026-03",
+    "age": 0.6,
+    "sales": 601,
+    "bt": ""
+   },
+   {
+    "model": "Kia Seltos",
+    "rank": 3,
+    "launch": "2026-01",
+    "age": 0.8,
+    "sales": 13423,
+    "bt": "recommended"
+   },
+   {
+    "model": "Mahindra Thar Roxx",
+    "rank": 4,
+    "launch": "2024-08",
+    "age": 2.2,
+    "sales": 6551,
+    "bt": ""
+   },
+   {
+    "model": "Maruti Victoris",
+    "rank": 5,
+    "launch": "2025-09",
+    "age": 1.1,
+    "sales": 16792,
+    "bt": "#3"
+   },
+   {
+    "model": "Skoda Kushaq / VW Taigun",
+    "rank": 6,
+    "launch": "2026-03",
+    "age": 0.6,
+    "sales": 2036,
+    "bt": "skipped (GDI)"
+   },
+   {
+    "model": "Hyundai Creta",
+    "rank": 7,
+    "launch": "2024-01",
+    "age": 2.8,
+    "sales": 17955,
+    "bt": ""
+   },
+   {
+    "model": "Honda Elevate (pre-facelift)",
+    "rank": 8,
+    "launch": "2023-09",
+    "age": 3.1,
+    "sales": 3673,
+    "bt": "#2"
+   },
+   {
+    "model": "Maruti Grand Vitara",
+    "rank": 9,
+    "launch": "2022-09",
+    "age": 4.1,
+    "sales": 11200,
+    "bt": ""
+   },
+   {
+    "model": "Toyota Hyryder",
+    "rank": 10,
+    "launch": "2022-08",
+    "age": 4.2,
+    "sales": 7797,
+    "bt": "#1"
+   }
+  ],
+  "rho_age": 0.8,
+  "p_age": 0.0036,
+  "rho_sales": -0.22,
+  "p_sales": 0.5342,
+  "video": "MqouZVi_Osg",
+  "source": "source,https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html (segment total 94940; Oct 2025 78766)"
+ },
+ "agreement": {
+  "rows": [
+   {
+    "id": "baleno",
+    "name": "Maruti Baleno (2026 facelift)",
+    "s": {
+     "AC": 2,
+     "BT": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "kylaq",
+    "name": "Skoda Kylaq",
+    "s": {
+     "AC": 1,
+     "BT": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "venue",
+    "name": "Hyundai Venue (new)",
+    "s": {
+     "AC": 2,
+     "MO": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "brezza",
+    "name": "Maruti Brezza (2026 facelift)",
+    "s": {
+     "BT": 2,
+     "MO": -1
+    },
+    "kind": "disagree"
+   },
+   {
+    "id": "xuv3xo",
+    "name": "Mahindra XUV 3XO",
+    "s": {
+     "AC": 1,
+     "MO": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "syros",
+    "name": "Kia Syros",
+    "s": {
+     "AC": 1,
+     "MO": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "slavia",
+    "name": "Skoda Slavia",
+    "s": {
+     "BT": -1,
+     "MO": 1
+    },
+    "kind": "disagree"
+   },
+   {
+    "id": "city",
+    "name": "Honda City (2026 facelift)",
+    "s": {
+     "BT": 1,
+     "MO": 2
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "duster",
+    "name": "Renault Duster (new)",
+    "s": {
+     "BT": 0,
+     "MO": 1
+    },
+    "kind": "partly"
+   },
+   {
+    "id": "victoris",
+    "name": "Maruti Victoris",
+    "s": {
+     "AC": 0,
+     "BT": 1
+    },
+    "kind": "partly"
+   },
+   {
+    "id": "creta",
+    "name": "Hyundai Creta",
+    "s": {
+     "AC": 1,
+     "MO": 0
+    },
+    "kind": "partly"
+   },
+   {
+    "id": "seltos",
+    "name": "Kia Seltos (2nd gen)",
+    "s": {
+     "AC": 1,
+     "BT": 2,
+     "MO": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "hyryder",
+    "name": "Toyota Hyryder",
+    "s": {
+     "BT": 2,
+     "MO": -1
+    },
+    "kind": "disagree"
+   },
+   {
+    "id": "sierra",
+    "name": "Tata Sierra",
+    "s": {
+     "AC": 2,
+     "BT": 1,
+     "MO": 2
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "elevate",
+    "name": "Honda Elevate (2026 facelift)",
+    "s": {
+     "AC": 1,
+     "BT": 1,
+     "MO": 1
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "hycross",
+    "name": "Toyota Innova Hycross",
+    "s": {
+     "BT": 2,
+     "MO": -1
+    },
+    "kind": "disagree"
+   }
+  ],
+  "picks": [
+   {
+    "seg": "Compact SUVs",
+    "MO": "Nexon (value)",
+    "AC": "Venue",
+    "BT": "Brezza (dependability)"
+   },
+   {
+    "seg": "Mid-size SUVs",
+    "MO": "Sierra (total score)",
+    "AC": "Sierra (beats Creta)",
+    "BT": "Seltos (most people)"
+   },
+   {
+    "seg": "Three-row",
+    "MO": "Safari petrol / XUV 7XO diesel",
+    "AC": "—",
+    "BT": "Innova Hycross"
+   }
+  ],
+  "counts": {
+   "agree": 9,
+   "partly": 3,
+   "disagree": 4
+  }
+ },
+ "mileage": {
+  "rows": [
+   {
+    "model": "Kia Sonet",
+    "pt": "1.5 diesel AT",
+    "type": "diesel",
+    "city": 13.8,
+    "hwy": 18.8,
+    "real": 16.3,
+    "claimed": 18.6,
+    "gap": 12.4,
+    "city_gap": 25.8,
+    "src": "Autocar road test (Sep 2025)"
+   },
+   {
+    "model": "Maruti Fronx",
+    "pt": "1.2 petrol MT",
+    "type": "na_petrol",
+    "city": 13.5,
+    "hwy": 20.0,
+    "real": 16.75,
+    "claimed": 21.79,
+    "gap": 23.1,
+    "city_gap": 38.0,
+    "src": "Autocar road test (Sep 2025)"
+   },
+   {
+    "model": "Kia Seltos (1st gen)",
+    "pt": "1.5 diesel MT",
+    "type": "diesel",
+    "city": 15.3,
+    "hwy": 19.1,
+    "real": 17.2,
+    "claimed": 20.7,
+    "gap": 16.9,
+    "city_gap": 26.1,
+    "src": "Autocar road test (Sep 2025)"
+   },
+   {
+    "model": "Toyota Hyryder",
+    "pt": "1.5 strong hybrid e-CVT",
+    "type": "hybrid",
+    "city": null,
+    "hwy": null,
+    "real": 21.57,
+    "claimed": 27.97,
+    "gap": 22.9,
+    "city_gap": null,
+    "src": "Autocar road test (Sep 2025)"
+   },
+   {
+    "model": "Maruti Grand Vitara",
+    "pt": "1.5 strong hybrid e-CVT",
+    "type": "hybrid",
+    "city": null,
+    "hwy": null,
+    "real": 22.08,
+    "claimed": 27.97,
+    "gap": 21.1,
+    "city_gap": null,
+    "src": "Autocar road test (Sep 2025)"
+   },
+   {
+    "model": "Kia Seltos (2026)",
+    "pt": "1.5 petrol IVT",
+    "type": "na_petrol_auto",
+    "city": 10.31,
+    "hwy": 14.22,
+    "real": 12.27,
+    "claimed": 17.7,
+    "gap": 30.7,
+    "city_gap": 41.8,
+    "src": "Autocar fuel test Feb 2026 (claimed assumed same as Creta IVT)"
+   },
+   {
+    "model": "Kia Seltos (2026)",
+    "pt": "1.5 turbo DCT",
+    "type": "turbo_auto",
+    "city": 9.27,
+    "hwy": 14.76,
+    "real": 12.02,
+    "claimed": 17.5,
+    "gap": 31.3,
+    "city_gap": 47.0,
+    "src": "Autocar fuel test May 2026"
+   },
+   {
+    "model": "Hyundai Creta",
+    "pt": "1.5 petrol CVT",
+    "type": "na_petrol_auto",
+    "city": 11.17,
+    "hwy": 15.05,
+    "real": 13.11,
+    "claimed": 17.7,
+    "gap": 25.9,
+    "city_gap": 36.9,
+    "src": "Autocar tested"
+   },
+   {
+    "model": "Hyundai Creta N Line",
+    "pt": "1.5 turbo DCT",
+    "type": "turbo_auto",
+    "city": 11.62,
+    "hwy": 14.5,
+    "real": 13.06,
+    "claimed": 18.4,
+    "gap": 29.0,
+    "city_gap": 36.8,
+    "src": "Autocar tested"
+   },
+   {
+    "model": "Maruti Victoris",
+    "pt": "1.5 petrol (long term)",
+    "type": "na_petrol",
+    "city": 8.9,
+    "hwy": 13.7,
+    "real": 11.3,
+    "claimed": 21.1,
+    "gap": 46.4,
+    "city_gap": 57.8,
+    "src": "Autocar 5000 km long term (claimed approx)"
+   }
+  ],
+  "mean_gap": 26.0,
+  "by_type": [
+   {
+    "type": "Diesel",
+    "gap": 14.6,
+    "n": 2
+   },
+   {
+    "type": "Strong hybrid",
+    "gap": 22.0,
+    "n": 2
+   },
+   {
+    "type": "Petrol automatic",
+    "gap": 28.3,
+    "n": 2
+   },
+   {
+    "type": "Turbo-petrol automatic",
+    "gap": 30.1,
+    "n": 2
+   },
+   {
+    "type": "Petrol (NA)",
+    "gap": 34.8,
+    "n": 2
+   }
+  ],
+  "source": "Autocar India road tests and long-term reports (see knowledge/research/data/mileage_real_vs_claimed.csv)"
+ },
+ "twins": [
+  {
+   "pair": "Baleno/Glanza",
+   "a": "Baleno",
+   "ma": "Maruti",
+   "sa": 172556,
+   "b": "Glanza",
+   "mb": "Toyota",
+   "sb": 54440,
+   "price": "Glanza ~Rs 25k dearer in comparable variants",
+   "shared": "K12 1.2 petrol; same body"
+  },
+  {
+   "pair": "Fronx/Taisor",
+   "a": "Fronx",
+   "ma": "Maruti",
+   "sa": 179894,
+   "b": "Urban Cruiser Taisor",
+   "mb": "Toyota",
+   "sb": 36268,
+   "price": "Taisor non-turbo slightly dearer; turbo identical",
+   "shared": "1.2 petrol / 1.0 turbo"
+  },
+  {
+   "pair": "Ertiga/Rumion",
+   "a": "Ertiga",
+   "ma": "Maruti",
+   "sa": 192025,
+   "b": "Rumion",
+   "mb": "Toyota",
+   "sb": 20723,
+   "price": "Ertiga 8.80-12.94L vs Rumion 9.56-13.86L (up to ~70k more)",
+   "shared": "K15 1.5 petrol"
+  },
+  {
+   "pair": "Grand Vitara/Hyryder",
+   "a": "Grand Vitara",
+   "ma": "Maruti",
+   "sa": 104209,
+   "b": "Urban Cruiser Hyryder",
+   "mb": "Toyota",
+   "sb": 85710,
+   "price": "Hyryder ~Rs 25k dearer",
+   "shared": "1.5 petrol + Toyota strong hybrid"
+  },
+  {
+   "pair": "Invicto/Hycross",
+   "a": "Invicto",
+   "ma": "Maruti",
+   "sa": 3946,
+   "b": "Innova Hycross",
+   "mb": "Toyota",
+   "sb": 73244,
+   "price": "Invicto slightly cheaper; only top hybrid trims",
+   "shared": "Toyota 2.0 strong hybrid"
+  },
+  {
+   "pair": "Slavia/Virtus",
+   "a": "Slavia",
+   "ma": "Skoda",
+   "sa": 13471,
+   "b": "Virtus",
+   "mb": "Volkswagen",
+   "sb": 22844,
+   "price": "",
+   "shared": "MQB-A0-IN 1.0/1.5 TSI"
+  },
+  {
+   "pair": "Kushaq/Taigun",
+   "a": "Kushaq",
+   "ma": "Skoda",
+   "sa": 10744,
+   "b": "Taigun",
+   "mb": "Volkswagen",
+   "sb": 15715,
+   "price": "",
+   "shared": "MQB-A0-IN 1.0/1.5 TSI"
+  }
+ ],
+ "twin_of": {
+  "baleno": "glanza",
+  "glanza": "baleno",
+  "fronx": "taisor",
+  "taisor": "fronx",
+  "ertiga": "rumion",
+  "rumion": "ertiga",
+  "grandvitara": "hyryder",
+  "hyryder": "grandvitara",
+  "hycross": "invicto",
+  "invicto": "hycross",
+  "slavia": "virtus",
+  "virtus": "slavia",
+  "kushaq": "taigun",
+  "taigun": "kushaq"
+ },
+ "engines": [
+  {
+   "name": "Maruti 1.2 K-series / Z-series petrol (NA)",
+   "maker": "Maruti Suzuki",
+   "models": [
+    "swift",
+    "dzire",
+    "baleno",
+    "glanza",
+    "fronx",
+    "taisor"
+   ],
+   "note": "Long, trouble-light record; Biturbo's dependability picks lean on it. CNG versions widely used."
+  },
+  {
+   "name": "Maruti 1.5 K15 petrol (NA, mild hybrid)",
+   "maker": "Maruti Suzuki",
+   "models": [
+    "brezza",
+    "ertiga",
+    "xl6",
+    "rumion",
+    "grandvitara",
+    "hyryder",
+    "victoris"
+   ],
+   "note": "Refined and durable, but Autocar's Victoris long termer shows it is underpowered in a mid-size SUV (8.9 km/l city)."
+  },
+  {
+   "name": "Toyota 1.5 strong hybrid (e-CVT)",
+   "maker": "Toyota",
+   "models": [
+    "hyryder",
+    "grandvitara",
+    "victoris"
+   ],
+   "note": "21.6–22.1 km/l in Autocar's tests, the best real figure of any non-EV here; Biturbo ranks it most dependable."
+  },
+  {
+   "name": "Toyota 2.0 strong hybrid",
+   "maker": "Toyota",
+   "models": [
+    "hycross",
+    "invicto"
+   ],
+   "note": "Biturbo's most dependable MPV powertrain."
+  },
+  {
+   "name": "Hyundai-Kia 1.5 petrol, 1.5 turbo-petrol and 1.5 diesel",
+   "maker": "Hyundai-Kia",
+   "models": [
+    "creta",
+    "seltos",
+    "verna",
+    "alcazar",
+    "carens"
+   ],
+   "note": "Biturbo scores these engines among the best in the mid-size class; the turbo-petrol is direct-injection."
+  },
+  {
+   "name": "Hyundai-Kia 1.0 turbo / 1.2 petrol / 1.5 diesel (small)",
+   "maker": "Hyundai-Kia",
+   "models": [
+    "venue",
+    "sonet",
+    "syros",
+    "i20",
+    "exter",
+    "grandi10",
+    "aura"
+   ],
+   "note": "The Venue diesel manual holds value best among compact SUVs (Autocar-Spinny 2026)."
+  },
+  {
+   "name": "VW Group 1.0 TSI and 1.5 TSI (turbo, direct injection)",
+   "maker": "Skoda-VW",
+   "models": [
+    "kushaq",
+    "taigun",
+    "slavia",
+    "virtus",
+    "kylaq"
+   ],
+   "note": "Strong and fun; Biturbo avoids them for 10-year ownership because of GDI turbo risk."
+  },
+  {
+   "name": "Tata 1.2 petrol (NA and turbo) and 1.5 diesel",
+   "maker": "Tata",
+   "models": [
+    "tiago",
+    "punch",
+    "altroz",
+    "nexon",
+    "curvv"
+   ],
+   "note": "Five-star Bharat NCAP across the range; Nexon and Thar depreciate faster than the class (Autocar-Spinny)."
+  },
+  {
+   "name": "Tata 1.5 turbo-petrol (direct injection) and 1.5 diesel",
+   "maker": "Tata",
+   "models": [
+    "curvv",
+    "sierra"
+   ],
+   "note": "Biturbo: the Sierra turbo feels strong; the NA version 'facing some problems'."
+  },
+  {
+   "name": "Tata 2.0 diesel (Fiat-derived)",
+   "maker": "Tata",
+   "models": [
+    "harrier",
+    "safari"
+   ],
+   "note": "MotorOctane picks the Safari petrol over it for most buyers."
+  },
+  {
+   "name": "Mahindra 2.0 turbo-petrol and 2.2 diesel",
+   "maker": "Mahindra",
+   "models": [
+    "thar",
+    "tharroxx",
+    "scorpion",
+    "xuv7xo"
+   ],
+   "note": "MotorOctane's diesel pick (XUV 7XO) for refinement and handling."
+  },
+  {
+   "name": "Renault-Nissan 1.0 turbo / 1.3 turbo",
+   "maker": "Renault-Nissan",
+   "models": [
+    "kiger",
+    "magnite",
+    "duster"
+   ],
+   "note": "Biturbo: the Duster 1.3 turbo is 'less predictable long term' than NA engines."
+  },
+  {
+   "name": "Honda 1.5 i-VTEC petrol (NA)",
+   "maker": "Honda",
+   "models": [
+    "city",
+    "elevate"
+   ],
+   "note": "Autocar calls the Elevate's single engine excellent; Biturbo ranks both for the long term."
+  }
+ ],
+ "ncap": {
+  "xev9e": {
+   "a": 5,
+   "as": 32.0,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "harrierev": {
+   "a": 5,
+   "as": 32.0,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "be6": {
+   "a": 5,
+   "as": 31.97,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "seltos": {
+   "a": 5,
+   "as": 31.7,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "victoris": {
+   "a": 5,
+   "as": 31.66,
+   "c": 5,
+   "cs": 43.0,
+   "note": ""
+  },
+  "evitara": {
+   "a": 5,
+   "as": 31.49,
+   "c": 5,
+   "cs": 43.0,
+   "note": ""
+  },
+  "punchev": {
+   "a": 5,
+   "as": 31.46,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "venue": {
+   "a": 5,
+   "as": 31.15,
+   "c": 5,
+   "cs": 44.46,
+   "note": ""
+  },
+  "sierra": {
+   "a": 5,
+   "as": 31.14,
+   "c": 5,
+   "cs": 44.43,
+   "note": "source conflict 31.14 vs 31.4"
+  },
+  "tharroxx": {
+   "a": 5,
+   "as": 31.09,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "kylaq": {
+   "a": 5,
+   "as": 30.88,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "curvvev": {
+   "a": 5,
+   "as": 30.81,
+   "c": 5,
+   "cs": 44.83,
+   "note": ""
+  },
+  "sierraev": {
+   "a": 5,
+   "as": 30.62,
+   "c": 5,
+   "cs": 45.0,
+   "note": "Nov 2026"
+  },
+  "punch": {
+   "a": 5,
+   "as": 30.58,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "duster": {
+   "a": 5,
+   "as": 30.49,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "hycross": {
+   "a": 5,
+   "as": 30.47,
+   "c": 5,
+   "cs": 45.0,
+   "note": ""
+  },
+  "invicto": {
+   "a": 5,
+   "as": 30.43,
+   "c": 5,
+   "cs": 44.9,
+   "note": ""
+  },
+  "syros": {
+   "a": 5,
+   "as": 30.21,
+   "c": 5,
+   "cs": 44.42,
+   "note": ""
+  },
+  "harrier": {
+   "a": 5,
+   "as": 30.08,
+   "c": 5,
+   "cs": 44.54,
+   "note": ""
+  },
+  "safari": {
+   "a": 5,
+   "as": 30.08,
+   "c": 5,
+   "cs": 44.54,
+   "note": "Dec 2023"
+  },
+  "nexonev": {
+   "a": 5,
+   "as": 29.86,
+   "c": 5,
+   "cs": 44.95,
+   "note": ""
+  },
+  "altroz": {
+   "a": 5,
+   "as": 29.65,
+   "c": 5,
+   "cs": 44.9,
+   "note": ""
+  },
+  "curvv": {
+   "a": 5,
+   "as": 29.5,
+   "c": 5,
+   "cs": 43.66,
+   "note": ""
+  },
+  "dzire": {
+   "a": 5,
+   "as": 29.46,
+   "c": 5,
+   "cs": 41.57,
+   "note": ""
+  },
+  "nexon": {
+   "a": 5,
+   "as": 29.41,
+   "c": 5,
+   "cs": 43.83,
+   "note": ""
+  },
+  "xuv3xo": {
+   "a": 5,
+   "as": 29.36,
+   "c": 5,
+   "cs": 43.0,
+   "note": ""
+  },
+  "amaze": {
+   "a": 5,
+   "as": 28.33,
+   "c": 4,
+   "cs": 40.81,
+   "note": ""
+  },
+  "verna": {
+   "a": 5,
+   "as": 28.22,
+   "c": 5,
+   "cs": 44.0,
+   "note": ""
+  },
+  "baleno": {
+   "a": 4,
+   "as": 26.52,
+   "c": 4,
+   "cs": 34.81,
+   "note": "child stars 4 vs 3 conflict"
+  }
+ },
+ "ncap_summary": {
+  "n": 36,
+  "five": 34,
+  "brands": [
+   {
+    "brand": "Maruti",
+    "tested": 5,
+    "untested": 11,
+    "untested_models": [
+     "Maruti S-Presso",
+     "Maruti Alto K10",
+     "Maruti Celerio",
+     "Maruti Wagon R",
+     "Maruti Swift",
+     "Maruti Fronx",
+     "Maruti Brezza (2026 facelift)",
+     "Maruti Grand Vitara",
+     "Maruti Ertiga",
+     "Maruti XL6",
+     "Maruti Jimny"
+    ]
+   },
+   {
+    "brand": "Tata",
+    "tested": 12,
+    "untested": 2,
+    "untested_models": [
+     "Tata Tiago",
+     "Tata Tiago EV"
+    ]
+   },
+   {
+    "brand": "Hyundai",
+    "tested": 2,
+    "untested": 7,
+    "untested_models": [
+     "Hyundai Grand i10 Nios",
+     "Hyundai i20",
+     "Hyundai Aura",
+     "Hyundai Exter",
+     "Hyundai Creta",
+     "Hyundai Alcazar",
+     "Hyundai Creta Electric"
+    ]
+   },
+   {
+    "brand": "Mahindra",
+    "tested": 4,
+    "untested": 3,
+    "untested_models": [
+     "Mahindra Scorpio N",
+     "Mahindra XUV 7XO",
+     "Mahindra Thar (3-door)"
+    ]
+   },
+   {
+    "brand": "Toyota",
+    "tested": 1,
+    "untested": 4,
+    "untested_models": [
+     "Toyota Glanza",
+     "Toyota Taisor",
+     "Toyota Hyryder",
+     "Toyota Rumion"
+    ]
+   },
+   {
+    "brand": "Renault",
+    "tested": 1,
+    "untested": 3,
+    "untested_models": [
+     "Renault Kwid",
+     "Renault Kiger",
+     "Renault Triber"
+    ]
+   },
+   {
+    "brand": "Kia",
+    "tested": 2,
+    "untested": 2,
+    "untested_models": [
+     "Kia Sonet",
+     "Kia Carens / Carens Clavis"
+    ]
+   },
+   {
+    "brand": "Honda",
+    "tested": 1,
+    "untested": 2,
+    "untested_models": [
+     "Honda City (2026 facelift)",
+     "Honda Elevate (2026 facelift)"
+    ]
+   },
+   {
+    "brand": "Skoda",
+    "tested": 1,
+    "untested": 2,
+    "untested_models": [
+     "Skoda Slavia",
+     "Skoda Kushaq (2026 facelift)"
+    ]
+   },
+   {
+    "brand": "MG",
+    "tested": 0,
+    "untested": 3,
+    "untested_models": [
+     "MG Hector",
+     "MG Comet EV",
+     "MG Windsor EV"
+    ]
+   },
+   {
+    "brand": "Volkswagen",
+    "tested": 0,
+    "untested": 2,
+    "untested_models": [
+     "Volkswagen Virtus",
+     "Volkswagen Taigun"
+    ]
+   },
+   {
+    "brand": "Citroën",
+    "tested": 0,
+    "untested": 1,
+    "untested_models": [
+     "Citroën C3"
+    ]
+   },
+   {
+    "brand": "Nissan",
+    "tested": 0,
+    "untested": 1,
+    "untested_models": [
+     "Nissan Magnite"
+    ]
+   },
+   {
+    "brand": "Force",
+    "tested": 0,
+    "untested": 1,
+    "untested_models": [
+     "Force Gurkha"
+    ]
+   }
+  ],
+  "source": "sources: https://www.spinny.com/blog/every-car-tested-by-bharat-ncap-so-far/ ; https://www.godigit.com/car-guides/bharat-ncap-rated-cars ; https://www.autopunditz.com/post/safest-cars-india-2026-bharat-ncap-rankings (secondary; check bncap.in)"
+ },
+ "discounts": {
+  "rows": [
+   {
+    "model": "VW Tiguan R-Line",
+    "rs": 600000,
+    "pct": null,
+    "note": "older-spec stock"
+   },
+   {
+    "model": "Tata Curvv EV",
+    "rs": 335000,
+    "pct": 19.1,
+    "note": ""
+   },
+   {
+    "model": "Tata Harrier EV",
+    "rs": 300000,
+    "pct": 13.8,
+    "note": ""
+   },
+   {
+    "model": "Kia Carnival",
+    "rs": 170000,
+    "pct": null,
+    "note": ""
+   },
+   {
+    "model": "Tata Punch EV",
+    "rs": 145000,
+    "pct": 14.8,
+    "note": ""
+   },
+   {
+    "model": "Tata Tiago EV",
+    "rs": 145000,
+    "pct": 20.7,
+    "note": ""
+   },
+   {
+    "model": "Tata Curvv",
+    "rs": 125000,
+    "pct": 12.5,
+    "note": ""
+   },
+   {
+    "model": "Hyundai Creta N Line",
+    "rs": 120000,
+    "pct": 6.7,
+    "note": "45k cash + 50k scrappage + 25k upgrade"
+   },
+   {
+    "model": "Tata Sierra",
+    "rs": 120000,
+    "pct": 10.4,
+    "note": ""
+   },
+   {
+    "model": "Hyundai Creta petrol",
+    "rs": 105000,
+    "pct": 9.6,
+    "note": "diesel only 5k"
+   },
+   {
+    "model": "Tata Nexon",
+    "rs": 90000,
+    "pct": 12.1,
+    "note": ""
+   },
+   {
+    "model": "Tata Harrier diesel",
+    "rs": 90000,
+    "pct": 6.4,
+    "note": ""
+   },
+   {
+    "model": "Hyundai Bayon",
+    "rs": 80000,
+    "pct": null,
+    "note": ""
+   },
+   {
+    "model": "Hyundai Creta Electric",
+    "rs": 85000,
+    "pct": 4.7,
+    "note": ""
+   },
+   {
+    "model": "Kia Carens Clavis EV",
+    "rs": 85000,
+    "pct": null,
+    "note": ""
+   },
+   {
+    "model": "Tata Sierra EV",
+    "rs": 70000,
+    "pct": 3.7,
+    "note": ""
+   },
+   {
+    "model": "Tata Nexon EV",
+    "rs": 60000,
+    "pct": 4.8,
+    "note": ""
+   },
+   {
+    "model": "Kia Syros",
+    "rs": 55000,
+    "pct": 6.3,
+    "note": ""
+   },
+   {
+    "model": "Kia Sonet",
+    "rs": 50000,
+    "pct": 6.3,
+    "note": ""
+   },
+   {
+    "model": "Kia Seltos",
+    "rs": 40000,
+    "pct": 3.6,
+    "note": ""
+   },
+   {
+    "model": "Hyundai Venue",
+    "rs": 20000,
+    "pct": 2.5,
+    "note": ""
+   }
+  ],
+  "source": "sources: https://www.autopunditz.com/post/december-2026-car-discount-battle-year-end-offers ; https://www.businesstoday.in/auto/photo/rs6-lakh-off-a-tiguan-rs3-35-lakh-off-a-curvv-ev-december-car-deals-checked-line-by-line-571869-2026-12-08 . Max benefits incl. exchange/scrappage; FADA inventory 43-45 days Oct 2026 vs 21 recommended."
+ },
+ "spreads": [
+  {
+   "id": "creta",
+   "label": "Hyundai Creta (launch)",
+   "year": 2015,
+   "base": 8.59,
+   "top": 13.6,
+   "x": 1.58
+  },
+  {
+   "id": "seltos",
+   "label": "Kia Seltos (launch)",
+   "year": 2019,
+   "base": 9.69,
+   "top": 15.99,
+   "x": 1.65
+  },
+  {
+   "id": "creta",
+   "label": "Hyundai Creta",
+   "year": 2026,
+   "base": 10.96,
+   "top": 20.48,
+   "x": 1.87
+  },
+  {
+   "id": "seltos",
+   "label": "Kia Seltos",
+   "year": 2026,
+   "base": 10.99,
+   "top": 19.99,
+   "x": 1.82
+  },
+  {
+   "id": "victoris",
+   "label": "Maruti Victoris",
+   "year": 2026,
+   "base": 10.5,
+   "top": 19.99,
+   "x": 1.9
+  },
+  {
+   "id": "nexon",
+   "label": "Tata Nexon",
+   "year": 2026,
+   "base": 7.45,
+   "top": 14.57,
+   "x": 1.96
+  },
+  {
+   "id": "brezza",
+   "label": "Maruti Brezza",
+   "year": 2026,
+   "base": 7.4,
+   "top": 13.55,
+   "x": 1.83
+  },
+  {
+   "id": "kushaq",
+   "label": "Skoda Kushaq",
+   "year": 2026,
+   "base": 10.69,
+   "top": 18.99,
+   "x": 1.78
+  },
+  {
+   "id": "duster",
+   "label": "Renault Duster",
+   "year": 2026,
+   "base": 10.49,
+   "top": 18.49,
+   "x": 1.76
+  },
+  {
+   "id": "sierra",
+   "label": "Tata Sierra (≈ top)",
+   "year": 2026,
+   "base": 11.49,
+   "top": 21.59,
+   "x": 1.88
+  }
+ ],
+ "history": [
+  {
+   "model": "Maruti Swift",
+   "year": 2005,
+   "base": 3.87,
+   "real": 14.81,
+   "now_model": "Maruti Swift (2026)",
+   "now": 5.79,
+   "src": "CarDekho Swift price history"
+  },
+  {
+   "model": "Maruti Swift",
+   "year": 2011,
+   "base": 4.22,
+   "real": 9.78,
+   "now_model": "",
+   "now": null,
+   "src": "CarDekho Swift price history"
+  },
+  {
+   "model": "Maruti Swift",
+   "year": 2014,
+   "base": 4.42,
+   "real": 8.1,
+   "now_model": "",
+   "now": null,
+   "src": "CarDekho Swift price history"
+  },
+  {
+   "model": "Maruti Swift",
+   "year": 2018,
+   "base": 4.99,
+   "real": 7.43,
+   "now_model": "",
+   "now": null,
+   "src": "CarDekho Swift price history"
+  },
+  {
+   "model": "Maruti Swift",
+   "year": 2021,
+   "base": 5.73,
+   "real": 7.25,
+   "now_model": "",
+   "now": null,
+   "src": "CarDekho Swift price history"
+  },
+  {
+   "model": "Maruti Swift",
+   "year": 2024,
+   "base": 6.49,
+   "real": 7.05,
+   "now_model": "",
+   "now": null,
+   "src": "CarDekho Swift price history (pre-GST cut)"
+  },
+  {
+   "model": "Toyota Innova",
+   "year": 2005,
+   "base": 6.76,
+   "real": 25.87,
+   "now_model": "Toyota Innova Hycross",
+   "now": 19.5,
+   "src": "CarDekho 20 years of Innova"
+  },
+  {
+   "model": "Hyundai Creta",
+   "year": 2015,
+   "base": 8.59,
+   "real": 14.61,
+   "now_model": "Hyundai Creta (Dec 2026)",
+   "now": 10.96,
+   "src": "Autocar India / Team-BHP launch reports"
+  },
+  {
+   "model": "Kia Seltos",
+   "year": 2019,
+   "base": 9.69,
+   "real": 13.58,
+   "now_model": "Kia Seltos (2026)",
+   "now": 10.99,
+   "src": "Autocar India launch report"
+  },
+  {
+   "model": "Maruti 800",
+   "year": 2005,
+   "base": 2.1,
+   "real": 8.04,
+   "now_model": "Maruti Alto K10",
+   "now": 3.7,
+   "src": "CarWale 2000-2008 listing (average; approx)"
+  }
+ ],
+ "cpi_source": "source: https://www.officialdata.org/india/inflation/2000 (World Bank/OECD CPI for India; updated 10 Nov 2026; 2026 not final)",
+ "tax": [
+  {
+   "state": "Delhi",
+   "slabs": [
+    4.0,
+    7.0,
+    10.0,
+    10.0
+   ],
+   "cess": 1.0,
+   "diesel": 2.5,
+   "ev": 0.0,
+   "note": "waiver up to Rs 30L, 1 Jul 2026 - 31 Mar 2030; slabs <6L/6-10L/>10L"
+  },
+  {
+   "state": "Maharashtra",
+   "slabs": [
+    11.0,
+    11.0,
+    12.0,
+    13.0
+   ],
+   "cess": 1.02,
+   "diesel": 2.0,
+   "ev": 0.0,
+   "note": "waiver to Mar 2030"
+  },
+  {
+   "state": "Karnataka",
+   "slabs": [
+    13.0,
+    14.0,
+    17.0,
+    18.0
+   ],
+   "cess": 1.11,
+   "diesel": 0.0,
+   "ev": 8.0,
+   "note": "EV 5% <=10L, 8% 10-25L, 10% >25L from Apr 2026"
+  },
+  {
+   "state": "Tamil Nadu",
+   "slabs": [
+    12.0,
+    13.0,
+    18.0,
+    20.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 0.0,
+   "note": "waiver to Dec 2027"
+  },
+  {
+   "state": "Kerala",
+   "slabs": [
+    10.0,
+    13.0,
+    16.0,
+    22.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 5.0,
+   "note": "EV 3/5/10/15% from Jul 2026; 10-20L petrol band 15-17%"
+  },
+  {
+   "state": "Telangana",
+   "slabs": [
+    13.0,
+    14.0,
+    18.0,
+    20.5
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 0.0,
+   "note": "waiver ends 31 Dec 2026 unless extended"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "slabs": [
+    9.0,
+    9.0,
+    11.0,
+    11.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 0.0,
+   "note": "waiver to Oct 2027"
+  },
+  {
+   "state": "Haryana",
+   "slabs": [
+    5.0,
+    6.5,
+    8.0,
+    10.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 0.0,
+   "note": "0% up to 30L"
+  },
+  {
+   "state": "Gujarat",
+   "slabs": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 1.0,
+   "note": "flat"
+  },
+  {
+   "state": "West Bengal",
+   "slabs": [
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 10.0,
+   "note": "EV treatment not stated; minimum Rs 40k-1L"
+  },
+  {
+   "state": "Rajasthan",
+   "slabs": [
+    7.5,
+    9.5,
+    10.0,
+    10.0
+   ],
+   "cess": 1.125,
+   "diesel": 2.0,
+   "ev": 0.0,
+   "note": "waiver to Aug 2027"
+  },
+  {
+   "state": "Punjab",
+   "slabs": [
+    9.5,
+    9.5,
+    10.75,
+    12.5
+   ],
+   "cess": 1.0,
+   "diesel": 0.0,
+   "ev": 0.0,
+   "note": "waiver to Feb 2027; +1% social security surcharge"
+  }
+ ],
+ "tax_source": "source: https://motomotar.com/car-buying-guide/rto-road-tax-by-state/ (updated 10 Dec 2026; secondary aggregator — confirm with RTO)",
+ "resale": [
+  {
+   "segment": "All segments",
+   "dep_1yr_pct": "21",
+   "dep_3yr_pct": "33",
+   "dep_5yr_pct": "41",
+   "best": "Maruti, Hyundai, Kia, Mahindra strong",
+   "worst_or_note": ""
+  },
+  {
+   "segment": "Compact SUV",
+   "dep_1yr_pct": "20.25",
+   "dep_3yr_pct": "33.94",
+   "dep_5yr_pct": "43.16",
+   "best": "Hyundai Venue (diesel MT)",
+   "worst_or_note": "Nexon and Thar steeper; diesel Thar ~50% at 5 yrs; Brezza stable"
+  },
+  {
+   "segment": "Midsize SUV",
+   "dep_1yr_pct": "22.3",
+   "dep_3yr_pct": "35.4",
+   "dep_5yr_pct": "44",
+   "best": "Kia Seltos (petrol AT; outgoing gen)",
+   "worst_or_note": "MG Astor petrol AT worst; Taigun worse than Kushaq; Elevate flat"
+  },
+  {
+   "segment": "Midsize sedan",
+   "dep_1yr_pct": "24.8",
+   "dep_3yr_pct": "34.8",
+   "dep_5yr_pct": "43",
+   "best": "Hyundai Verna (petrol MT)",
+   "worst_or_note": "Honda City petrol MT ~50% at 5 yrs; Virtus slightly better than Slavia"
+  },
+  {
+   "segment": "Sub-compact SUV",
+   "dep_1yr_pct": "",
+   "dep_3yr_pct": "",
+   "dep_5yr_pct": "",
+   "best": "Tata Punch",
+   "worst_or_note": ""
+  },
+  {
+   "segment": "Compact sedan",
+   "dep_1yr_pct": "",
+   "dep_3yr_pct": "",
+   "dep_5yr_pct": "",
+   "best": "Maruti Dzire",
+   "worst_or_note": ""
+  }
+ ],
+ "resale_source": "Autocar India x Spinny Used Car Study 2026 (Mobility Intelligence Report, 4th ed.), 11,000+ Spinny transactions Jan-Aug 2025, 9 cities.\nDepreciation = original on-road price vs 2025 resale. EVs, >Rs30L cars and low-volume models excluded.\nhttps://www.autocarindia.com/industry/autocar-india-and-spinny-reveal-used-car-study-2026-440057\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-venue-holds-its-value-best-among-compact-suvs-440760\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-kia-seltos-holds-its-value-best-among-midsize-suvs-440769\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-verna-holds-its-value-best-among-midsize-sedans-440742\nInsurance IDV schedule (IRDAI, on ex-showroom): <6m 5%, 6m-1y 15%, 1-2y 20%, 2-3y 30%, 3-4y 40%, 4-5y 50%.",
+ "cost": {
+  "fuel": {
+   "Petrol": 102.12,
+   "Diesel": 95.2,
+   "CNG": 86.98,
+   "Electricity": 8.0
+  },
+  "fuel_note": "Delhi, December 2026: petrol and diesel unchanged since 25 May 2026; CNG ₹86.98/kg after the 29 Aug 2026 IGL hike. Home electricity ₹8/kWh is an estimate.",
+  "dep": [
+   0,
+   21,
+   27,
+   33,
+   37,
+   41,
+   45,
+   49
+  ],
+  "dep_note": "Share of the on-road price lost by age (years 0–7). Years 1, 3, 5 from the Autocar-Spinny Used Car Study 2026; 2 and 4 interpolated; 6–7 extrapolated.",
+  "ev_extra_dep": 10,
+  "presets": [
+   {
+    "k": "Petrol",
+    "price": 11.0,
+    "eff": 13.5,
+    "unit": "km/l",
+    "fuel": "Petrol",
+    "service": 10000,
+    "note": "NA petrol manual mid-size SUV; real efficiency from Autocar tests (claimed ~17–21)"
+   },
+   {
+    "k": "CNG",
+    "price": 12.0,
+    "eff": 18.0,
+    "unit": "km/kg",
+    "fuel": "CNG",
+    "service": 11000,
+    "note": "Factory CNG; ~30% below the claimed ~26 km/kg (estimate, like the petrol gap)"
+   },
+   {
+    "k": "Diesel",
+    "price": 12.5,
+    "eff": 16.5,
+    "unit": "km/l",
+    "fuel": "Diesel",
+    "service": 13000,
+    "note": "1.5 diesel; Autocar measured 16.3–17.2 km/l on Kia diesels"
+   },
+   {
+    "k": "Strong hybrid",
+    "price": 16.5,
+    "eff": 21.8,
+    "unit": "km/l",
+    "fuel": "Petrol",
+    "service": 11000,
+    "note": "Hyryder / Grand Vitara hybrid: Autocar measured 21.6–22.1 km/l; price ≈"
+   },
+   {
+    "k": "EV",
+    "price": 17.5,
+    "eff": 6.5,
+    "unit": "km/kWh",
+    "fuel": "Electricity",
+    "service": 6000,
+    "note": "Mid-size EV, ~6.5 km/kWh real (estimate); extra resale loss assumed"
+   }
+  ],
+  "insurance": [
+   3.5,
+   2.6,
+   2.3,
+   2.1,
+   1.9,
+   1.8,
+   1.7
+  ],
+  "insurance_note": "Premium as % of ex-showroom by year (estimate for comprehensive cover; falls with IDV).",
+  "checks": {
+   "delhi_5yr": [
+    {
+     "km_month": 500,
+     "Petrol": 8.93,
+     "CNG": 8.71,
+     "Diesel": 9.5,
+     "Strong hybrid": 11.16,
+     "EV": 11.54
+    },
+    {
+     "km_month": 1000,
+     "Petrol": 11.2,
+     "CNG": 10.16,
+     "Diesel": 11.23,
+     "Strong hybrid": 12.57,
+     "EV": 11.91
+    },
+    {
+     "km_month": 2000,
+     "Petrol": 15.74,
+     "CNG": 13.06,
+     "Diesel": 14.69,
+     "Strong hybrid": 15.38,
+     "EV": 12.65
+    }
+   ],
+   "petrol_breakdown": {
+    "onroad": 12.63,
+    "dep": 5.18,
+    "fuel": 4.54,
+    "ins": 0.98,
+    "svc": 0.5,
+    "total": 11.2
+   },
+   "dep_share": 46
+  }
+ },
+ "match": {
+  "dims": [
+   [
+    "space",
+    "Space and features"
+   ],
+   [
+    "reliability",
+    "Reliability and service"
+   ],
+   [
+    "driving",
+    "Driving and refinement"
+   ],
+   [
+    "running",
+    "Running cost"
+   ],
+   [
+    "safety",
+    "Crash safety"
+   ],
+   [
+    "value",
+    "Value for money"
+   ]
+  ],
+  "channels": {
+   "MO": {
+    "space": 0.3,
+    "reliability": 0.05,
+    "driving": 0.1,
+    "running": 0.1,
+    "safety": 0.15,
+    "value": 0.3
+   },
+   "BT": {
+    "space": 0.1,
+    "reliability": 0.45,
+    "driving": 0.05,
+    "running": 0.25,
+    "safety": 0.05,
+    "value": 0.1
+   },
+   "AC": {
+    "space": 0.2,
+    "reliability": 0.1,
+    "driving": 0.4,
+    "running": 0.1,
+    "safety": 0.1,
+    "value": 0.1
+   }
+  },
+  "models": [
+   {
+    "id": "spresso",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "altok10",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.85,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "kwid",
+    "a": {
+     "space": 0.0,
+     "driving": null,
+     "reliability": 0.2,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "tiago",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.458,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "celerio",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "wagonr",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.683,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "citroenc3",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "grandi10",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.683,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "swift",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.85,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "baleno",
+    "a": {
+     "space": 0.8333333333333334,
+     "driving": 1.0,
+     "reliability": 0.683,
+     "running": 0.85,
+     "safety": 0.452,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "i20",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "altroz",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.85,
+     "safety": 0.765,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "glanza",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 1.0,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "aura",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "dzire",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.683,
+     "running": 0.85,
+     "safety": 0.746,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "amaze",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.925,
+     "running": 0.4,
+     "safety": 0.633,
+     "value": null,
+     "resale": 0.6
+    }
+   },
+   {
+    "id": "punch",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.85,
+     "safety": 0.858,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "magnite",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.4,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "exter",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.683,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "kiger",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.4,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "taisor",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 1.0,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "fronx",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "kylaq",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 0.533,
+     "running": 0.4,
+     "safety": 0.888,
+     "value": null,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "venue",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 1.0,
+     "reliability": 0.7,
+     "running": 0.65,
+     "safety": 0.915,
+     "value": 0.6666666666666666,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "sonet",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.65,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "nexon",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.85,
+     "safety": 0.741,
+     "value": 1.0,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "brezza",
+    "a": {
+     "space": 0.0,
+     "driving": null,
+     "reliability": 0.85,
+     "running": 0.85,
+     "safety": null,
+     "value": 0.0,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "xuv3xo",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 0.5,
+     "running": 0.85,
+     "safety": 0.736,
+     "value": 0.6666666666666666,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "syros",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 0.65,
+     "running": 0.65,
+     "safety": 0.821,
+     "value": 0.6666666666666666,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "slavia",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.2,
+     "running": 0.4,
+     "safety": null,
+     "value": 0.6666666666666666,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "virtus",
+    "a": {
+     "space": 0.0,
+     "driving": null,
+     "reliability": 0.2,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "verna",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.683,
+     "running": 0.4,
+     "safety": 0.622,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "city",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.758,
+     "running": 0.9,
+     "safety": null,
+     "value": 1.0,
+     "resale": 0.6
+    }
+   },
+   {
+    "id": "duster",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.367,
+     "running": 0.9,
+     "safety": 0.849,
+     "value": 0.6666666666666666,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "curvv",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.65,
+     "safety": 0.75,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "victoris",
+    "a": {
+     "space": 0.5,
+     "driving": 0.3333333333333333,
+     "reliability": 0.683,
+     "running": 0.9,
+     "safety": 0.966,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "creta",
+    "a": {
+     "space": 0.3333333333333333,
+     "driving": 0.6666666666666666,
+     "reliability": 0.7,
+     "running": 0.65,
+     "safety": null,
+     "value": 0.3333333333333333,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "seltos",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 0.825,
+     "running": 0.65,
+     "safety": 0.97,
+     "value": 0.6666666666666666,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "grandvitara",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.9,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "hyryder",
+    "a": {
+     "space": 0.0,
+     "driving": null,
+     "reliability": 1.0,
+     "running": 0.9,
+     "safety": null,
+     "value": 0.0,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "kushaq",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.4,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "taigun",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.4,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.45
+    }
+   },
+   {
+    "id": "sierra",
+    "a": {
+     "space": 1.0,
+     "driving": 1.0,
+     "reliability": 0.458,
+     "running": 0.65,
+     "safety": 0.914,
+     "value": 1.0,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "elevate",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 0.758,
+     "running": 0.4,
+     "safety": null,
+     "value": 0.6666666666666666,
+     "resale": 0.6
+    }
+   },
+   {
+    "id": "triber",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.4,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "ertiga",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "rumion",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 1.0,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "carens",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.65,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "xl6",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.85,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "hycross",
+    "a": {
+     "space": 0.0,
+     "driving": null,
+     "reliability": 1.0,
+     "running": 0.9,
+     "safety": 0.847,
+     "value": 0.0,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "invicto",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.9,
+     "safety": 0.843,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "safari",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.65,
+     "safety": 0.808,
+     "value": 1.0,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "scorpion",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "xuv7xo",
+    "a": {
+     "space": 1.0,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": null,
+     "value": 1.0,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "harrier",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 0.65,
+     "safety": 0.808,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "hector",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.35
+    }
+   },
+   {
+    "id": "alcazar",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "thar",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "jimny",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 0.4,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "tharroxx",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": 0.909,
+     "value": 0.6666666666666666,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "gurkha",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.5
+    }
+   },
+   {
+    "id": "hilux",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": 0.6666666666666666,
+     "reliability": 1.0,
+     "running": 0.65,
+     "safety": null,
+     "value": null,
+     "resale": 0.7
+    }
+   },
+   {
+    "id": "tiagoev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": null,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "cometev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 1.0,
+     "safety": null,
+     "value": null,
+     "resale": 0.35
+    }
+   },
+   {
+    "id": "punchev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": 0.946,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "nexonev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": 0.786,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "windsor",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 1.0,
+     "safety": null,
+     "value": null,
+     "resale": 0.35
+    }
+   },
+   {
+    "id": "evitara",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 1.0,
+     "safety": 0.949,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "curvvev",
+    "a": {
+     "space": 0.3333333333333333,
+     "driving": 0.3333333333333333,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": 0.881,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "cretaev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.7,
+     "running": 1.0,
+     "safety": null,
+     "value": null,
+     "resale": 0.8
+    }
+   },
+   {
+    "id": "sierraev",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": 0.862,
+     "value": null,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "be6",
+    "a": {
+     "space": null,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 1.0,
+     "safety": 0.997,
+     "value": null,
+     "resale": 0.75
+    }
+   },
+   {
+    "id": "harrierev",
+    "a": {
+     "space": 0.6666666666666666,
+     "driving": null,
+     "reliability": 0.25,
+     "running": 1.0,
+     "safety": 1,
+     "value": 0.6666666666666666,
+     "resale": 0.55
+    }
+   },
+   {
+    "id": "xev9e",
+    "a": {
+     "space": 0.3333333333333333,
+     "driving": null,
+     "reliability": 0.5,
+     "running": 1.0,
+     "safety": 1,
+     "value": 0.3333333333333333,
+     "resale": 0.75
+    }
+   }
+  ],
+  "service_note": "Biturbo's service order (Toyota > Honda > Hyundai ≈ Maruti > Renault ≈ Skoda > Tata); Kia, Mahindra, MG and Nissan are placed by us and marked as such.",
+  "repro": [
+   {
+    "seg": "csuv",
+    "ch": "MO",
+    "pick": "Tata Nexon",
+    "pos": 1,
+    "of": 7,
+    "top": "Tata Nexon"
+   },
+   {
+    "seg": "csuv",
+    "ch": "AC",
+    "pick": "Hyundai Venue (new)",
+    "pos": 1,
+    "of": 7,
+    "top": "Hyundai Venue (new)"
+   },
+   {
+    "seg": "csuv",
+    "ch": "BT",
+    "pick": "Maruti Brezza (2026 facelift)",
+    "pos": 4,
+    "of": 7,
+    "top": "Hyundai Venue (new)"
+   },
+   {
+    "seg": "msuv",
+    "ch": "MO",
+    "pick": "Tata Sierra",
+    "pos": 1,
+    "of": 11,
+    "top": "Tata Sierra"
+   },
+   {
+    "seg": "msuv",
+    "ch": "AC",
+    "pick": "Tata Sierra",
+    "pos": 1,
+    "of": 11,
+    "top": "Tata Sierra"
+   },
+   {
+    "seg": "msuv",
+    "ch": "BT",
+    "pick": "Kia Seltos (2nd gen)",
+    "pos": 1,
+    "of": 11,
+    "top": "Kia Seltos (2nd gen)"
+   }
+  ]
+ },
+ "jdpower": [
+  {
+   "year": "2015",
+   "owners_purchased": "",
+   "sample": "",
+   "rank1": "Maruti Suzuki 906",
+   "rank2": "",
+   "rank3": "",
+   "note": "Maruti #1 for 16th year",
+   "source": "https://www.jdpower.com/business/press-releases/2015-india-customer-service-index-csi-study-mass-market"
+  },
+  {
+   "year": "2016",
+   "owners_purchased": "",
+   "sample": "",
+   "rank1": "Honda 901 (tie)",
+   "rank2": "Maruti Suzuki 901 (tie)",
+   "rank3": "",
+   "note": "",
+   "source": "https://www.jdpower.com/business/press-releases/j-d-power-2016-india-customer-service-index-csi-study-mass-market-segment"
+  },
+  {
+   "year": "2017",
+   "owners_purchased": "",
+   "sample": "",
+   "rank1": "Hyundai 923",
+   "rank2": "Maruti Suzuki 893 (tie)",
+   "rank3": "Tata 893 (tie)",
+   "note": "",
+   "source": "https://www.jdpower.com/business/press-releases/jd-power-2017-india-customer-service-index-mass-market-study"
+  },
+  {
+   "year": "2019",
+   "owners_purchased": "2016-03..2018-08",
+   "sample": "7177",
+   "rank1": "Hyundai 903",
+   "rank2": "Tata 870",
+   "rank3": "Mahindra 863",
+   "note": "avg spend Rs 5000/visit",
+   "source": "https://www.jdpower.com/business/press-releases/2019-india-customer-service-index-mass-market-study"
+  },
+  {
+   "year": "2021",
+   "owners_purchased": "2018-09..2020-12",
+   "sample": "5313",
+   "rank1": "MG 868",
+   "rank2": "Hyundai 845",
+   "rank3": "Kia 831",
+   "note": "relaunched with NielsenIQ; new weights",
+   "source": "https://www.jdpower.com/business/press-releases/2021-india-customer-service-index-csi-study"
+  },
+  {
+   "year": "2022",
+   "owners_purchased": "2019-07..2021-09",
+   "sample": "5586",
+   "rank1": "MG 860",
+   "rank2": "Honda 852 (tie)",
+   "rank3": "Hyundai 852 / Toyota 852 (tie)",
+   "note": "latest public edition found; full table not published",
+   "source": "https://www.jdpower.com/business/press-releases/2022-india-customer-service-index-csi-study"
+  }
+ ],
+ "predictions": [
+  {
+   "date": "2026-06",
+   "channel": "motoroctane",
+   "video_id": "6Gre7JVfCdA",
+   "claim": "Brezza update due in 3-4 months, likely with under-body CNG freeing the boot",
+   "horizon": "3-4 months",
+   "check_by": "2026-10-31",
+   "status": "hit",
+   "evidence": "its update should come in 3-4 months",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "2026-12-12",
+   "result": "Facelift launched 24 Jul 2026 (earlier than said) from Rs 7.40 lakh, with under-body CNG and a new turbo-petrol",
+   "result_source": "https://www.cardekho.com/india-car-news/2026-maruti-brezza-facelift-launched-find-all-details-including-features-design-powertrain-specifications-and-pricing-here-36369.htm"
+  },
+  {
+   "date": "2026-01",
+   "channel": "biturbomedia",
+   "video_id": "4u0jMB1uE9A",
+   "claim": "Tata Sierra can become the new mid-size SUV segment leader (affect Creta's market)",
+   "horizon": "12 months",
+   "check_by": "2027-01-31",
+   "status": "open",
+   "evidence": "Sierra will affect Creta's market",
+   "kind": "explicit",
+   "boldness": "high",
+   "checked": "2026-12-12",
+   "result": "Trending miss: Oct 2026 Sierra 7,205 units (6th) vs Creta 17,955 (1st)",
+   "result_source": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html"
+  },
+  {
+   "date": "2025-12",
+   "channel": "autocarindia1",
+   "video_id": "dwlskRKYd18",
+   "claim": "2026 Seltos priced from about Rs 11 lakh to about Rs 20 lakh ex-showroom, announced 2 Jan 2026",
+   "horizon": "launch",
+   "check_by": "2026-01-02",
+   "status": "hit",
+   "evidence": "starting at about 11 lakh rupees",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-12",
+   "result": "Launched 2 Jan 2026 at Rs 10.99-19.99 lakh",
+   "result_source": "https://www.autocarindia.com/car-news/new-kia-seltos-launched-at-rs-1099-lakh-438710"
+  },
+  {
+   "date": "2025-12",
+   "channel": "autocarindia1",
+   "video_id": "7FIvX3Jgnig",
+   "claim": "Victoris will sell in large numbers in its first year on introductory pricing",
+   "horizon": "12 months",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "enough for Maruti to move a lot of units",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-12",
+   "result": "147,602 units in its first year (~12,300 a month); No. 2 mid-size SUV in Oct 2026 with 16,792",
+   "result_source": "https://www.autocarindia.com/auto-features/report-card-maruti-victoris-1-year-innings-441208"
+  },
+  {
+   "date": "2025-12",
+   "channel": "autocarindia1",
+   "video_id": "SdOEiO6PKAs",
+   "claim": "Hyundai Creta 'continues to rule' its segment",
+   "horizon": "12 months",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "continues to rule",
+   "kind": "implicit",
+   "boldness": "low",
+   "checked": "2026-12-12",
+   "result": "Still No. 1 in Oct 2026 (17,955), but segment share fell from 23.3% to 18.9% and Nov 2026 sales were down 20% YoY",
+   "result_source": "https://www.cartoq.com/car-news/hyundai-creta-mid-size-suv-sales-october-2026/"
+  },
+  {
+   "date": "2026-04",
+   "channel": "biturbomedia",
+   "video_id": "uvef6HRk2MQ",
+   "claim": "New Renault Duster is not a Creta killer",
+   "horizon": "12 months",
+   "check_by": "2027-04-30",
+   "status": "hit",
+   "evidence": "NOT a Creta killer",
+   "kind": "implicit",
+   "boldness": "medium",
+   "checked": "2026-12-12",
+   "result": "601 units in Oct 2026 vs Creta 17,955; MotorOctane ranked it No. 2 of its 10-car test",
+   "result_source": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html"
+  },
+  {
+   "date": "2026-06",
+   "channel": "motoroctane",
+   "video_id": "6Gre7JVfCdA",
+   "claim": "Brezza buyers should wait for the update (CNG boot space)",
+   "horizon": "3-4 months",
+   "check_by": "2026-10-31",
+   "status": "hit",
+   "evidence": "wait for the update",
+   "kind": "implicit",
+   "boldness": "medium",
+   "checked": "2026-12-12",
+   "result": "The July 2026 facelift moved the CNG tank under the body, fixing the boot complaint",
+   "result_source": "https://www.cardekho.com/india-car-news/maruti-brezza-facelift-new-vs-old-whats-different-in-the-2026-update-36395.htm"
+  },
+  {
+   "date": "2026-01",
+   "channel": "biturbomedia",
+   "video_id": "4u0jMB1uE9A",
+   "claim": "Sierra will take sales from the Creta",
+   "horizon": "12 months",
+   "check_by": "2027-01-31",
+   "status": "unclear",
+   "evidence": "will affect Creta's market",
+   "kind": "implicit",
+   "boldness": "medium",
+   "checked": "2026-12-12",
+   "result": "Creta share fell 4.4 points YoY, but Seltos (+88%) and Victoris (+24%) grew far more than the Sierra; cause can't be isolated",
+   "result_source": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html"
+  }
+ ]
+}

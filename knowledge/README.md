@@ -4,7 +4,8 @@ What car YouTube reviewers say, collected with the `youtube-channel-insights` sk
 
 - `channels/` - one file per channel: how it judges cars, recurring likes and dislikes, bias check, videos read.
 - `cars/` - one file per model: every reviewer's verdict, then a consensus paragraph.
-- `predictions.csv` - dated, checkable predictions (launches, prices, sales), marked hit/miss once due.
+- `predictions.csv` - dated, checkable predictions (launches, prices, sales), including implicit calls, with boldness and a hit/miss/open result and source.
+- `research/` - `hypotheses.md` (the research plan: falsifiable hypotheses for each analysis), `findings.md` (results, verdicts and caveats) and `data/` (each CSV with a `.source.txt` naming where it came from). `scripts/build_research.py` reads these.
 
 Rule of thumb: one reviewer's verdict is an opinion; agreement across independent reviewers, and long-term ownership evidence, count for more.
 

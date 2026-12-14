@@ -1,0 +1,11 @@
+model,powertrain,type,city,highway,overall,claimed,source
+Kia Sonet,1.5 diesel AT,diesel,13.8,18.8,16.3,18.6,Autocar road test (Sep 2025)
+Maruti Fronx,1.2 petrol MT,na_petrol,13.5,20,16.75,21.79,Autocar road test (Sep 2025)
+Kia Seltos (1st gen),1.5 diesel MT,diesel,15.3,19.1,17.2,20.7,Autocar road test (Sep 2025)
+Toyota Hyryder,1.5 strong hybrid e-CVT,hybrid,,,21.57,27.97,Autocar road test (Sep 2025)
+Maruti Grand Vitara,1.5 strong hybrid e-CVT,hybrid,,,22.08,27.97,Autocar road test (Sep 2025)
+Kia Seltos (2026),1.5 petrol IVT,na_petrol_auto,10.31,14.22,12.27,17.7,Autocar fuel test Feb 2026 (claimed assumed same as Creta IVT)
+Kia Seltos (2026),1.5 turbo DCT,turbo_auto,9.27,14.76,12.02,17.5,Autocar fuel test May 2026
+Hyundai Creta,1.5 petrol CVT,na_petrol_auto,11.17,15.05,13.11,17.7,Autocar tested
+Hyundai Creta N Line,1.5 turbo DCT,turbo_auto,11.62,14.5,13.06,18.4,Autocar tested
+Maruti Victoris,1.5 petrol (long term),na_petrol,8.9,13.7,11.3,21.1,Autocar 5000 km long term (claimed approx)

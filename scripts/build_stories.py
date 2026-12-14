@@ -1,4 +1,4 @@
-"""Build data/stories.json: six narratives on how India's car market got here (2000-2026)
+"""Build data/stories.json: seven narratives on how India's car market got here (2000-2026)
 and where it may go (2030-2036).
 
 Numbers marked est=True are approximate (secondary sources disagree, or the figure is from
@@ -103,6 +103,21 @@ stories = [
  "watch": ["Used-car loan growth", "Luxury EV share", "Import-duty changes from trade deals"],
  "links": {"segs": ["entry", "lux1", "lux2"], "text": "Biturbo's salary rule (EMI ≤ 15% of income) is on the What can I afford tab."},
  "sources": [S("Indian Blue Book via Poonawalla Fincorp: used-to-new ratio 1.4","https://poonawallafincorp.com/blogs/pre-owned-car-loan/major-growth-of-used-car-market-in-india"),S("S&P Global: used cars 9.5M by 2030","https://aftermarketinsight.spglobal.com/news/4903/indias-pre-owned-car-market-projected-to-grow-to-95-million-units-by-2030-study"),S("Autocar India: used cars 10M by FY31 (Redseer)","https://www.autocarindia.com/car-news/indias-used-car-market-to-reach-10-million-units-by-fy31-redseer-report-439745"),S("Autocar India: FY26 luxury car sales","https://www.autocarindia.com/industry/bmw-surpasses-mercedes-benz-in-q4-fy2026-luxury-car-sales-439398"),S("AckoDrive: BMW passes Mercedes in H1 2026","https://ackodrive.com/news/bmw-surpasses-mercedes-in-indian-luxury-car-sales-during-h1-2026/"),S("India Briefing: GST reform and car prices","https://www.india-briefing.com/news/india-gst-reform-makes-automobiles-cheaper-39856.html")]
+},
+{
+ "id": "real", "title": "Cars got cheaper, not dearer",
+ "deck": "Sticker prices rose, but slower than everything else. Adjusted for inflation, most popular cars cost less than when they launched, and carry far more safety kit.",
+ "hero": [["−61%", "real price of a base Swift, 2005 to 2026"], ["₹14.8L", "the 2005 Swift's ₹3.87 lakh in 2026 rupees"], ["3.8×", "general prices since 2005 (CPI)"]],
+ "chart": {"type": "pairs", "title": "Starting price then (in 2026 rupees) vs today, ₹ lakh", "unit": "L", "keys": ["Then, inflation-adjusted", "Today"],
+   "rows": [["Swift '05", [14.8, 5.79], 0], ["800→Alto '05", [8.0, 3.70], 1], ["Innova '05", [25.9, 19.5], 0], ["Creta '15", [14.6, 10.96], 0], ["Seltos '19", [13.6, 10.99], 0]]},
+ "then": "A 2005 Swift started at ₹3.87 lakh and a 2015 Creta at ₹8.59 lakh. Neither had to carry six airbags, ESC, BS6 emissions hardware or crash-test-ready structures; ABS and airbags were extras on most cars.",
+ "now": "General prices have risen about 3.8 times since 2005 (World Bank CPI for India), but car prices rose far less, and the September 2025 GST cut took 8–10% off small cars. In 2026 rupees, a base Swift costs 61% less than in 2005, and a base Creta or Seltos about 20–25% less than at launch. The 'disappearing ₹5 lakh car' is mostly a nominal illusion: ₹5 lakh today is worth what ₹1.3 lakh was in 2005. Two things did rise: the spread between base and top variants (top Creta now about 1.87× the base, against 1.58× in 2015), and the class buyers choose.",
+ "timeline": [["2005","Swift launches at ₹3.87–4.85 lakh; Innova at ₹6.76 lakh"],["2015","Creta launches at ₹8.59–13.6 lakh"],["2019","Seltos launches at ₹9.69–15.99 lakh"],["2019–22","ABS, airbags, BS6 and dual airbags raise costs"],["Sep 2025","GST 2.0 cuts small-car tax to 18%"],["2026","Base Swift ≈ ₹5.8L, Creta ₹10.96L, Seltos ₹10.99L"]],
+ "next": "Safety and efficiency rules (CAFE III from April 2027, possible six-airbag and ADAS mandates) will push real prices up again a little. Competition and localisation push them down. The bigger change for buyers is the widening variant ladder: the base price is cheap in real terms, but most buyers pay for the middle and top variants.",
+ "scenarios": [["Real prices fall","−2% a year","Competition from new entrants and cheaper batteries"],["Base","Flat in real terms","Rules add cost, scale and competition offset it"],["Real prices rise","+2% a year","CAFE III and safety mandates hit small cars hardest"]],
+ "watch": ["CAFE III compliance costs from April 2027", "Base-to-top variant spread on new launches", "Any six-airbag mandate"],
+ "links": {"segs": ["hatch", "msuv"], "text": "Variant spreads and crash-test coverage are on the Reality check tab."},
+ "sources": [S("CarDekho: Swift prices since 2005","https://cardekho.com/india-car-news/watch-heres-how-the-prices-of-the-maruti-swift-have-gone-up-over-the-years-since-2005-32585.htm"),S("CarDekho: 20 years of the Innova","https://www.cardekho.com/news/general/20-years-of-toyota-innova-in-india-a-look-back-at-how-it-started-and-how-its-going-34827.htm"),S("Autocar India: Creta launched at ₹8.59 lakh (2015)","https://www.autocarindia.com/car-news/hyundai-creta-launched-at-rs-859-lakh-396380"),S("Autocar India: Seltos launched at ₹9.69 lakh (2019)","https://autocarindia.com/car-news/kia-seltos-launched-at-rs-969-lakh-413867"),S("officialdata.org: India inflation (World Bank CPI)","https://www.officialdata.org/india/inflation/2000"),S("CarWale: Maruti 800 (2000–2008) price","https://www.carwale.com/compare-cars/honda-city-vs-maruti-suzuki-800-2000-2008/")]
 },
 ]
 pathlib.Path("data/stories.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=1))

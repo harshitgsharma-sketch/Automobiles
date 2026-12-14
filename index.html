@@ -162,6 +162,33 @@ td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
 .btn:hover{background:var(--surface-2)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin-top:18px;font-size:13px;flex-wrap:wrap}
 .pn a{text-decoration:none}
+/* research views */
+.facts{display:flex;flex-direction:column;gap:6px}
+.fact{display:grid;grid-template-columns:104px 1fr;gap:8px;font-size:12px;color:var(--ink-2);border-bottom:1px solid var(--line);padding:6px 0}
+.fact b{color:var(--ink);font-weight:600}.fact i{color:var(--ink-3)}
+.lnk{border:0;background:none;padding:0;color:var(--focus);cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:2px}
+.hb{display:flex;flex-direction:column;gap:2px;margin:6px 0}
+.hbr{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:8px;align-items:center;font-size:12px}
+.hbl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbt{height:12px;background:var(--surface-2);border-radius:3px;overflow:hidden}
+.hbt i{display:block;height:100%;background:var(--c1);border-radius:3px}
+.hbt i.cold{background:var(--line-2)}.hbt i.cev{background:var(--ev)}.hbt i.cgood{background:var(--c3)}.hbt i.ca{background:var(--c1)}.hbt i.cb{background:var(--c2)}
+.hbv{font-weight:600;font-size:12px;white-space:nowrap;min-width:64px;text-align:right}
+.hbn{font-size:11px;color:var(--ink-3);margin:0 0 5px}
+.sn{text-align:center;font-weight:700;width:36px}.sn.s2,.sn.s1{color:var(--c3)}.sn.s-1{color:var(--c2)}.sn.s0{color:var(--ink-3)}
+.st.agree,.st.hit{border-color:var(--c3);color:var(--c3)}.st.disagree,.st.miss{border-color:var(--c2);color:var(--c2)}.st.partly,.st.unclear{border-color:var(--amber);color:var(--amber)}
+.chart .sc1{fill:var(--c1);fill-opacity:.55;stroke:var(--c1);stroke-width:1.5}
+.cbar{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.cl{font-size:13px}.ct{display:flex;height:18px;border-radius:4px;overflow:hidden;background:var(--surface-2)}.ct i{display:block;height:100%}
+.cv{font-weight:600;text-align:right}
+.ctab input{width:84px;padding:5px 7px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface)}
+.form select{padding:7px 10px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);max-width:200px}
+.sliders{display:grid;grid-template-columns:auto 1fr 20px;gap:8px 12px;align-items:center;font-size:13px;color:var(--ink-2)}
+.sliders input{width:100%;accent-color:var(--ink)}.sliders output{font-weight:600;color:var(--ink)}
+.mrow{gap:10px}.mrow .nm{flex:0 1 220px}.mbar{flex:1 1 auto;display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--surface-2);min-width:80px}.mbar i{display:block;height:100%}
+.rv{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:8px}.rv.best{border-color:var(--ink-3);background:var(--surface-2)}
+.kpi .of{font-size:15px;color:var(--ink-3);font-weight:500}
+@media(max-width:640px){.cbar{grid-template-columns:1fr 64px}.cbar .ct{grid-column:1/-1;order:3}.mrow .count{display:none}.fact{grid-template-columns:1fr}}
 :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 footer{margin-top:30px;font-size:12px;color:var(--ink-3)}
 @media(max-width:640px){.wrap{padding:14px 16px 50px}.seg button,.row,nav a{min-height:40px}.filters input[type=search],.filters select{min-width:0;flex:1 1 100%}.kpi .v{font-size:22px}}
@@ -182,12 +209,13 @@ footer{margin-top:30px;font-size:12px;color:var(--ink-3)}
   </div>
 </header>
 <nav id="tabs" aria-label="Sections">
-  <a href="#stories">Stories</a><a href="#ladder">Ladder</a><a href="#afford">What can I afford</a><a href="#reviewers">Reviewers</a><a href="#predictions">Predictions</a><a href="#about">About</a>
+  <a href="#stories">Stories</a><a href="#ladder">Ladder</a><a href="#afford">What can I afford</a><a href="#cost">Cost</a><a href="#match">Match</a><a href="#reviewers">Reviewers</a><a href="#reality">Reality check</a><a href="#predictions">Predictions</a><a href="#about">About</a>
 </nav>
 <main id="view" aria-live="polite"></main>
 <footer id="foot"></footer>
 </div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="drh"></aside>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=5"></script>
+<script src="research.js?v=2"></script>
 </body>
 </html>

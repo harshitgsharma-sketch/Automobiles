@@ -1,0 +1,37 @@
+model_id,model,adult_stars,adult_32,child_stars,child_49,note
+xev9e,Mahindra XEV 9e,5,32.00,5,45.00,
+harrierev,Tata Harrier EV,5,32.00,5,45.00,
+be6,Mahindra BE 6,5,31.97,5,45.00,
+seltos,Kia Seltos (2026),5,31.70,5,45.00,
+victoris,Maruti Victoris,5,31.66,5,43.00,
+evitara,Maruti e Vitara,5,31.49,5,43.00,
+punchev,Tata Punch EV,5,31.46,5,45.00,
+,Mahindra XEV 9S,5,31.15,5,45.00,Nov 2026
+venue,Hyundai Venue (new),5,31.15,5,44.46,
+sierra,Tata Sierra,5,31.14,5,44.43,source conflict 31.14 vs 31.4
+tharroxx,Mahindra Thar Roxx,5,31.09,5,45.00,
+kylaq,Skoda Kylaq,5,30.88,5,45.00,
+,Hyundai Tucson,5,30.84,5,41.00,
+curvvev,Tata Curvv EV,5,30.81,5,44.83,
+sierraev,Tata Sierra EV,5,30.62,5,45.00,Nov 2026
+punch,Tata Punch,5,30.58,5,45.00,
+duster,Renault Duster (new),5,30.49,5,45.00,
+hycross,Toyota Innova Hycross,5,30.47,5,45.00,
+invicto,Maruti Invicto,5,30.43,5,44.90,
+,Mahindra XUV400,5,30.38,5,43.00,
+syros,Kia Syros,5,30.21,5,44.42,
+harrier,Tata Harrier,5,30.08,5,44.54,
+safari,Tata Safari,5,30.08,5,44.54,Dec 2023
+nexonev,Tata Nexon EV,5,29.86,5,44.95,
+altroz,Tata Altroz,5,29.65,5,44.90,
+curvv,Tata Curvv,5,29.50,5,43.66,
+dzire,Maruti Dzire,5,29.46,5,41.57,
+nexon,Tata Nexon,5,29.41,5,43.83,
+xuv3xo,Mahindra XUV 3XO,5,29.36,5,43.00,
+,VinFast VF7,5,28.54,5,45.25,
+amaze,Honda Amaze,5,28.33,4,40.81,
+verna,Hyundai Verna,5,28.22,5,44.00,
+,VinFast VF6,5,27.13,5,44.41,
+,Citroen Aircross,5,27.05,4,40.00,stars conflict between sources
+baleno,Maruti Baleno (6 airbags),4,26.52,4,34.81,child stars 4 vs 3 conflict
+,Citroen Basalt,4,26.19,4,35.90,

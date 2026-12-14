@@ -89,6 +89,7 @@ function openModel(id) {
       <div class="v">${esc(v.v)}</div>
       ${v.pros ? `<div class="pc"><b>+</b> ${esc(v.pros)}</div>` : ''}${v.cons ? `<div class="pc"><b>−</b> ${esc(v.cons)}</div>` : ''}</div>`).join('')
       : '<div class="note">No verdict yet from the channels studied. Study another channel with the youtube-channel-insights skill to fill this in.</div>'}
+    ${typeof modelFacts === 'function' ? modelFacts(m) : ''}
     ${peers.length ? `<h3>Nearby in this segment</h3>${peers.map(p => `<button class="row" data-m="${p.id}"><span class="nm">${esc(p.name)}</span>${pips(p)}<span class="pr">${priceHTML(p)}</span></button>`).join('')}` : ''}
     <div class="note warn">Prices are indicative. Sources disagree and city prices vary; confirm with the maker's site or a dealer.</div>`;
   dr.classList.add('open'); document.body.classList.add('dopen');
@@ -144,14 +145,7 @@ function reviewers() {
       <li><strong>Maruti Victoris:</strong> dependable but underpowered, everyone agrees. Autocar's long-term car averaged 13.7 km/l highway, 8.9 city.</li>
       <li><strong>Compact SUVs:</strong> no consensus: Nexon (value), Venue (all-round), Brezza (dependability), Kylaq (fun).</li>
       <li><strong>Long-term view:</strong> Biturbo skips direct-injection (GDI) turbo petrols for 10-year ownership (Slavia, Virtus) and ranks Toyota and Honda service highest, Tata lowest.</li>
-    </ul><p>Full notes: <a href="https://github.com/harshitgsharma-sketch/Automobiles/tree/main/knowledge">knowledge/</a> in the repository.</p></section>`;
-}
-
-function predictions() {
-  $('#view').innerHTML = `<section class="card"><h2>Dated predictions</h2><p class="hint">Checkable claims made in the videos, logged so the reviewers can be scored later.</p>
-    <div class="tw"><table><thead><tr><th>Said</th><th>Channel</th><th>Claim</th><th>Check by</th><th>Status</th></tr></thead><tbody>
-    ${D.predictions.map(p => { const ch = Object.values(D.channels).find(c => c.handle.toLowerCase() === p.channel.toLowerCase()); return `<tr><td>${esc(p.date)}</td><td>${esc(ch ? ch.name : p.channel)}</td><td>${esc(p.claim)} <a href="${yt(p.video_id)}" target="_blank" rel="noopener">video</a></td><td>${esc(p.check_by)}</td><td><span class="st">${esc(p.status)}</span></td></tr>`; }).join('')}
-    </tbody></table></div></section>`;
+    </ul><p>How often they agree, whether their rankings track sales, and how their claims turned out: see <a href="#reality">Reality check</a> and <a href="#predictions">Predictions</a>. Full notes: <a href="https://github.com/harshitgsharma-sketch/Automobiles/tree/main/knowledge">knowledge/</a> in the repository.</p></section>`;
 }
 
 function about() {
@@ -160,6 +154,7 @@ function about() {
     <h2>Caveats</h2><ul>
       <li><strong>Prices are indicative.</strong> Sources disagree and prices change often. A <span class="est">≈</span> marks an estimate where no current 2026 listing was found. Always confirm with the maker's site or a dealer.</li>
       <li><strong>Coverage is uneven.</strong> Three channels and about 25 videos so far, mostly mid-size and compact SUVs. Luxury and EV verdicts are thin.</li>
+      <li><strong>Reality check, Cost and Match</strong> come from <code>scripts/build_research.py</code> and the research notes in <code>knowledge/research/</code> (hypotheses, findings, and the raw data with a source for every file). Insurance, service, EV efficiency and some hybrid prices are estimates and marked ≈.</li>
       <li><strong>Video dates are approximate</strong>, worked out from YouTube's “N months ago”.</li>
       <li>Hindi transcripts were read directly or through YouTube's auto-translation; a few figures may be misheard.</li>
       <li>Not financial advice.</li></ul>
@@ -167,9 +162,9 @@ function about() {
     <h2>Update it</h2><p>Edit <code>scripts/build_data.py</code> and run <code>python3 scripts/build_data.py</code>; study a new channel by giving Claude its @handle.</p></section>`;
 }
 
-const routes = { stories: () => storiesIndex(), ladder, afford, reviewers, predictions, about };
+const routes = { stories: () => storiesIndex(), ladder, afford, cost: () => cost(), match: () => match(), reviewers, reality: () => reality(), predictions: () => scorecard(), about };
 function route() {
-  hideTT();
+  hideTT(); closeDrawer();
   const h = location.hash.slice(1) || 'stories';
   const r = h.split('-')[0];
   const key = r === 'story' ? 'stories' : routes[r] ? r : (r === 'seg' ? 'ladder' : 'stories');
@@ -184,8 +179,8 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 window.addEventListener('hashchange', route);
 
-Promise.all([fetch('data/cars.json').then(r => r.json()), fetch('data/stories.json').then(r => r.json())]).then(([d, st]) => {
-  D = d; ST = st;
+Promise.all([fetch('data/cars.json').then(r => r.json()), fetch('data/stories.json').then(r => r.json()), fetch('data/research.json').then(r => r.json())]).then(([d, st, rs]) => {
+  D = d; ST = st; RS = rs;
   $('#foot').innerHTML = `Data updated ${esc(d.updated)} · Reviewer notes from MotorOctane, Biturbo Media and Autocar India · <a href="https://github.com/harshitgsharma-sketch/Automobiles">Source on GitHub</a>`;
   route();
 }).catch(() => { $('#view').innerHTML = '<div class="card">Could not load the dashboard data.</div>'; });
@@ -321,7 +316,7 @@ let rzT; window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setT
 
 function storiesIndex() {
   $('#view').innerHTML = `<section class="intro"><h2>How India's car market got here, and where it is going</h2>
-    <p>Six stories, each covering about 25 years of history (2000–2026) and an outlook to the early 2030s with three scenarios. Numbers come from SIAM, FADA and industry reports and are linked in each story; approximate figures are marked.</p></section>
+    <p>Seven stories, each covering about 25 years of history (2000–2026) and an outlook to the early 2030s with three scenarios. Numbers come from SIAM, FADA and industry reports and are linked in each story; approximate figures are marked.</p></section>
     <div class="stgrid">${ST.stories.map((s, i) => `<a class="card stc" href="#story-${s.id}"><div class="count">Story ${i + 1}</div><h2>${esc(s.title)}</h2>
       <div class="big2">${esc(s.hero[0][0])}</div><div class="count">${esc(s.hero[0][1])}</div><p class="blurb">${esc(s.deck)}</p><span class="more">Read the story →</span></a>`).join('')}</div>`;
 }

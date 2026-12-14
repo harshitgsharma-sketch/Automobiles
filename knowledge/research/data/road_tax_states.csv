@@ -1,0 +1,13 @@
+state,petrol_upto5,petrol_5to10,petrol_10to20,petrol_above20,tax_cess_multiplier,diesel_extra_pts,cng_note,ev_rate_10to20,ev_note
+Delhi,4,7,10,10,1.0,2.5,,0,"waiver up to Rs 30L, 1 Jul 2026 - 31 Mar 2030; slabs <6L/6-10L/>10L"
+Maharashtra,11,11,12,13,1.02,2,"CNG 8/8/9/10",0,waiver to Mar 2030
+Karnataka,13,14,17,18,1.11,0,,8,"EV 5% <=10L, 8% 10-25L, 10% >25L from Apr 2026"
+Tamil Nadu,12,13,18,20,1.0,0,,0,waiver to Dec 2027
+Kerala,10,13,16,22,1.0,0,,5,"EV 3/5/10/15% from Jul 2026; 10-20L petrol band 15-17%"
+Telangana,13,14,18,20.5,1.0,0,,0,waiver ends 31 Dec 2026 unless extended
+Uttar Pradesh,9,9,11,11,1.0,0,,0,waiver to Oct 2027
+Haryana,5,6.5,8,10,1.0,0,"CNG 20% rebate",0,"0% up to 30L"
+Gujarat,6,6,6,6,1.0,0,,1,flat
+West Bengal,10,10,10,10,1.0,0,,10,"EV treatment not stated; minimum Rs 40k-1L"
+Rajasthan,7.5,9.5,10,10,1.125,2,,0,waiver to Aug 2027
+Punjab,9.5,9.5,10.75,12.5,1.0,0,,0,"waiver to Feb 2027; +1% social security surcharge"

@@ -1,0 +1,8 @@
+pair,maker_a,model_a,sales_2025_a,maker_b,model_b,sales_2025_b,ratio_a_to_b,price_note,shared
+Baleno/Glanza,Maruti,Baleno,172556,Toyota,Glanza,54440,3.17,"Glanza ~Rs 25k dearer in comparable variants",K12 1.2 petrol; same body
+Fronx/Taisor,Maruti,Fronx,179894,Toyota,Urban Cruiser Taisor,36268,4.96,"Taisor non-turbo slightly dearer; turbo identical",1.2 petrol / 1.0 turbo
+Ertiga/Rumion,Maruti,Ertiga,192025,Toyota,Rumion,20723,9.27,"Ertiga 8.80-12.94L vs Rumion 9.56-13.86L (up to ~70k more)",K15 1.5 petrol
+Grand Vitara/Hyryder,Maruti,Grand Vitara,104209,Toyota,Urban Cruiser Hyryder,85710,1.22,"Hyryder ~Rs 25k dearer",1.5 petrol + Toyota strong hybrid
+Invicto/Hycross,Maruti,Invicto,3946,Toyota,Innova Hycross,73244,0.054,"Invicto slightly cheaper; only top hybrid trims",Toyota 2.0 strong hybrid
+Slavia/Virtus,Skoda,Slavia,13471,Volkswagen,Virtus,22844,0.59,,MQB-A0-IN 1.0/1.5 TSI
+Kushaq/Taigun,Skoda,Kushaq,10744,Volkswagen,Taigun,15715,0.68,,MQB-A0-IN 1.0/1.5 TSI
