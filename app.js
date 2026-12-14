@@ -84,11 +84,13 @@ function openModel(id) {
     <div class="big">${priceHTML(m)}<span style="font-size:14px;font-weight:500;color:var(--ink-2)"> onwards</span></div>
     <div class="count">${m.fuels.join(' · ')} · ${m.p === 'e' ? 'estimated price, no current listing found' : 'starting ex-showroom price seen in a 2026 listing'}</div>
     ${m.note ? `<div class="note">${esc(m.note)}</div>` : ''}
+    ${(() => { const tw = typeof RS !== 'undefined' && RS && RS.twin_of[m.id]; const o = tw ? D.models.find(x => x.id === tw) : peers[0]; return `<div class="chips" style="margin-top:10px"><a class="btn" href="#compare?c=${m.id}${o ? ',' + o.id : ''}">Compare${o ? ' with ' + esc(o.name.replace(/ \(.*\)/, '')) : ''} →</a></div>`; })()}
     <h3>What reviewers say</h3>
     ${m.verdicts.length ? m.verdicts.map(v => `<div class="vc"><div class="top"><span class="pip ${v.ch}">${v.ch[0]}</span>${esc(D.channels[v.ch].name)} · ${esc(v.date)} · <a href="${yt(v.vid)}" target="_blank" rel="noopener">watch</a></div>
       <div class="v">${esc(v.v)}</div>
       ${v.pros ? `<div class="pc"><b>+</b> ${esc(v.pros)}</div>` : ''}${v.cons ? `<div class="pc"><b>−</b> ${esc(v.cons)}</div>` : ''}</div>`).join('')
       : '<div class="note">No verdict yet from the channels studied. Study another channel with the youtube-channel-insights skill to fill this in.</div>'}
+    ${m.consensus ? `<h3>Consensus</h3><p class="blurb">${esc(m.consensus)} <a href="https://github.com/harshitgsharma-sketch/Automobiles/blob/main/${esc(m.kfile)}" target="_blank" rel="noopener">Full notes</a></p>` : ''}
     ${typeof modelFacts === 'function' ? modelFacts(m) : ''}
     ${peers.length ? `<h3>Nearby in this segment</h3>${peers.map(p => `<button class="row" data-m="${p.id}"><span class="nm">${esc(p.name)}</span>${pips(p)}<span class="pr">${priceHTML(p)}</span></button>`).join('')}` : ''}
     <div class="note warn">Prices are indicative. Sources disagree and city prices vary; confirm with the maker's site or a dealer.</div>`;
@@ -137,15 +139,10 @@ function reviewers() {
   $('#view').innerHTML = `<div class="chs">${Object.entries(C).map(([k, c]) => `<section class="card"><div class="sh"><span class="pip ${k}">${k[0]}</span><h2>${esc(c.name)}</h2><span class="band"><a href="https://www.youtube.com/@${esc(c.handle)}" target="_blank" rel="noopener">@${esc(c.handle)}</a></span></div>
       <p class="hint">${esc(c.subs)} subscribers · ${esc(c.videos)} videos · ${c.read} read · ${n(k)} verdicts here</p>
       <p class="blurb">${esc(c.style)}</p><h3>Weighs most</h3><ul>${c.weighs.map(w => `<li>${esc(w)}</li>`).join('')}</ul>
-      <h3>Bias check</h3><p class="blurb">${esc(c.bias)}</p></section>`).join('')}</div>
-    <section class="card prose" style="margin-top:14px;max-width:none"><h2>Where they agree and disagree</h2><ul>
-      <li><strong>Kia Seltos is the safe all-rounder.</strong> MotorOctane rates it best value, Biturbo says it suits most buyers, and Autocar calls it an evolution of a winning formula.</li>
-      <li><strong>Tata Sierra wins the showroom test.</strong> Autocar and MotorOctane put it first; Biturbo agrees on the product but discounts Tata service and the non-turbo petrol engine.</li>
-      <li><strong>Toyota Hyryder is the sharpest split.</strong> Last of 8 on MotorOctane's feature checklist, first on Biturbo's 10-year dependability list.</li>
-      <li><strong>Maruti Victoris:</strong> dependable but underpowered, everyone agrees. Autocar's long-term car averaged 13.7 km/l highway, 8.9 city.</li>
-      <li><strong>Compact SUVs:</strong> no consensus: Nexon (value), Venue (all-round), Brezza (dependability), Kylaq (fun).</li>
-      <li><strong>Long-term view:</strong> Biturbo skips direct-injection (GDI) turbo petrols for 10-year ownership (Slavia, Virtus) and ranks Toyota and Honda service highest, Tata lowest.</li>
-    </ul><p>How often they agree, whether their rankings track sales, and how their claims turned out: see <a href="#reality">Reality check</a> and <a href="#predictions">Predictions</a>. Full notes: <a href="https://github.com/harshitgsharma-sketch/Automobiles/tree/main/knowledge">knowledge/</a> in the repository.</p></section>`;
+      <h3>Bias check</h3><p class="blurb">${esc(c.bias)}</p>
+      ${typeof reviewerCards === 'function' ? reviewerCards(k) : ''}
+      <p class="hint" style="margin-top:10px"><a href="https://github.com/harshitgsharma-sketch/Automobiles/blob/main/${esc(c.file)}" target="_blank" rel="noopener">Full channel notes</a></p></section>`).join('')}</div>
+    ${typeof agreementBlock === 'function' ? agreementBlock() : ''}`;
 }
 
 function about() {
@@ -159,17 +156,19 @@ function about() {
       <li>Hindi transcripts were read directly or through YouTube's auto-translation; a few figures may be misheard.</li>
       <li>Not financial advice.</li></ul>
     <h2>Price sources (December 2026)</h2><ul>${D.sources.map(s => `<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ul>
-    <h2>Update it</h2><p>Edit <code>scripts/build_data.py</code> and run <code>python3 scripts/build_data.py</code>; study a new channel by giving Claude its @handle.</p></section>`;
+    <h2>Update it</h2><p>Edit <code>scripts/build_data.py</code>, then run <code>build_data.py</code>, <code>build_stories.py</code> and <code>build_research.py</code> in <code>scripts/</code>. Study a new channel by giving Claude its @handle. Consensus paragraphs come from <code>knowledge/cars/</code>.</p></section>`;
 }
 
-const routes = { stories: () => storiesIndex(), ladder, afford, cost: () => cost(), match: () => match(), reviewers, reality: () => reality(), predictions: () => scorecard(), about };
+const routes = { stories: () => storiesIndex(), ladder, afford, cost: () => cost(), match: () => match(), compare: () => compare(), reviewers, reality: () => reality(), predictions: () => scorecard(), about };
 function route() {
   hideTT(); closeDrawer();
-  const h = location.hash.slice(1) || 'stories';
+  const h = location.hash.slice(1).split('?')[0] || 'stories';
   const r = h.split('-')[0];
   const key = r === 'story' ? 'stories' : routes[r] ? r : (r === 'seg' ? 'ladder' : 'stories');
   document.querySelectorAll('#tabs a').forEach(a => { const on = a.getAttribute('href') === '#' + key; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+  const nv = $('#tabs'), on = $('#tabs a.on'); if (on && nv.scrollWidth > nv.clientWidth) nv.scrollLeft = on.offsetLeft - nv.offsetLeft - (nv.clientWidth - on.offsetWidth) / 2;
   if (r === 'story') storyPage(h.slice(6)); else routes[key]();
+  if (r !== 'story' && h.includes('-')) setTimeout(() => document.getElementById(h)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 30);
 }
 
 document.addEventListener('click', e => {
@@ -317,7 +316,8 @@ let rzT; window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setT
 function storiesIndex() {
   $('#view').innerHTML = `<section class="intro"><h2>How India's car market got here, and where it is going</h2>
     <p>Seven stories, each covering about 25 years of history (2000–2026) and an outlook to the early 2030s with three scenarios. Numbers come from SIAM, FADA and industry reports and are linked in each story; approximate figures are marked.</p></section>
-    <div class="stgrid">${ST.stories.map((s, i) => `<a class="card stc" href="#story-${s.id}"><div class="count">Story ${i + 1}</div><h2>${esc(s.title)}</h2>
+    ${typeof rulesBand === 'function' ? rulesBand() : ''}
+    <h2 class="sech">Seven stories</h2><div class="stgrid">${ST.stories.map((s, i) => `<a class="card stc" href="#story-${s.id}"><div class="count">Story ${i + 1}</div><h2>${esc(s.title)}</h2>
       <div class="big2">${esc(s.hero[0][0])}</div><div class="count">${esc(s.hero[0][1])}</div><p class="blurb">${esc(s.deck)}</p><span class="more">Read the story →</span></a>`).join('')}</div>`;
 }
 function storyPage(id) {

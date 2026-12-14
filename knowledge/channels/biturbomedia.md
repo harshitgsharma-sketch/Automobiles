@@ -35,4 +35,6 @@ Studied 2026-12-06. 738K subscribers, ~300 videos, Hindi with English auto-trans
 - **Overhyped:** Defender "a little overhyped" (status buyers), still capable.
 
 ## Track record
-Open prediction logged: Sierra becoming the segment leader.
+Settled December 2026 (`../predictions.csv`): 1 hit, 1 open, 1 unclear. Hit: the new Duster is not a Creta killer (601 units in Oct 2026). Open, trending miss: the Sierra as segment leader (7,205 vs the Creta's 17,955 in Oct 2026; due Jan 2027). Unclear: whether the Sierra took Creta sales.
+
+Research (`../research/findings.md`): its dependability ranking acts partly as a service-network score (it ranks the Toyota Glanza and Hyryder top but not their identical Maruti twins). Its "Tata service is last" view is not supported by J.D. Power India surveys up to 2022 (Tata 2nd in 2019); no newer survey exists.

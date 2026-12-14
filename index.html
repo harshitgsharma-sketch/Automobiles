@@ -189,6 +189,30 @@ td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
 .rv{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:8px}.rv.best{border-color:var(--ink-3);background:var(--surface-2)}
 .kpi .of{font-size:15px;color:var(--ink-3);font-weight:500}
 @media(max-width:640px){.cbar{grid-template-columns:1fr 64px}.cbar .ct{grid-column:1/-1;order:3}.mrow .count{display:none}.fact{grid-template-columns:1fr}}
+/* landing rules, compare, report cards */
+.rules{margin-bottom:22px}.rules .sh{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}.rules h2{font-size:16px;margin:0}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:10px}
+@media(max-width:1000px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.rgrid{grid-template-columns:1fr}}
+.rc{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:4px}
+.rc:hover{border-color:var(--line-2);background:var(--surface-2)}
+.rc .v{font-size:26px;font-weight:600;letter-spacing:-.02em}.rc p{margin:0;color:var(--ink-2);font-size:13px}
+.sech{font-size:16px;margin:0 0 10px}
+.cpick select{flex:1 1 220px;min-width:0}
+.cmp{min-width:640px}.cmp th[scope=row]{width:130px;color:var(--ink-2);font-weight:600;font-size:12px;vertical-align:top}
+.cmp th[scope=row],.cmp thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:1}
+@media(max-width:640px){.cmp th[scope=row]{width:96px;min-width:96px}}
+.cmp td{vertical-align:top;font-size:13px}.cmp thead th{font-size:14px;text-align:left}.cmp .sn{width:auto;display:inline-block;min-width:18px}
+.big3{font-size:18px;font-weight:600}
+.prof{display:flex;flex-direction:column;gap:3px;width:100%}
+.pr1{display:grid;grid-template-columns:minmax(90px,1fr) 2fr 30px;gap:6px;align-items:center;font-size:11px;color:var(--ink-2)}
+.pr1 i{height:6px;background:var(--surface-2);border-radius:3px;overflow:hidden;display:block}
+.pr1 i b{display:block;height:100%;background:var(--c1);border-radius:3px}.pr1 i b.unk{background:none}
+.pr1 em{font-style:normal;text-align:right;color:var(--ink-3)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.g3{grid-template-columns:1fr}}
+.g3 h3{display:flex;align-items:center;gap:8px}
+ul.plain{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;font-size:13px}
 :focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 footer{margin-top:30px;font-size:12px;color:var(--ink-3)}
 @media(max-width:640px){.wrap{padding:14px 16px 50px}.seg button,.row,nav a{min-height:40px}.filters input[type=search],.filters select{min-width:0;flex:1 1 100%}.kpi .v{font-size:22px}}
@@ -209,13 +233,14 @@ footer{margin-top:30px;font-size:12px;color:var(--ink-3)}
   </div>
 </header>
 <nav id="tabs" aria-label="Sections">
-  <a href="#stories">Stories</a><a href="#ladder">Ladder</a><a href="#afford">What can I afford</a><a href="#cost">Cost</a><a href="#match">Match</a><a href="#reviewers">Reviewers</a><a href="#reality">Reality check</a><a href="#predictions">Predictions</a><a href="#about">About</a>
+  <a href="#stories">Stories</a><a href="#ladder">Ladder</a><a href="#afford">What can I afford</a><a href="#cost">Cost</a><a href="#match">Match</a><a href="#compare">Compare</a><a href="#reviewers">Reviewers</a><a href="#reality">Reality check</a><a href="#predictions">Predictions</a><a href="#about">About</a>
 </nav>
 <main id="view" aria-live="polite"></main>
 <footer id="foot"></footer>
 </div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="drh"></aside>
-<script src="app.js?v=5"></script>
-<script src="research.js?v=2"></script>
+<script src="app.js?v=9"></script>
+<script src="research.js?v=3"></script>
+<script src="insights.js?v=4"></script>
 </body>
 </html>

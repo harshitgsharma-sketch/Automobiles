@@ -212,6 +212,20 @@ import csv
 with open("knowledge/predictions.csv") as f:
     for r in csv.DictReader(f): PRED.append(r)
 
+# Consensus paragraphs from knowledge/cars/*.md (written by the youtube-channel-insights skill)
+import re
+KFILE = {"honda-elevate": "elevate", "hyundai-creta": "creta", "hyundai-venue": "venue", "kia-seltos": "seltos", "kia-syros": "syros",
+         "mahindra-xuv-3xo": "xuv3xo", "maruti-brezza": "brezza", "maruti-victoris": "victoris", "renault-duster": "duster",
+         "skoda-kylaq": "kylaq", "tata-nexon": "nexon", "tata-sierra": "sierra", "toyota-hyryder": "hyryder"}
+_ids = {x["id"] for x in M}
+for f in sorted(pathlib.Path("knowledge/cars").glob("*.md")):
+    mid = KFILE.get(f.stem)
+    assert mid in _ids, ("knowledge/cars file with no model id mapping", f.name)
+    mm = re.search(r"## Consensus\s*\n(.+?)(\n## |\Z)", f.read_text(), re.S)
+    x = next(x for x in M if x["id"] == mid)
+    x["consensus"] = " ".join(mm.group(1).split()) if mm else ""
+    x["kfile"] = f"knowledge/cars/{f.name}"
+
 out = {"updated": datetime.date.today().isoformat(), "channels": CH, "segments": segs, "models": M, "salary": SALARY, "predictions": PRED,
        "sources": [
    {"t":"Cars24: cheapest cars in India 2026","u":"https://www.cars24.com/article/cheapest-cars-in-india/"},

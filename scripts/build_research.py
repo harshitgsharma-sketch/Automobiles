@@ -255,6 +255,27 @@ for seg_id, ids, picks in [("csuv", None, {"MO": "nexon", "AC": "venue", "BT": "
         pos = [x["id"] for x in ranked].index(pick) + 1
         repro.append({"seg": seg_id, "ch": ch, "pick": MID[pick]["name"], "pos": pos, "of": len(pool), "top": MID[ranked[0]["id"]]["name"]})
 
+# ---------- channel report cards and headline numbers (for the Reviewers tab and the landing page) ----------
+def break_even(p, state="Delhi", years=5):
+    base = COST["presets"][0]
+    for k in range(100, 5001, 50):
+        if tco(p, state, k, years)["total"] < tco(base, state, k, years)["total"]: return k
+    return None
+BREAK_EVEN = {p["k"]: break_even(p) for p in COST["presets"][1:]}
+cards = {}
+for ch in ("MO", "BT", "AC"):
+    vals = [(mid, v) for (mid, c), v in SENT.items() if c == ch]
+    segs = {}
+    for mid, _ in vals: segs[MID[mid]["seg"]] = segs.get(MID[mid]["seg"], 0) + 1
+    pr = [x for x in preds if x["channel"].lower() == {"MO": "motoroctane", "BT": "biturbomedia", "AC": "autocarindia1"}[ch]]
+    cards[ch] = {
+     "n": len(vals), "mean": round(sum(v for _, v in vals) / len(vals), 2),
+     "top": sum(1 for _, v in vals if v == 2), "neg": sum(1 for _, v in vals if v < 0),
+     "segs": segs, "negs": [mid for mid, v in vals if v < 0],
+     "clashes": [r["id"] for r in agree_rows if r["kind"] == "disagree" and ch in r["s"]],
+     "pred": {k: sum(1 for x in pr if x["status"] == k) for k in ("hit", "miss", "open", "unclear")},
+    }
+
 out = {
  "newness": newness, "agreement": {"rows": agree_rows, "picks": PICKS,
    "counts": {k: sum(1 for r in agree_rows if r["kind"] == k) for k in ("agree", "partly", "disagree")}},
@@ -266,10 +287,14 @@ out = {
  "cost": COST, "match": {"dims": DIMS, "channels": CH_W, "models": match_models, "service_note": SERVICE_NOTE, "repro": repro},
  "jdpower": rd("jdpower_india_csi.csv"),
  "predictions": preds,
+ "sent": {f"{mid}|{ch}": v for (mid, ch), v in SENT.items()},
+ "cards": cards, "break_even": BREAK_EVEN,
 }
 pathlib.Path("data/research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print("newness rho age", newness["rho_age"], "p", newness["p_age"], "| rho sales", newness["rho_sales"], "p", newness["p_sales"])
 print("agreement", out["agreement"]["counts"], "| mileage mean gap", mileage["mean_gap"])
 print("TCO Delhi 5yr (lakh):", tco_results)
 print("petrol breakdown", COST["checks"]["petrol_breakdown"], "dep share %", COST["checks"]["dep_share"])
+print("break-even (Delhi, 5 yrs):", BREAK_EVEN)
+print("cards:", {c: (x["n"], x["mean"], x["pred"]) for c, x in cards.items()})
 print("match reproduction:", [(r["seg"], r["ch"], r["pick"], f'{r["pos"]}/{r["of"]}', r["top"]) for r in repro])

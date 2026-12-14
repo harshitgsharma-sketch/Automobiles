@@ -3,7 +3,7 @@
 What car YouTube reviewers say, collected with the `youtube-channel-insights` skill (`.claude/skills/youtube-channel-insights/`).
 
 - `channels/` - one file per channel: how it judges cars, recurring likes and dislikes, bias check, videos read.
-- `cars/` - one file per model: every reviewer's verdict, then a consensus paragraph.
+- `cars/` - one file per model: every reviewer's verdict, then a consensus paragraph. `scripts/build_data.py` copies each consensus into the dashboard's model drawer and Compare view (add a file's mapping to `KFILE` there).
 - `predictions.csv` - dated, checkable predictions (launches, prices, sales), including implicit calls, with boldness and a hit/miss/open result and source.
 - `research/` - `hypotheses.md` (the research plan: falsifiable hypotheses for each analysis), `findings.md` (results, verdicts and caveats) and `data/` (each CSV with a `.source.txt` naming where it came from). `scripts/build_research.py` reads these.
 

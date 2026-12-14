@@ -34,7 +34,7 @@ Studied 2026-12-06. 5.31M subscribers, ~4.3K videos (a large share are under-1-m
 Not read: ~4K Shorts and older videos. Hindi captions were read directly; the 15-lakh list only yielded its #1.
 
 ## Verdicts captured
-- **Mid-size SUVs (8-car MAHA):** overall total: Sierra wins clearly, then Duster and Seltos, Thar Roxx, Victoris, Kushaq/Taigun, Creta, Elevate, Grand Vitara, Hyryder last. Value for money: Seltos best, then Sierra, Thar Roxx; Elevate, Taigun, Kushaq lowest.
+- **Mid-size SUVs (8-car MAHA: Sierra, Duster, Seltos, Creta, Thar Roxx, Elevate, Victoris, Taigun; the Grand Vitara and Hyryder are also placed, so 10 are ranked):** overall total: Sierra wins clearly, then Duster and Seltos, Thar Roxx, Victoris, Kushaq/Taigun, Creta, Elevate, Grand Vitara, Hyryder last. Value for money: Seltos best, then Sierra, Thar Roxx; Elevate, Taigun, Kushaq lowest.
 - **Sierra vs Seltos:** "both are fantastic"; Seltos singled out for one of the best interior material qualities in the segment.
 - **7-seaters:** petrol → Tata Safari ("you will not go wrong"); diesel → XUV7XO leads on refinement, performance, handling and insulation, Safari close; Hycross falls behind on insulation.
 - **Compact SUVs:** Nexon best value for money; Venue a good proposition; Syros very good; XUV3XO RevX A good value; Brezza "doesn't stand out" right now, wait for the update.
@@ -44,4 +44,6 @@ Not read: ~4K Shorts and older videos. Hindi captions were read directly; the 15
 - **Harrier EV owner (~30L):** very happy, would recommend; earlier diesel had mileage complaints.
 
 ## Track record
-Open predictions logged in `../predictions.csv` (Brezza update timing).
+Settled December 2026 (`../predictions.csv`): 2 of 2 hits. The Brezza update came (24 Jul 2026, earlier than the 3–4 months said) with under-body CNG, which also settles its implicit "wait for the update" advice.
+
+Research (`../research/findings.md`): its mid-size ranking tracks how new each car is (Spearman ρ 0.80, p ≈ 0.004) and not sales (ρ −0.22). Its checklist is behind all four cross-channel clashes (Brezza, Slavia, Hyryder, Hycross), each against Biturbo's reliability view.

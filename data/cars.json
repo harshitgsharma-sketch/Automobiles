@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "channels": {
   "MO": {
    "name": "MotorOctane",
@@ -638,7 +638,9 @@
      "cons": "GDI engine long-term risk"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Enthusiast's pick; small rear seat.",
+   "kfile": "knowledge/cars/skoda-kylaq.md"
   },
   {
    "id": "venue",
@@ -668,7 +670,9 @@
      "cons": ""
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Well-rounded; Autocar's group-test winner.",
+   "kfile": "knowledge/cars/hyundai-venue.md"
   },
   {
    "id": "sonet",
@@ -704,7 +708,9 @@
      "cons": "tall to step into"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "MotorOctane's value pick; Autocar picked the Venue.",
+   "kfile": "knowledge/cars/tata-nexon.md"
   },
   {
    "id": "brezza",
@@ -742,7 +748,9 @@
      "cons": ""
     }
    ],
-   "note": "Facelift launched 24 Jul 2026 with under-body CNG and a new turbo-petrol; the June 2026 verdicts are on the older car."
+   "note": "Facelift launched 24 Jul 2026 with under-body CNG and a new turbo-petrol; the June 2026 verdicts are on the older car.",
+   "consensus": "Dependable but dated; MotorOctane advises waiting for the update (under-body CNG).",
+   "kfile": "knowledge/cars/maruti-brezza.md"
   },
   {
    "id": "xuv3xo",
@@ -773,7 +781,9 @@
      "cons": ""
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Strong performer and roomy; interior design lags.",
+   "kfile": "knowledge/cars/mahindra-xuv-3xo.md"
   },
   {
    "id": "syros",
@@ -803,7 +813,9 @@
      "cons": ""
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Best space and cabin in the class, at a price.",
+   "kfile": "knowledge/cars/kia-syros.md"
   },
   {
    "id": "slavia",
@@ -942,7 +954,9 @@
      "cons": "turbo less predictable long term"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Two channels positive, especially on driving dynamics. Autocar's view not read yet.",
+   "kfile": "knowledge/cars/renault-duster.md"
   },
   {
    "id": "curvv",
@@ -994,7 +1008,9 @@
      "cons": ""
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Everyone agrees: dependable and comfortable, but the NA petrol is underpowered and not very frugal in real use. The strong hybrid (claimed 28.65 km/l) fixes efficiency.",
+   "kfile": "knowledge/cars/maruti-victoris.md"
   },
   {
    "id": "creta",
@@ -1032,7 +1048,9 @@
      "cons": "ageing vs new rivals"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "The benchmark the new cars are measured against. Long-term evidence is good (trouble-free, Hyundai service rated well). Newer rivals beat it on space and value in head-to-heads.",
+   "kfile": "knowledge/cars/hyundai-creta.md"
   },
   {
    "id": "seltos",
@@ -1070,7 +1088,9 @@
      "cons": "not revolutionary; lost HUD and purifier"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "The safest consensus pick in the segment: no reviewer ranks it low, two of three call it the best all-rounder or best value. Not exciting, but there's nothing major to warn about.",
+   "kfile": "knowledge/cars/kia-seltos.md"
   },
   {
    "id": "grandvitara",
@@ -1115,7 +1135,9 @@
      "cons": ""
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "The clearest disagreement: last on MotorOctane's showroom checklist, first on Biturbo's 10-year dependability list. Pick it for reliability and hybrid efficiency, not features or performance.",
+   "kfile": "knowledge/cars/toyota-hyryder.md"
   },
   {
    "id": "kushaq",
@@ -1177,7 +1199,9 @@
      "cons": "mileage glitch; NA engine issues; Tata service last"
     }
    ],
-   "note": "Crossed 20,000 deliveries (GoDigit)."
+   "note": "Crossed 20,000 deliveries (GoDigit).",
+   "consensus": "All three rate it at or near the top of the mid-size segment on space, features and comfort. The split is on ownership risk: Biturbo marks it down for Tata service and reports problems with the NA engine; Autocar noted build-quality issues on early cars. Buy for space/comfort; check the engine variant and the local service centre.",
+   "kfile": "knowledge/cars/tata-sierra.md"
   },
   {
    "id": "elevate",
@@ -1214,7 +1238,9 @@
      "cons": "NVH not fully fixed"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "Reliability-first pick. All three agree the fundamentals are strong; the disagreement is value. MotorOctane's 8-car test scored it lowest on value, but its post-facelift list puts it #1.",
+   "kfile": "knowledge/cars/honda-elevate.md"
   },
   {
    "id": "triber",

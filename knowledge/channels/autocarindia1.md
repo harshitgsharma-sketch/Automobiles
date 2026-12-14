@@ -39,4 +39,6 @@ Studied 2026-12-06. 2.56M subscribers, ~6.6K videos (cars and motorcycles, news,
 - **Curvv EV:** long-distance range below expectations (arrived with 10% in limp mode); fine in the city; some niggles, not trouble-free, easy to live with.
 
 ## Track record
-Open predictions logged (Seltos pricing, Victoris volumes).
+Settled December 2026 (`../predictions.csv`): 3 of 3 hits, all low-boldness. Seltos launched 2 Jan 2026 at Rs 10.99–19.99 lakh; the Victoris sold 147,602 in its first year; the Creta still "rules" (No. 1 in Oct 2026), though its share fell from 23.3% to 18.9%.
+
+Research (`../research/findings.md`): its measured mileage averages 26% below the official figure across 10 tests, and that data drives the Cost tab.
