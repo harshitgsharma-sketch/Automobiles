@@ -84,7 +84,7 @@ function reviewerCards(k) {
     <div class="fact"><b>Coverage</b><span>${c.n} models rated, ${c.top} as a top pick, ${c.neg} negative or skipped${c.negs.length ? ` (${c.negs.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ')})` : ''}</span></div>
     <div class="fact"><b>Predictions</b><span>${prn ? `${pr.hit} of ${prn} came true${pr.partial ? `, ${pr.partial} partly` : ''}${pr.open ? `, ${pr.open} open` : ''}${pr.unclear ? `, ${pr.unclear} unclear` : ''}` : 'none logged'} · <a href="#predictions">details</a></span></div>
     <div class="fact"><b>Clashes</b><span>${c.clashes.length ? c.clashes.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ') : 'none with the other channels'}</span></div>
-    <div class="fact"><b>What it rewards</b><span><span class="prof">${dims.map(([d, n]) => `<span class="pr1"><span>${esc(n)}</span><i><b style="width:${(w[d] || 0) / 0.45 * 100}%"></b></i><em>${Math.round((w[d] || 0) * 100)}%</em></span>`).join('')}</span></span></div>
+    ${w ? `<div class="fact"><b>What it rewards</b><span><span class="prof">${dims.map(([d, n]) => `<span class="pr1"><span>${esc(n)}</span><i><b style="width:${(w[d] || 0) / 0.45 * 100}%"></b></i><em>${Math.round((w[d] || 0) * 100)}%</em></span>`).join('')}</span></span></div>` : '<div class="fact"><b>What it rewards</b><span class="count">Not weighted yet: the Match view uses the first three channels only.</span></div>'}
   </div>`;
 }
 function agreementBlock() {
