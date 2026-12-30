@@ -4,7 +4,7 @@
  "R1_recalls_cluster_by_brand": {
   "stat_chi2": 1306.9,
   "n_campaigns": 142,
-  "p": 1.999960000799984e-05,
+  "p": 2e-05,
   "brands": [
    {
     "brand": "Honda",
@@ -100,7 +100,7 @@
   "left_out_not_on_portal": [
    "MG"
   ],
-  "p_holm": 5.9998800023999525e-05,
+  "p_holm": 6e-05,
   "verdict": "supported"
  },
  "R2_praise_predicts_fewer_recalls": {
@@ -110,7 +110,7 @@
   "mean_not_recalled": 1.024,
   "mean_recalled": 0.812,
   "diff": 0.211,
-  "p": 0.1765364692706146,
+  "p": 0.17653647,
   "ci95": [
    -0.211,
    0.611
@@ -449,13 +449,13 @@
     "maker not on the SIAM portal"
    ]
   ],
-  "p_holm": 0.3530729385412292,
+  "p_holm": 0.35307294,
   "verdict": "rejected"
  },
  "R3_biturbo_service_rank_vs_recalls": {
   "n": 7,
   "rho": -0.236,
-  "p": 0.7095238095238096,
+  "p": 0.70952381,
   "rho_campaign_rate": -0.4,
   "pairs": [
    {
@@ -494,7 +494,7 @@
     "vehicles_per_1000_sold": 0.0
    }
   ],
-  "p_holm": 0.7095238095238096,
+  "p_holm": 0.70952381,
   "verdict": "rejected"
  },
  "recall_areas_2019_2026": {
@@ -612,16 +612,16 @@
   ],
   "mean_diff_pct_points": 1.63,
   "median_diff": 1.1,
-  "p": 0.018798828125,
+  "p": 0.01879883,
   "n_december_bigger": 10,
-  "p_holm": 0.03759765625,
+  "p_holm": 0.03759766,
   "verdict": "supported"
  },
  "T2_prices_rise_in_january": {
   "n_mentions": 29,
   "n_january": 4,
   "share_january": 0.138,
-  "p": 0.21916606359015178,
+  "p": 0.21916606,
   "by_month": {
    "1": 4,
    "2": 1,
@@ -643,7 +643,7 @@
    11,
    12
   ],
-  "p_holm": 0.21916606359015178,
+  "p_holm": 0.21916606,
   "verdict": "rejected"
  },
  "T3_discount_before_replacement": {

@@ -205,6 +205,12 @@ def run():
            "recall_areas_2019_2026": areas(), "T1_december_offers_bigger": T1, "T2_prices_rise_in_january": T2,
            "T3_discount_before_replacement": T3, "T4_december_registration_resale": T4}
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    def rnd(x):  # 8 decimals: identical output across Python versions (float sums differ in the last bits)
+        if isinstance(x, float): return round(x, 8)
+        if isinstance(x, dict): return {k: rnd(v) for k, v in x.items()}
+        if isinstance(x, list): return [rnd(v) for v in x]
+        return x
+    out = rnd(out)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     return out
 
