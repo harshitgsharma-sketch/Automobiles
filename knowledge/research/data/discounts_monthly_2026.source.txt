@@ -1,0 +1,4 @@
+source: Autopunditz monthly brand-wise offer round-ups (the outlet behind discounts_dec2026.csv), one URL per row, e.g. https://www.autopunditz.com/post/tata-car-offers-october-2026-discounts
+accessed: 2026-12-30
+method: for each December-list model, the largest "maximum benefit" the post gives for that model (and generation) in that month, read from the post's own tables. Pages read in the browser; no crawling. Months available for these brands: Jan, Feb, May, Oct 2026 (Tata); Jan, Feb, Oct (Hyundai); Jan, Oct (Kia). Kia February and other months were not published or not found.
+caveats: maximum benefits include exchange, scrappage, loyalty and corporate offers that not every buyer gets. Where a post splits old and new generations, the generation sold in December is used (noted per row).
