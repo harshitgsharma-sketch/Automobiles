@@ -160,7 +160,7 @@ function about() {
     <h2>Update it</h2><p>Edit <code>scripts/build_data.py</code>, then run <code>build_data.py</code>, <code>build_stories.py</code> and <code>build_research.py</code> in <code>scripts/</code>. Study a new channel by giving Claude its @handle. Consensus paragraphs come from <code>knowledge/cars/</code>.</p></section>`;
 }
 
-const routes = { stories: () => storiesIndex(), ladder, afford, cost: () => cost(), match: () => match(), compare: () => compare(), reviewers, reality: () => reality(), predictions: () => scorecard(), about };
+const routes = { stories: () => storiesIndex(), ladder, afford, cost: () => cost(), match: () => match(), compare: () => compare(), reviewers, reality: () => reality(), udaipur: () => udaipur(), predictions: () => scorecard(), about };
 function route() {
   hideTT(); closeDrawer();
   const h = location.hash.slice(1).split('?')[0] || 'stories';

@@ -27,6 +27,7 @@ jobs:
       - name: Pre-registered tests (rerun; results must match the committed JSON)
         run: |
           python scripts/research/tests_recalls_timing.py
+          python scripts/research/ev_reality.py
           git diff --exit-code knowledge/research/results/
       - name: Tests
         run: python -m pytest -q

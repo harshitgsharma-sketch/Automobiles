@@ -3341,6 +3341,22 @@
  },
  "prereg": [
   {
+   "id": "E1",
+   "claim": "EVs lose value faster than equivalent petrol cars (6b)",
+   "verdict": "untestable",
+   "stat": "0 qualifying pairs: no published used-car report gives EV and petrol retention (see ev_resale_published.source.txt); the 10-point extra EV depreciation stays an assumption",
+   "plan": "knowledge/research/preregistration/2026-12-30-ev-reality-check.md",
+   "file": "knowledge/research/results/2026-12-30-ev-reality-check.json"
+  },
+  {
+   "id": "E2",
+   "claim": "An EV is the cheapest five-year choice against a strong hybrid and CNG",
+   "verdict": "mixed",
+   "stat": "cheapest with 80/20 charging: Delhi 500 km/month: CNG; Delhi 1000 km/month: CNG; Delhi 2000 km/month: EV; Rajasthan 500 km/month: CNG; Rajasthan 1000 km/month: CNG; Rajasthan 2000 km/month: EV. EV robustly cheapest: Rajasthan 2000 km",
+   "plan": "knowledge/research/preregistration/2026-12-30-ev-reality-check.md",
+   "file": "knowledge/research/results/2026-12-30-ev-reality-check.json"
+  },
+  {
    "id": "R1",
    "claim": "Recalls cluster by brand beyond sales volume (3d)",
    "verdict": "supported",
@@ -3396,5 +3412,596 @@
    "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
    "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
   }
- ]
+ ],
+ "ev": {
+  "result": {
+   "preregistration": "knowledge/research/preregistration/2026-12-30-ev-reality-check.md",
+   "E1_ev_depreciation_6b": {
+    "n_pairs": 0,
+    "gaps": [],
+    "verdict": "untestable",
+    "reason": "0 qualifying pairs: no published used-car report gives EV and petrol retention (see ev_resale_published.source.txt); the 10-point extra EV depreciation stays an assumption"
+   },
+   "E2_five_year_cost": {
+    "public_dc_rs_per_kwh": 21.5,
+    "home_rs_per_kwh": {
+     "Delhi": 6.25,
+     "Rajasthan": 8.0
+    },
+    "ev_extra_dep_pts": 10,
+    "fuel": {
+     "Delhi": {
+      "Petrol": 102.12,
+      "CNG": 86.98
+     },
+     "Rajasthan": {
+      "Petrol": 113.37,
+      "CNG": 99.9
+     }
+    },
+    "rows": [
+     {
+      "state": "Delhi",
+      "km_month": 500,
+      "lakh_80_20": {
+       "CNG": 8.71,
+       "Strong hybrid": 11.16,
+       "EV": 11.6
+      },
+      "lakh_50_50": {
+       "CNG": 8.71,
+       "Strong hybrid": 11.16,
+       "EV": 11.81
+      },
+      "cheapest_80_20": "CNG",
+      "ev_cheapest_robust": false
+     },
+     {
+      "state": "Delhi",
+      "km_month": 1000,
+      "lakh_80_20": {
+       "CNG": 10.16,
+       "Strong hybrid": 12.57,
+       "EV": 12.03
+      },
+      "lakh_50_50": {
+       "CNG": 10.16,
+       "Strong hybrid": 12.57,
+       "EV": 12.45
+      },
+      "cheapest_80_20": "CNG",
+      "ev_cheapest_robust": false
+     },
+     {
+      "state": "Delhi",
+      "km_month": 2000,
+      "lakh_80_20": {
+       "CNG": 13.06,
+       "Strong hybrid": 15.38,
+       "EV": 12.89
+      },
+      "lakh_50_50": {
+       "CNG": 13.06,
+       "Strong hybrid": 15.38,
+       "EV": 13.73
+      },
+      "cheapest_80_20": "EV",
+      "ev_cheapest_robust": false
+     },
+     {
+      "state": "Rajasthan",
+      "km_month": 500,
+      "lakh_80_20": {
+       "CNG": 8.99,
+       "Strong hybrid": 11.4,
+       "EV": 11.67
+      },
+      "lakh_50_50": {
+       "CNG": 8.99,
+       "Strong hybrid": 11.4,
+       "EV": 11.85
+      },
+      "cheapest_80_20": "CNG",
+      "ev_cheapest_robust": false
+     },
+     {
+      "state": "Rajasthan",
+      "km_month": 1000,
+      "lakh_80_20": {
+       "CNG": 10.66,
+       "Strong hybrid": 12.96,
+       "EV": 12.16
+      },
+      "lakh_50_50": {
+       "CNG": 10.66,
+       "Strong hybrid": 12.96,
+       "EV": 12.53
+      },
+      "cheapest_80_20": "CNG",
+      "ev_cheapest_robust": false
+     },
+     {
+      "state": "Rajasthan",
+      "km_month": 2000,
+      "lakh_80_20": {
+       "CNG": 13.99,
+       "Strong hybrid": 16.08,
+       "EV": 13.15
+      },
+      "lakh_50_50": {
+       "CNG": 13.99,
+       "Strong hybrid": 16.08,
+       "EV": 13.89
+      },
+      "cheapest_80_20": "EV",
+      "ev_cheapest_robust": true
+     }
+    ],
+    "rule": "EV cheapest at a distance only if it beats both the strong hybrid and CNG with 80/20 home/public charging AND is within 5% of the cheapest with 50/50",
+    "sensitivity_rajasthan_cng_109": {
+     "CNG": 10.97,
+     "Strong hybrid": 12.96,
+     "EV": 12.16
+    },
+    "verdict": "supported at Rajasthan 2000 km",
+    "summary": {
+     "Delhi 500": "CNG",
+     "Delhi 1000": "CNG",
+     "Delhi 2000": "EV",
+     "Rajasthan 500": "CNG",
+     "Rajasthan 1000": "CNG",
+     "Rajasthan 2000": "EV"
+    }
+   },
+   "E3_state_policies": {
+    "states": 12,
+    "zero_road_tax": 8,
+    "subsidy_found": 0
+   }
+  },
+  "policy": [
+   {
+    "state": "Delhi",
+    "ev_road_tax": "0% up to Rs 30 lakh",
+    "road_tax_waiver_until": "2030-03-31",
+    "registration_fee": "waived nationally (MoRTH, 2 Aug 2021)",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv (motomotar.com aggregator, 10 Dec 2026)",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Maharashtra",
+    "ev_road_tax": "0%",
+    "road_tax_waiver_until": "2030-03",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "same",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Karnataka",
+    "ev_road_tax": "5% up to Rs 10 lakh, 8% 10-25 lakh, 10% above (from Apr 2026)",
+    "road_tax_waiver_until": "waiver withdrawn",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "same; Free Press Journal on the withdrawal",
+    "url": "https://www.freepressjournal.in/amp/business/karnataka-govt-withdraws-ev-tax-exemption-imposes-510-per-cent-lifetime-road-tax-on-electric-cars-to-boost-revenue",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Tamil Nadu",
+    "ev_road_tax": "0%",
+    "road_tax_waiver_until": "2027-12-31",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "Business Today, 31 Dec 2025 (GO of 29 Dec 2025)",
+    "url": "https://www.businesstoday.in/auto/story/big-relief-for-ev-buyers-tn-govt-extends-100-motor-vehicle-tax-waiver-till-dec-31-2027-508811-2025-12-31",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Kerala",
+    "ev_road_tax": "3/5/10/15% by price (from Jul 2026)",
+    "road_tax_waiver_until": "waiver ended",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Telangana",
+    "ev_road_tax": "0%",
+    "road_tax_waiver_until": "2026-12-31 unless extended",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Uttar Pradesh",
+    "ev_road_tax": "0%",
+    "road_tax_waiver_until": "2027-10",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv; The Statesman",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Haryana",
+    "ev_road_tax": "0% up to Rs 30 lakh",
+    "road_tax_waiver_until": "not stated",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Gujarat",
+    "ev_road_tax": "1%",
+    "road_tax_waiver_until": "not stated",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "West Bengal",
+    "ev_road_tax": "not stated (petrol rate assumed)",
+    "road_tax_waiver_until": "not found",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Rajasthan",
+    "ev_road_tax": "0% (motor vehicle tax and green tax), Rajasthan EV Policy 2022",
+    "road_tax_waiver_until": "2027-08 (aggregator; the policy runs five years from 2022; no notification text found)",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found (car grant reported by aggregators; not confirmed)",
+    "source": "road_tax_states.csv; carbike360 on REVP 2022",
+    "url": "https://www.carbike360.com/articles/rajasthan-ev-incentives-2025-subsidies-and-tax-exemptions-to-boost-electric-vehicle-sales",
+    "accessed": "2026-12-30"
+   },
+   {
+    "state": "Punjab",
+    "ev_road_tax": "0%",
+    "road_tax_waiver_until": "2027-02",
+    "registration_fee": "waived nationally",
+    "purchase_subsidy_cars": "not found",
+    "source": "road_tax_states.csv",
+    "url": "https://motomotar.com/car-buying-guide/rto-road-tax-by-state/",
+    "accessed": "2026-12-30"
+   }
+  ],
+  "policy_source": "source: the url column. Road-tax rows come from the repo's road_tax_states.csv (motomotar.com aggregator, updated 10 Dec 2026), cross-checked against news reports where found. The registration-fee waiver for battery-electric vehicles is national (MoRTH notification of 2 Aug 2021).\nurls:\n- https://motomotar.com/car-buying-guide/rto-road-tax-by-state/\n- https://www.freepressjournal.in/amp/business/karnataka-govt-withdraws-ev-tax-exemption-imposes-510-per-cent-lifetime-road-tax-on-electric-cars-to-boost-revenue\n- https://www.businesstoday.in/auto/story/big-relief-for-ev-buyers-tn-govt-extends-100-motor-vehicle-tax-waiver-till-dec-31-2027-508811-2025-12-31\n- https://www.carbike360.com/articles/rajasthan-ev-incentives-2025-subsidies-and-tax-exemptions-to-boost-electric-vehicle-sales\naccessed: 2026-12-30\nnote: aggregator data, so confirm with the state transport department before relying on a row. Purchase subsidies for cars were not found in any primary source; the column says so instead of guessing."
+ },
+ "udaipur": {
+  "tax": {
+   "state": "Rajasthan",
+   "petrol_upto5": "7.5",
+   "petrol_5to10": "9.5",
+   "petrol_10to20": "10",
+   "petrol_above20": "10",
+   "tax_cess_multiplier": "1.125",
+   "diesel_extra_pts": "2",
+   "cng_note": "",
+   "ev_rate_10to20": "0",
+   "ev_note": "waiver to Aug 2027"
+  },
+  "tax_source": "source: https://motomotar.com/car-buying-guide/rto-road-tax-by-state/ (updated 10 Dec 2026; secondary aggregator — confirm with RTO)\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)",
+  "fuel": [
+   {
+    "fuel": "Petrol",
+    "rs_per_unit": "113.37",
+    "unit": "litre",
+    "as_of": "2026-12-13",
+    "source": "Business Today fuel tracker",
+    "url": "https://www.businesstoday.in/fuel-price/petrol-price-in-udaipur-today",
+    "accessed": "2026-12-30",
+    "note": ""
+   },
+   {
+    "fuel": "Diesel",
+    "rs_per_unit": "98.59",
+    "unit": "litre",
+    "as_of": "2026-07",
+    "source": "Business Today fuel tracker",
+    "url": "https://www.businesstoday.in/fuel-price/diesel-price-in-udaipur-today",
+    "accessed": "2026-12-30",
+    "note": "latest dated figure found is from July 2026; older than 60 days"
+   },
+   {
+    "fuel": "CNG",
+    "rs_per_unit": "99.9",
+    "unit": "kg",
+    "as_of": "2026-10",
+    "source": "Shriram Finance fuel tracker",
+    "url": "https://www.shriramfinance.in/cng-price-in-udaipur",
+    "accessed": "2026-12-30",
+    "note": "trackers disagree: Rs 94.20 (Goodreturns, 24 Jun 2026), Rs 99.90 (CarDekho, Sep 2026), Rs 109.20 (V3Cars, 27 Nov, unit label inconsistent). Rs 99.90 is used; Rs 109.20 is the sensitivity case"
+   },
+   {
+    "fuel": "CNG_alt",
+    "rs_per_unit": "109.2",
+    "unit": "kg",
+    "as_of": "2026-11-27",
+    "source": "V3Cars",
+    "url": "https://www.v3cars.com/rajasthan/cng-price-in-udaipur",
+    "accessed": "2026-12-30",
+    "note": "same table labels the price per litre in one place; treat with caution"
+   }
+  ],
+  "fuel_source": "source: see the url column (daily fuel-price trackers; oil companies publish daily retail prices only through their apps and SMS)\naccessed: 2026-12-30\nnot found: the number of CNG stations in Udaipur. Neither Rajasthan State Gas, PNGRB's published annexures nor news reports give a current count for the Udaipur geographical area. The Rajasthan CGD Policy 2025 (https://static.investindia.gov.in/s3fs-public/2025-11/rajasthan_cgd_policy_july_2025.pdf) plans about 1,019 CNG stations across the state, with no breakdown by district. The page says so rather than estimating.",
+  "service": [
+   {
+    "brand": "Maruti Suzuki",
+    "workshop": "Navneet Motors",
+    "area": "Madri Industrial Area (S-140)",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com/Maruti/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Maruti Suzuki",
+    "workshop": "Navneet Motors",
+    "area": "Goverdhan Vilas",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com/Maruti/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Maruti Suzuki",
+    "workshop": "Navneet Motors",
+    "area": "Bhuwana, near Sobhagpura Circle",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com:443/Maruti/Udaipur/cardealers",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Hyundai",
+    "workshop": "Badola Hyundai",
+    "area": "Shobhagpura",
+    "listed_on": "carhp.in",
+    "url": "https://carhp.in/service-centres/hyundai/udaipur",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Hyundai",
+    "workshop": "Ramji Hyundai",
+    "area": "Madri Industrial Area",
+    "listed_on": "carhp.in",
+    "url": "https://carhp.in/service-centres/hyundai/udaipur",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Hyundai",
+    "workshop": "Royale Hyundai (2 sites)",
+    "area": "Goverdhan Vilas",
+    "listed_on": "carhp.in",
+    "url": "https://carhp.in/service-centres/hyundai/udaipur",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Tata",
+    "workshop": "Chambal Motocorp",
+    "area": "Madri Industrial Area",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com/Tata/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Tata",
+    "workshop": "SP Automotive",
+    "area": "Mewar Industrial Area, Madri bypass",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com/Tata/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Toyota",
+    "workshop": "Rajendra Toyota",
+    "area": "RIICO, Madri Industrial Area",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com:443/Toyota/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   },
+   {
+    "brand": "Kia",
+    "workshop": "Rajesh Motors",
+    "area": "Madri, Mewar Industrial Area",
+    "listed_on": "CarDekho",
+    "url": "https://www.cardekho.com:443/Kia/Udaipur/car-service-center.htm",
+    "accessed": "2026-12-30"
+   }
+  ],
+  "service_source": "source: listing pages in the url column (directory listings; confirm with the maker's own locator before relying on them)\nurls:\n- https://www.cardekho.com/Maruti/Udaipur/car-service-center.htm\n- https://www.cardekho.com:443/Maruti/Udaipur/cardealers\n- https://carhp.in/service-centres/hyundai/udaipur\n- https://www.cardekho.com/Tata/Udaipur/car-service-center.htm\n- https://www.cardekho.com:443/Toyota/Udaipur/car-service-center.htm\n- https://www.cardekho.com:443/Kia/Udaipur/car-service-center.htm\naccessed: 2026-12-30\ngaps: Mahindra, Honda, MG, Skoda-VW, Renault and Nissan listings were not read this round (pages exist on CarDekho for most; not yet checked). Maruti Suzuki's own locator returned no Udaipur entries in the search snapshot. Counts here are lower bounds.",
+  "heat_hill": [
+   {
+    "effect": "AC use in hot, humid weather",
+    "applies_to": "petrol/diesel/CNG car",
+    "size": "up to 19.4% more fuel",
+    "basis": "modelled for the typical Indian passenger car (EPA co-authored)",
+    "source": "Fuel savings and emission reductions from next-generation mobile air conditioning technology in India",
+    "url": "https://www.osti.gov/biblio/1023057",
+    "accessed": "2026-12-30"
+   },
+   {
+    "effect": "Heat at about 35°C (95°F) with AC",
+    "applies_to": "EV",
+    "size": "17% less range (4% without AC)",
+    "basis": "AAA test of five EVs, 2019",
+    "source": "AAA, via Spectrum News",
+    "url": "https://spectrumnews1.com/oh/cleveland/transportation/2023/07/21/extreme-heat-can-reduce-ev-battery-range-by-31---study-says",
+    "accessed": "2026-12-30"
+   },
+   {
+    "effect": "Heat at 32°C (90°F)",
+    "applies_to": "EV",
+    "size": "about 5% less range",
+    "basis": "AAA analysis of about 30,000 vehicles",
+    "source": "AAA, via InsideEVs",
+    "url": "https://insideevs.com/news/721984/hot-weather-ev-range-loss-study-2024/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "effect": "Road grade, average across real driving",
+    "applies_to": "light-duty car",
+    "size": "1-3% of fuel use",
+    "basis": "NREL national drive-cycle analysis; hybrids and EVs lose less because regeneration recovers energy downhill",
+    "source": "NREL",
+    "url": "https://www.nrel.gov/news/program/2014/10332.html",
+    "accessed": "2026-12-30"
+   },
+   {
+    "effect": "Hilly route vs flat route",
+    "applies_to": "light-duty car",
+    "size": "flat route 15-20% better fuel economy",
+    "basis": "real-world route comparison",
+    "source": "Transportation Research Record 2139",
+    "url": "https://journals.sagepub.com/doi/10.3141/2139-03",
+    "accessed": "2026-12-30"
+   }
+  ],
+  "tariffs": [
+   {
+    "place": "Rajasthan (JVVNL/AVVNL/JdVVNL)",
+    "kind": "home",
+    "rs_per_kwh": "7.0",
+    "basis": "domestic slab 151-500 units/month, FY 2026-27, unchanged",
+    "source": "RERC 2026-27 tariff orders as reported by The PinkCity Post, 3 Apr 2026",
+    "url": "https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Rajasthan (JVVNL/AVVNL/JdVVNL)",
+    "kind": "home_surcharge",
+    "rs_per_kwh": "1.0",
+    "basis": "regulatory surcharge for consumers above 100 units",
+    "source": "same",
+    "url": "https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Rajasthan",
+    "kind": "charging_station_supply",
+    "rs_per_kwh": "6.0",
+    "basis": "what a public charging station pays the discom (no fixed charge from Apr 2026); not the price to drivers",
+    "source": "same",
+    "url": "https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Delhi",
+    "kind": "home",
+    "rs_per_kwh": "3.0",
+    "basis": "domestic slab 0-200 units (consistent across listings)",
+    "source": "Bridgeway Power tariff listing, June 2026",
+    "url": "https://bridgewaypower.in/delhi-electricity-rate-2026",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Delhi",
+    "kind": "home",
+    "rs_per_kwh": "6.25",
+    "basis": "domestic slab 201-400 units: listings disagree (4.50 vs 6.25); the higher figure is used",
+    "source": "Desi Utility Delhi bill calculator (cites the FY 2026-27 discom tariff)",
+    "url": "https://desiutility.com/electricity/delhi-bill-calculator",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Delhi",
+    "kind": "home_alt",
+    "rs_per_kwh": "4.5",
+    "basis": "domestic slab 201-400 units, the lower listing",
+    "source": "Bridgeway Power tariff listing, June 2026",
+    "url": "https://bridgewaypower.in/delhi-electricity-rate-2026",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "India",
+    "kind": "public_dc_low",
+    "rs_per_kwh": "15.0",
+    "basis": "public DC fast charging, low end of range, before GST and fees",
+    "source": "Spinny, EV charging costs at EV charging stations in India",
+    "url": "https://www.spinny.com/blog/ev-charging-costs-at-ev-charging-stations-in-india/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "India",
+    "kind": "public_dc_high",
+    "rs_per_kwh": "28.0",
+    "basis": "public DC fast charging, high end of range",
+    "source": "same",
+    "url": "https://www.spinny.com/blog/ev-charging-costs-at-ev-charging-stations-in-india/",
+    "accessed": "2026-12-30"
+   },
+   {
+    "place": "Udaipur",
+    "kind": "public_station_listing",
+    "rs_per_kwh": "20.07",
+    "basis": "one Udaipur station's listed starting price (single listing, not a median)",
+    "source": "ElectricPe station page",
+    "url": "https://electricpe.com/ev-charging-station/aaram-baagh-by-pachar-group-udaipur",
+    "accessed": "2026-12-30"
+   }
+  ],
+  "ev_rows": [
+   {
+    "state": "Rajasthan",
+    "km_month": 500,
+    "lakh_80_20": {
+     "CNG": 8.99,
+     "Strong hybrid": 11.4,
+     "EV": 11.67
+    },
+    "lakh_50_50": {
+     "CNG": 8.99,
+     "Strong hybrid": 11.4,
+     "EV": 11.85
+    },
+    "cheapest_80_20": "CNG",
+    "ev_cheapest_robust": false
+   },
+   {
+    "state": "Rajasthan",
+    "km_month": 1000,
+    "lakh_80_20": {
+     "CNG": 10.66,
+     "Strong hybrid": 12.96,
+     "EV": 12.16
+    },
+    "lakh_50_50": {
+     "CNG": 10.66,
+     "Strong hybrid": 12.96,
+     "EV": 12.53
+    },
+    "cheapest_80_20": "CNG",
+    "ev_cheapest_robust": false
+   },
+   {
+    "state": "Rajasthan",
+    "km_month": 2000,
+    "lakh_80_20": {
+     "CNG": 13.99,
+     "Strong hybrid": 16.08,
+     "EV": 13.15
+    },
+    "lakh_50_50": {
+     "CNG": 13.99,
+     "Strong hybrid": 16.08,
+     "EV": 13.89
+    },
+    "cheapest_80_20": "EV",
+    "ev_cheapest_robust": true
+   }
+  ]
+ }
 }

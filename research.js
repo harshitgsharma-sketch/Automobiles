@@ -105,8 +105,48 @@ function reality() {
         <p class="blurb">Values lost after 1, 3 and 5 years. The market is gentler than the insurance IDV schedule (50% after 5 years). A reputation for reliability doesn't guarantee resale: the Honda City petrol manual is at about half after five years.</p></section>
       ${(RS.prereg || []).length ? `<section class="card" id="reality-prereg"><h2>10 · Pre-registered tests</h2><p class="hint">Hypothesis, test and pass rule were committed before the code that computes them; Holm correction within each family. Recall counts come from SIAM's voluntary portal, where makers self-report: Tata lists no campaign since 2019 and Skoda-VW lists 61, so a low count can mean little reporting.</p>
         <div class="tw"><table><thead><tr><th>Test</th><th>Claim</th><th>Result</th><th>Verdict</th></tr></thead><tbody>${RS.prereg.map(t => `<tr><td>${esc(t.id)}</td><td>${esc(t.claim)}</td><td class="count">${esc(t.stat)}</td><td><span class="st ${t.verdict === 'supported' ? 'hit' : t.verdict === 'rejected' ? 'miss' : 'unclear'}">${esc(t.verdict)}</span></td></tr>`).join('')}</tbody></table></div></section>` : ''}
+      ${RS.ev ? evCard() : ''}
     </div>`;
   scatterNewness($('#newness'));
+}
+
+// ---------- EV reality check (pre-registered 2026-12-30) ----------
+const lakh = x => '₹' + x.toFixed(2) + ' lakh';
+function evCostTable(rows) {
+  return `<div class="tw"><table><thead><tr><th>Where</th><th>km a month</th><th>CNG</th><th>Strong hybrid</th><th>EV (80% home)</th><th>EV (50% home)</th><th>Cheapest</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r.state)}</td><td class="count">${r.km_month.toLocaleString('en-IN')}</td><td class="count">${lakh(r.lakh_80_20.CNG)}</td><td class="count">${lakh(r.lakh_80_20['Strong hybrid'])}</td><td class="count">${lakh(r.lakh_80_20.EV)}</td><td class="count">${lakh(r.lakh_50_50.EV)}</td><td>${esc(r.cheapest_80_20)}${r.ev_cheapest_robust ? ' (robust)' : ''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function evCard() {
+  const E = RS.ev.result, e1 = E.E1_ev_depreciation_6b, e2 = E.E2_five_year_cost;
+  return `<section class="card" id="reality-ev"><h2>11 · EV reality check</h2>
+    <p class="hint">Five-year cost of ownership: depreciation, energy, insurance and service, in lakh. Charging at ₹${e2.home_rs_per_kwh.Delhi}/kWh at home in Delhi and ₹${e2.home_rs_per_kwh.Rajasthan} in Rajasthan, ₹${e2.public_dc_rs_per_kwh}/kWh at public fast chargers. Same cars as the Cost tab.</p>
+    ${evCostTable(e2.rows)}
+    <p class="blurb"><b>CNG is cheapest at 500 and 1,000 km a month.</b> The EV only wins clearly at about 2,000 km a month in Rajasthan, and only if most charging is at home. In Delhi at 2,000 km it wins with 80% home charging but not with 50%. An EV beats the strong hybrid from about 1,000 km a month.</p>
+    <p class="blurb"><b>Do EVs lose value faster (6b)?</b> ${e1.verdict === 'untestable' ? 'Untestable. No published used-car study gives EV resale figures: the Autocar India × Spinny 2026 study says EVs "lack predictable resale benchmarks". The extra 10-point EV depreciation above is an assumption. It is worth about ₹1.9 lakh: without it the EV would roughly tie CNG at 1,000 km a month.' : esc(e1.verdict)}</p>
+    <details><summary>EV road tax by state (${RS.ev.policy.length} states)</summary><div class="tw"><table><thead><tr><th>State</th><th>EV road tax</th><th>Waiver until</th><th>Car subsidy</th></tr></thead><tbody>${RS.ev.policy.map(r => `<tr><td>${esc(r.state)}</td><td>${esc(r.ev_road_tax)}</td><td>${esc(r.road_tax_waiver_until)}</td><td>${esc(r.purchase_subsidy_cars)}</td></tr>`).join('')}</tbody></table></div><p class="hint">Registration fees for battery-electric cars are waived nationally (MoRTH, Aug 2021). Aggregator data: confirm with the state transport department.</p></details></section>`;
+}
+
+// ---------- Udaipur / Rajasthan buying page ----------
+function udaipur() {
+  const U = RS.udaipur, t = U.tax, f = Object.fromEntries(U.fuel.map(r => [r.fuel, r]));
+  const slab = [['Up to ₹5 lakh', t.petrol_upto5], ['₹5–10 lakh', t.petrol_5to10], ['₹10–20 lakh', t.petrol_10to20], ['Above ₹20 lakh', t.petrol_above20]];
+  const eff = (+t.tax_cess_multiplier);
+  const byBrand = {}; U.service.forEach(r => (byBrand[r.brand] = byBrand[r.brand] || []).push(r));
+  $('#view').innerHTML = `<section class="intro"><h2>Buying in Udaipur and Rajasthan</h2>
+    <p>Rajasthan's road tax, Udaipur's fuel prices, where to get a car serviced, and what heat and hills do to real mileage (December 2026). Each figure's source is in the repo's data files.</p></section>
+    <div class="grid">
+    <section class="card"><h2>Road tax</h2><div class="tw"><table><thead><tr><th>Ex-showroom price</th><th>Petrol</th><th>Diesel</th><th>Electric</th></tr></thead><tbody>${slab.map(([k, v]) => `<tr><td>${k}</td><td class="count">${(+v * eff).toFixed(1)}%</td><td class="count">${((+v + +t.diesel_extra_pts) * eff).toFixed(1)}%</td><td class="count">0%</td></tr>`).join('')}</tbody></table></div>
+      <p class="blurb">Rates include the ${((eff - 1) * 100).toFixed(1)}% surcharge. <b>Electric cars pay no road tax</b> under the Rajasthan EV Policy 2022, ${esc(t.ev_note)}. The exact end date is from an aggregator; the notification text was not found. Rajasthan has also ended its 25% road-tax rebate for strong hybrids, so they pay the petrol rate (<a href="https://svb1.cartoq.com/car-news/rajasthan-withdraws-25-road-tax-exemption-for-hybrid-vehicles" rel="noopener">report</a>).</p>
+      <p class="hint">${esc(U.tax_source.split('\n')[0])}</p></section>
+    <section class="card"><h2>Fuel in Udaipur</h2><div class="tw"><table><thead><tr><th>Fuel</th><th>Price</th><th>As of</th></tr></thead><tbody>${['Petrol', 'Diesel', 'CNG'].map(k => `<tr><td>${k}</td><td class="count">₹${f[k].rs_per_unit}/${f[k].unit}</td><td>${esc(f[k].as_of)}</td></tr>`).join('')}</tbody></table></div>
+      <p class="blurb">Petrol costs about ₹11 a litre more than in Delhi and CNG about ₹13 a kg more, which narrows CNG's lead. Fuel trackers disagree on Udaipur's CNG price (₹94–109/kg). <b>The number of CNG stations in Udaipur was not found</b> in any official source, so check that your daily route has one before buying CNG.</p>
+      <p class="blurb">Electricity: ₹7/unit plus a ₹1 surcharge at the 151–500-unit home slab (RERC 2026-27). Public fast chargers cost ₹15–28/kWh; one Udaipur station lists ₹20.</p></section>
+    <section class="card"><h2>EV, hybrid or CNG: five years in Rajasthan</h2>${evCostTable(U.ev_rows)}
+      <p class="blurb">CNG is cheapest unless you drive about 2,000 km a month, when a home-charged EV pulls ahead. EV resale is the biggest unknown: no published study measures it.</p></section>
+    <section class="card"><h2>Authorised service in Udaipur</h2><div class="tw"><table><thead><tr><th>Brand</th><th>Workshops listed</th></tr></thead><tbody>${Object.entries(byBrand).map(([b, rs]) => `<tr><td>${esc(b)}</td><td>${rs.map(r => esc(r.workshop + ', ' + r.area)).join('<br>')}</td></tr>`).join('')}</tbody></table></div>
+      <p class="blurb">Most workshops are in the Madri and Mewar industrial areas. Mahindra, Honda, MG, Skoda-VW and Renault were not checked yet. Listings come from directories, so confirm with the maker's locator.</p></section>
+    <section class="card"><h2>Heat and hills</h2><div class="tw"><table><thead><tr><th>Effect</th><th>On</th><th>Size</th><th>Evidence</th></tr></thead><tbody>${U.heat_hill.map(r => `<tr><td>${esc(r.effect)}</td><td>${esc(r.applies_to)}</td><td>${esc(r.size)}</td><td><a href="${esc(r.url)}" rel="noopener">${esc(r.basis)}</a></td></tr>`).join('')}</tbody></table></div>
+      <p class="blurb">In May and June Udaipur often passes 40°C. With the AC on, expect real mileage 10–20% below spring figures in a petrol or CNG car, and range 5–17% lower in an EV. Aravalli climbs add more on hilly routes; hybrids and EVs recover some of it downhill. None of these figures were measured in Udaipur.</p></section>
+    </div>`;
 }
 
 // ---------- Cost of ownership ----------
