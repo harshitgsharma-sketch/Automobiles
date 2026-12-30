@@ -46,3 +46,10 @@ python3 -m pytest -q
 ```
 
 Open a pull request; CI runs the same commands.
+
+## Monthly market pulse (after the FADA refresh)
+
+1. Refresh FADA (`scripts/sales/fada_fetch.py`, then `fada_parse.py`) and run the grader (`scripts/grade_predictions.py`).
+2. Run `python3 scripts/build_pulse.py`. It rewrites `data/pulse.json` (English and Hindi notes for the last three FADA months) and `pulse.xml` (RSS).
+3. Run `python3 scripts/research/monsoon_rural.py` once a year, after October's FADA release. That completes the previous food year and updates `knowledge/research/results/rural_demand_food_year.csv`, the series CURIOSITY-LAB's M3 link reads.
+4. Share cards are drawn in the browser (Pulse tab → "Image for chats" / "Image for WhatsApp status"), so no image files are committed.

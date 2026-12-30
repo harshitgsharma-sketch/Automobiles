@@ -3357,6 +3357,30 @@
    "file": "knowledge/research/results/2026-12-30-ev-reality-check.json"
   },
   {
+   "id": "M1",
+   "claim": "A wetter monsoon is followed by faster two-wheeler retail growth",
+   "verdict": "rejected",
+   "stat": "ρ = -0.61 over 7 food years; Holm p = 0.952",
+   "plan": "knowledge/research/preregistration/2026-12-30-monsoon-rural-demand.md",
+   "file": "knowledge/research/results/2026-12-30-monsoon-rural-demand.json"
+  },
+  {
+   "id": "M2",
+   "claim": "A wetter monsoon is followed by faster tractor retail growth",
+   "verdict": "rejected",
+   "stat": "ρ = 0.55 over 6 food years; Holm p = 0.408",
+   "plan": "knowledge/research/preregistration/2026-12-30-monsoon-rural-demand.md",
+   "file": "knowledge/research/results/2026-12-30-monsoon-rural-demand.json"
+  },
+  {
+   "id": "M3",
+   "claim": "A wetter monsoon is followed by faster passenger-vehicle retail growth",
+   "verdict": "rejected",
+   "stat": "ρ = 0.04 over 7 food years; Holm p = 0.952",
+   "plan": "knowledge/research/preregistration/2026-12-30-monsoon-rural-demand.md",
+   "file": "knowledge/research/results/2026-12-30-monsoon-rural-demand.json"
+  },
+  {
    "id": "R1",
    "claim": "Recalls cluster by brand beyond sales volume (3d)",
    "verdict": "supported",
