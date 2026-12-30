@@ -1,0 +1,10 @@
+place,kind,rs_per_kwh,basis,source,url,accessed
+Rajasthan (JVVNL/AVVNL/JdVVNL),home,7.0,"domestic slab 151-500 units/month, FY 2026-27, unchanged","RERC 2026-27 tariff orders as reported by The PinkCity Post, 3 Apr 2026",https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/,2026-12-30
+Rajasthan (JVVNL/AVVNL/JdVVNL),home_surcharge,1.0,regulatory surcharge for consumers above 100 units,same,https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/,2026-12-30
+Rajasthan,charging_station_supply,6.0,what a public charging station pays the discom (no fixed charge from Apr 2026); not the price to drivers,same,https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/,2026-12-30
+Delhi,home,3.0,domestic slab 0-200 units (consistent across listings),"Bridgeway Power tariff listing, June 2026",https://bridgewaypower.in/delhi-electricity-rate-2026,2026-12-30
+Delhi,home,6.25,domestic slab 201-400 units: listings disagree (4.50 vs 6.25); the higher figure is used,Desi Utility Delhi bill calculator (cites the FY 2026-27 discom tariff),https://desiutility.com/electricity/delhi-bill-calculator,2026-12-30
+Delhi,home_alt,4.5,"domestic slab 201-400 units, the lower listing","Bridgeway Power tariff listing, June 2026",https://bridgewaypower.in/delhi-electricity-rate-2026,2026-12-30
+India,public_dc_low,15.0,"public DC fast charging, low end of range, before GST and fees","Spinny, EV charging costs at EV charging stations in India",https://www.spinny.com/blog/ev-charging-costs-at-ev-charging-stations-in-india/,2026-12-30
+India,public_dc_high,28.0,"public DC fast charging, high end of range",same,https://www.spinny.com/blog/ev-charging-costs-at-ev-charging-stations-in-india/,2026-12-30
+Udaipur,public_station_listing,20.07,"one Udaipur station's listed starting price (single listing, not a median)",ElectricPe station page,https://electricpe.com/ev-charging-station/aaram-baagh-by-pachar-group-udaipur,2026-12-30

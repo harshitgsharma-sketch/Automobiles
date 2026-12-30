@@ -1,0 +1,12 @@
+source: see the url column of each row
+urls:
+- https://www.pinkcitypost.com/rajasthan-electricity-rates-unchanged-for-2026-27-ev-charging-fixed-charge-abolished/
+- https://bridgewaypower.in/delhi-electricity-rate-2026
+- https://desiutility.com/electricity/delhi-bill-calculator
+- https://www.spinny.com/blog/ev-charging-costs-at-ev-charging-stations-in-india/
+- https://electricpe.com/ev-charging-station/aaram-baagh-by-pachar-group-udaipur
+accessed: 2026-12-30
+deviations from the plan:
+- The plan asked for the median of four operators' published DC prices (Tata Power EZ Charge, Statiq, Jio-bp pulse, ChargeZone). Those prices sit inside the operators' apps, and the ChargeDekho tariff table that collected them now returns 404. The midpoint of Spinny's published DC range (Rs 15-28, so Rs 21.5) is used instead, with both ends kept as a sensitivity check.
+- No DERC tariff schedule for 2026-27 was found (DERC extended its business-plan regulations and did not issue a new tariff order). The Delhi 201-400 unit slab comes from secondary listings that disagree; the higher one (Rs 6.25) is used, which works against the EV.
+- Delhi's 200-unit subsidy is ignored: an EV pushes a household past it.
