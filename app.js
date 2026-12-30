@@ -6,7 +6,8 @@ const state = { q: '', fuel: 'All', max: 0 };
 
 // Prices are stored in lakh rupees.
 const fmt = l => l >= 100 ? '₹' + (l / 100).toFixed(l >= 1000 ? 1 : 2).replace(/\.?0+$/, '') + ' Cr' : '₹' + (l >= 10 ? l.toFixed(1) : l.toFixed(2)).replace(/\.?0+$/, '') + 'L';
-const priceHTML = m => (m.p === 'e' ? '<span class="est" title="Estimate: no current listing found">≈</span>' : '') + fmt(m.from);
+const priceHTML = m => (m.p === 'e' ? '<span class="est" title="Estimate: no current listing found">≈</span>' : '') + fmt(m.from)
+  + (m.price_stale ? `<span class="est" title="Price checked ${m.price_age_days} days ago (${m.price_as_of}); may be out of date">⏱</span>` : '');
 const LMIN = Math.log(3), LMAX = Math.log(1200);
 const xpos = l => ((Math.log(Math.max(3, Math.min(1200, l))) - LMIN) / (LMAX - LMIN)) * 100;
 const yt = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
@@ -82,7 +83,7 @@ function openModel(id) {
     <div class="count">${s.rank}. ${esc(s.name)}</div>
     <h2 id="drh" style="margin:4px 40px 0 0;font-size:18px">${esc(m.name)}</h2>
     <div class="big">${priceHTML(m)}<span style="font-size:14px;font-weight:500;color:var(--ink-2)"> onwards</span></div>
-    <div class="count">${m.fuels.join(' · ')} · ${m.p === 'e' ? 'estimated price, no current listing found' : 'starting ex-showroom price seen in a 2026 listing'}</div>
+    <div class="count">${m.fuels.join(' · ')} · ${m.p === 'e' ? 'estimated price, no current listing found' : 'starting ex-showroom price seen in a listing'} · price checked ${m.price_as_of}${m.price_stale ? ' (over 60 days ago: may be out of date)' : ''}${m.price_src ? ` · <a href="${m.price_src}" target="_blank" rel="noopener">source</a>` : ''}</div>
     ${m.note ? `<div class="note">${esc(m.note)}</div>` : ''}
     ${(() => { const tw = typeof RS !== 'undefined' && RS && RS.twin_of[m.id]; const o = tw ? D.models.find(x => x.id === tw) : peers[0]; return `<div class="chips" style="margin-top:10px"><a class="btn" href="#compare?c=${m.id}${o ? ',' + o.id : ''}">Compare${o ? ' with ' + esc(o.name.replace(/ \(.*\)/, '')) : ''} →</a></div>`; })()}
     <h3>What reviewers say</h3>
@@ -149,7 +150,7 @@ function about() {
   $('#view').innerHTML = `<section class="card prose"><h2 style="margin-top:0">How this is built</h2>
     <p>The ladder lists the cars on sale in India by segment, from entry hatchbacks to ultra-luxury, with an approximate starting ex-showroom price for each. Reviewer verdicts come from transcripts of YouTube videos read with the <strong>youtube-channel-insights</strong> skill in this repository; each verdict links to its video.</p>
     <h2>Caveats</h2><ul>
-      <li><strong>Prices are indicative.</strong> Sources disagree and prices change often. A <span class="est">≈</span> marks an estimate where no current 2026 listing was found. Always confirm with the maker's site or a dealer.</li>
+      <li><strong>Prices are indicative.</strong> Sources disagree and prices change often. A <span class="est">≈</span> marks an estimate where no current listing was found, and <span class="est">⏱</span> a price last checked more than 60 days ago. Every price has a source and a date in <code>knowledge/research/data/prices.csv</code>. Always confirm with the maker's site or a dealer.</li>
       <li><strong>Coverage is uneven.</strong> Three channels and about 25 videos so far, mostly mid-size and compact SUVs. Luxury and EV verdicts are thin.</li>
       <li><strong>Reality check, Cost and Match</strong> come from <code>scripts/build_research.py</code> and the research notes in <code>knowledge/research/</code> (hypotheses, findings, and the raw data with a source for every file). Insurance, service, EV efficiency and some hybrid prices are estimates and marked ≈.</li>
       <li><strong>Video dates are approximate</strong>, worked out from YouTube's “N months ago”.</li>

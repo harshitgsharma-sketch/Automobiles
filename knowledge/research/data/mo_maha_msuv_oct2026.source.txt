@@ -1,0 +1,2 @@
+source: MotorOctane 8-car mid-size SUV 'MAHA comparison', https://www.youtube.com/watch?v=MqouZVi_Osg (ranks); October 2026 sales from https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html ; launch dates from the makers' launch news
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9; the exact access date was not recorded)

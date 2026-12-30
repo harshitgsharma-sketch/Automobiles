@@ -1,0 +1,113 @@
+model_id,name,segment,from_lakh,quality,as_of,source_url,source_note
+spresso,Maruti S-Presso,entry,3.50,listing,2026-12-14,https://www.cars24.com/article/cheapest-cars-in-india/,segment listing used in the Dec 2026 research (mapping by segment)
+altok10,Maruti Alto K10,entry,3.70,listing,2026-12-14,https://www.cars24.com/article/cheapest-cars-in-india/,segment listing used in the Dec 2026 research (mapping by segment)
+kwid,Renault Kwid,entry,4.30,listing,2026-12-14,https://www.cars24.com/article/cheapest-cars-in-india/,segment listing used in the Dec 2026 research (mapping by segment)
+tiago,Tata Tiago,entry,4.57,listing,2026-12-14,https://www.cars24.com/article/cheapest-cars-in-india/,segment listing used in the Dec 2026 research (mapping by segment)
+celerio,Maruti Celerio,entry,4.70,listing,2026-12-14,https://www.cars24.com/article/cheapest-cars-in-india/,segment listing used in the Dec 2026 research (mapping by segment)
+wagonr,Maruti Wagon R,entry,4.99,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+citroenc3,Citroën C3,hatch,5.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+grandi10,Hyundai Grand i10 Nios,hatch,5.5,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+swift,Maruti Swift,hatch,5.79,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+baleno,Maruti Baleno (2026 facelift),hatch,5.99,listing,2026-12-14,https://www.autocarindia.com/auto-features/2026-maruti-baleno-vs-rivals-price-specifications-compared-441032,launch or model page
+i20,Hyundai i20,hatch,6.0,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+altroz,Tata Altroz,hatch,6.30,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+glanza,Toyota Glanza,hatch,6.99,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+aura,Hyundai Aura,sedan4m,5.98,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+dzire,Maruti Dzire,sedan4m,6.30,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+amaze,Honda Amaze,sedan4m,7.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+punch,Tata Punch,micro,5.59,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+magnite,Nissan Magnite,micro,5.6,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+exter,Hyundai Exter,micro,5.64,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+kiger,Renault Kiger,micro,5.8,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+taisor,Toyota Taisor,micro,7.2,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+fronx,Maruti Fronx,micro,7.51,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+kylaq,Skoda Kylaq,csuv,7.9,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+venue,Hyundai Venue (new),csuv,7.94,listing,2026-12-14,https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html,segment listing used in the Dec 2026 research (mapping by segment)
+sonet,Kia Sonet,csuv,7.99,listing,2026-12-14,https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html,segment listing used in the Dec 2026 research (mapping by segment)
+nexon,Tata Nexon,csuv,7.45,listing,2026-12-14,https://www.cardekho.com/hyundai/creta,launch or model page
+brezza,Maruti Brezza (2026 facelift),csuv,7.40,listing,2026-12-14,https://www.drivespark.com/four-wheelers/2026/2026-maruti-suzuki-brezza-facelift-launched-at-rs-7-40-lakh-specs-features-images-087791.html,launch or model page
+xuv3xo,Mahindra XUV 3XO,csuv,8.49,listing,2026-12-14,https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html,segment listing used in the Dec 2026 research (mapping by segment)
+syros,Kia Syros,csuv,8.7,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+slavia,Skoda Slavia,sedan,10.0,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+virtus,Volkswagen Virtus,sedan,10.71,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+verna,Hyundai Verna,sedan,10.99,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+city,Honda City (2026 facelift),sedan,12.0,listing,2026-12-14,https://www.autocarindia.com/car-news/2026-honda-city-launched-at-rs-12-lakh-439789,launch or model page
+duster,Renault Duster (new),msuv,10.49,listing,2026-12-14,https://www.rushlane.com/amp/new-renault-duster-launch-price-rs-10-49-lakh-12542041.html,launch or model page
+curvv,Tata Curvv,msuv,10.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+victoris,Maruti Victoris,msuv,10.50,listing,2026-12-14,https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india,segment listing used in the Dec 2026 research (mapping by segment)
+creta,Hyundai Creta,msuv,10.96,listing,2026-12-14,https://www.cardekho.com/hyundai/creta,launch or model page
+seltos,Kia Seltos (2nd gen),msuv,10.99,listing,2026-12-14,https://www.autocarindia.com/car-news/new-kia-seltos-launched-at-rs-1099-lakh-438710,launch or model page
+grandvitara,Maruti Grand Vitara,msuv,10.8,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+hyryder,Toyota Hyryder,msuv,10.9,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+kushaq,Skoda Kushaq (2026 facelift),msuv,10.69,listing,2026-12-14,https://www.autocarindia.com/car-news-amp/skoda-launches-kushaq-facelift-at-rs-10-69-lakh-439233,launch or model page
+taigun,Volkswagen Taigun,msuv,10.6,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+sierra,Tata Sierra,msuv,11.49,listing,2026-12-14,https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india,segment listing used in the Dec 2026 research (mapping by segment)
+elevate,Honda Elevate (2026 facelift),msuv,11.6,listing,2026-12-14,https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india,segment listing used in the Dec 2026 research (mapping by segment)
+triber,Renault Triber,mpv,5.8,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+ertiga,Maruti Ertiga,mpv,8.80,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+rumion,Toyota Rumion,mpv,10.4,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+carens,Kia Carens / Carens Clavis,mpv,11.1,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+xl6,Maruti XL6,mpv,11.5,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+hycross,Toyota Innova Hycross,mpv,19.5,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+invicto,Maruti Invicto,mpv,25.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+safari,Tata Safari,lsuv,13.29,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+scorpion,Mahindra Scorpio N,lsuv,13.49,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+xuv7xo,Mahindra XUV 7XO,lsuv,13.66,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+harrier,Tata Harrier,lsuv,14.0,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+hector,MG Hector,lsuv,14.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+alcazar,Hyundai Alcazar,lsuv,14.99,listing,2026-12-14,https://www.carwale.com/new/7-seater-cars/,segment listing used in the Dec 2026 research (mapping by segment)
+thar,Mahindra Thar (3-door),offroad,10.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+jimny,Maruti Jimny,offroad,12.3,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+tharroxx,Mahindra Thar Roxx,offroad,12.52,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+gurkha,Force Gurkha,offroad,15.95,listing,2026-12-14,,listing seen in Dec 2026 research; page not recorded
+hilux,Toyota Hilux (new),offroad,30.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+fortuner,Toyota Fortuner,offroad,34.76,listing,2026-12-14,https://www.autocarindia.com/cars/toyota/fortuner/price-in-mumbai,launch or model page
+gloster,MG Gloster,offroad,39.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+tiagoev,Tata Tiago EV,ev,6.99,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+cometev,MG Comet EV,ev,7.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+punchev,Tata Punch EV,ev,9.79,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+nexonev,Tata Nexon EV,ev,12.49,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+windsor,MG Windsor EV,ev,14.85,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+evitara,Maruti e Vitara,ev,16.19,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+curvvev,Tata Curvv EV,ev,17.5,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+cretaev,Hyundai Creta Electric,ev,17.99,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+sierraev,Tata Sierra EV,ev,18.79,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+be6,Mahindra BE 6,ev,18.90,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+harrierev,Tata Harrier EV,ev,21.79,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+xev9e,Mahindra XEV 9e,ev,21.90,listing,2026-12-14,https://www.zigwheels.com/newcars/electric-cars,segment listing used in the Dec 2026 research (mapping by segment)
+q3,Audi Q3,lux1,44.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+kodiaq,Skoda Kodiaq,lux1,46.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+a4,Audi A4,lux1,46.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+camry,Toyota Camry,lux1,47.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+gla,Mercedes-Benz GLA,lux1,50.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+x1,BMW X1,lux1,50.9,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+cclass,Mercedes-Benz C-Class,lux1,56.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+3series,BMW 3 Series LWB,lux1,62.7,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+a6,Audi A6,lux1,64.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+q5,Audi Q5,lux1,65.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+x3,BMW X3,lux2,72.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+5series,BMW 5 Series LWB,lux2,72.9,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+glc,Mercedes-Benz GLC,lux2,77.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+eclass,Mercedes-Benz E-Class LWB,lux2,78.5,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+velar,Range Rover Velar,lux2,81.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+q7,Audi Q7,lux2,87.2,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+x5,BMW X5,lux2,97.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+defender,Land Rover Defender,lux2,98.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+gle,Mercedes-Benz GLE,lux2,100.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+cayenne,Porsche Cayenne,lux2,140.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+rrsport,Range Rover Sport,lux2,140.0,listing,2026-12-14,https://www.carbike360.com/cars/best-luxury-cars,segment listing used in the Dec 2026 research (mapping by segment)
+x7,BMW X7,lux3,126.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+gls,Mercedes-Benz GLS,lux3,130.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+7series,BMW 7 Series,lux3,180.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+911,Porsche 911,lux3,200.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+sclass,Mercedes-Benz S-Class,lux3,220.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+rangerover,Range Rover,lux3,231.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+maybachs,Mercedes-Maybach S-Class,lux3,270.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+lx,Lexus LX,lux3,280.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+roma,Ferrari (entry: Roma / Amalfi),ultra,400.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+urus,Lamborghini Urus,ultra,418.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+bentayga,Bentley Bentayga,ultra,600.0,estimate,2026-12-14,,estimate: no current listing found in Dec 2026 research
+temerario,Lamborghini Temerario,ultra,600.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+sf90,Ferrari SF90 Stradale,ultra,750.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+revuelto,Lamborghini Revuelto,ultra,889.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)
+cullinan,Rolls-Royce Cullinan,ultra,1050.0,listing,2026-12-14,https://www.cardekho.com/new-cars+above-1-crore,segment listing used in the Dec 2026 research (mapping by segment)

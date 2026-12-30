@@ -1,1 +1,2 @@
 source: https://www.autocarindia.com/auto-features/badge-engineered-twins-which-cars-sold-more-in-440313 (8 Mar 2026); prices https://www.v3cars.com/car-guide/toyota-maruti-suzuki-nexa-cars-partnership
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)

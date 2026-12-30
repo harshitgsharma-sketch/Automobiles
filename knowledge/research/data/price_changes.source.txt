@@ -1,0 +1,2 @@
+source: one row per observed starting-price change (makers announce January rises in December; FADA noted them in its Nov 2026 release, https://fada.in/press-release-list.php ), with the maker's announcement or a launch report in source_url. Append only (see knowledge/research/REFRESH.md, step 2).
+accessed: per row (file created 2026-12-30, empty until the January 2027 refresh)

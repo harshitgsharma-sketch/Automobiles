@@ -5,3 +5,4 @@ https://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-venue-hol
 https://www.autocarindia.com/auto-features/used-car-study-2026-kia-seltos-holds-its-value-best-among-midsize-suvs-440769
 https://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-verna-holds-its-value-best-among-midsize-sedans-440742
 Insurance IDV schedule (IRDAI, on ex-showroom): <6m 5%, 6m-1y 15%, 1-2y 20%, 2-3y 30%, 3-4y 40%, 4-5y 50%.
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)

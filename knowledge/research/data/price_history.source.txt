@@ -1,0 +1,2 @@
+source: launch and historical ex-showroom prices, named per row in the 'source' column (CarDekho price-history pages, Autocar India launch reports, https://www.cardekho.com , https://www.autocarindia.com)
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9; the exact access date was not recorded)

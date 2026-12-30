@@ -1,1 +1,2 @@
 sources: https://www.autopunditz.com/post/december-2026-car-discount-battle-year-end-offers ; https://www.businesstoday.in/auto/photo/rs6-lakh-off-a-tiguan-rs3-35-lakh-off-a-curvv-ev-december-car-deals-checked-line-by-line-571869-2026-12-08 . Max benefits incl. exchange/scrappage; FADA inventory 43-45 days Oct 2026 vs 21 recommended.
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)

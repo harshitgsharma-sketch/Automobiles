@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Build data (the three build scripts)
+        run: |
+          python scripts/build_data.py
+          python scripts/build_stories.py
+          python scripts/build_research.py
+      - name: Prediction grader (dry run)
+        run: python -c "import sys; sys.path.insert(0, 'scripts'); import grade_predictions as G; new, waiting, manual = G.run(write=False); print(len(new), 'would be appended;', len(waiting), 'waiting;', len(manual), 'need a person')"
+      - name: Tests
+        run: python -m pytest -q
+      - name: Generated files differ from the committed ones?
+        run: git diff --stat -- data/ || true

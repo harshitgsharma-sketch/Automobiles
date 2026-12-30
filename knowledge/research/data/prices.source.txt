@@ -1,0 +1,4 @@
+source: one starting ex-showroom price per model (e.g. https://www.autocarindia.com/car-news/new-kia-seltos-launched-at-rs-1099-lakh-438710 ), with a source per row: source_url where the page was recorded (launch reports, model pages, or the segment listing used in the December 2026 research), otherwise source_note. quality=estimate rows have no current listing.
+as_of: per row (2026-12-14 for the whole file: the date the prices were last updated in scripts/build_data.py, commit 4a3e1c9)
+accessed: 2026-12-14 (moved out of scripts/build_data.py unchanged on 2026-12-30)
+refresh: monthly, see knowledge/research/REFRESH.md; rows older than 60 days are flagged by scripts/build_data.py and on the site
