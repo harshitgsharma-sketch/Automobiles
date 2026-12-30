@@ -1,0 +1,4 @@
+pred_id,metric,args,op,target,month,note
+AP-0002,model_rank,Mid-size SUV (4.2-4.5 m)|Tata Sierra,<=,1,2027-01,segment leader in the check month (dispatches)
+AP-0005,model_rank,Mid-size SUV (4.2-4.5 m)|Hyundai Creta,<=,1,2026-12,still No. 1 at the end of the 12-month horizon
+AP-0006,model_ratio,Mid-size SUV (4.2-4.5 m)|Renault Duster|Hyundai Creta,<,0.5,2027-04,a 'Creta killer' would sell at least half as many; below half is a hit for 'not a Creta killer'

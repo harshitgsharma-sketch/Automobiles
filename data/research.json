@@ -87,7 +87,7 @@
   "rho_sales": -0.22,
   "p_sales": 0.5342,
   "video": "MqouZVi_Osg",
-  "source": "source,https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html (segment total 94940; Oct 2025 78766)"
+  "source": "source,https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html (segment total 94940; Oct 2025 78766)\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)"
  },
  "agreement": {
   "rows": [
@@ -1011,7 +1011,7 @@
     ]
    }
   ],
-  "source": "sources: https://www.spinny.com/blog/every-car-tested-by-bharat-ncap-so-far/ ; https://www.godigit.com/car-guides/bharat-ncap-rated-cars ; https://www.autopunditz.com/post/safest-cars-india-2026-bharat-ncap-rankings (secondary; check bncap.in)"
+  "source": "sources: https://www.spinny.com/blog/every-car-tested-by-bharat-ncap-so-far/ ; https://www.godigit.com/car-guides/bharat-ncap-rated-cars ; https://www.autopunditz.com/post/safest-cars-india-2026-bharat-ncap-rankings (secondary; check bncap.in)\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)"
  },
  "discounts": {
   "rows": [
@@ -1142,7 +1142,7 @@
     "note": ""
    }
   ],
-  "source": "sources: https://www.autopunditz.com/post/december-2026-car-discount-battle-year-end-offers ; https://www.businesstoday.in/auto/photo/rs6-lakh-off-a-tiguan-rs3-35-lakh-off-a-curvv-ev-december-car-deals-checked-line-by-line-571869-2026-12-08 . Max benefits incl. exchange/scrappage; FADA inventory 43-45 days Oct 2026 vs 21 recommended."
+  "source": "sources: https://www.autopunditz.com/post/december-2026-car-discount-battle-year-end-offers ; https://www.businesstoday.in/auto/photo/rs6-lakh-off-a-tiguan-rs3-35-lakh-off-a-curvv-ev-december-car-deals-checked-line-by-line-571869-2026-12-08 . Max benefits incl. exchange/scrappage; FADA inventory 43-45 days Oct 2026 vs 21 recommended.\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)"
  },
  "spreads": [
   {
@@ -1318,7 +1318,7 @@
    "src": "CarWale 2000-2008 listing (average; approx)"
   }
  ],
- "cpi_source": "source: https://www.officialdata.org/india/inflation/2000 (World Bank/OECD CPI for India; updated 10 Nov 2026; 2026 not final)",
+ "cpi_source": "source: https://www.officialdata.org/india/inflation/2000 (World Bank/OECD CPI for India; updated 10 Nov 2026; 2026 not final)\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)",
  "tax": [
   {
    "state": "Delhi",
@@ -1477,7 +1477,7 @@
    "note": "waiver to Feb 2027; +1% social security surcharge"
   }
  ],
- "tax_source": "source: https://motomotar.com/car-buying-guide/rto-road-tax-by-state/ (updated 10 Dec 2026; secondary aggregator — confirm with RTO)",
+ "tax_source": "source: https://motomotar.com/car-buying-guide/rto-road-tax-by-state/ (updated 10 Dec 2026; secondary aggregator — confirm with RTO)\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)",
  "resale": [
   {
    "segment": "All segments",
@@ -1528,7 +1528,7 @@
    "worst_or_note": ""
   }
  ],
- "resale_source": "Autocar India x Spinny Used Car Study 2026 (Mobility Intelligence Report, 4th ed.), 11,000+ Spinny transactions Jan-Aug 2025, 9 cities.\nDepreciation = original on-road price vs 2025 resale. EVs, >Rs30L cars and low-volume models excluded.\nhttps://www.autocarindia.com/industry/autocar-india-and-spinny-reveal-used-car-study-2026-440057\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-venue-holds-its-value-best-among-compact-suvs-440760\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-kia-seltos-holds-its-value-best-among-midsize-suvs-440769\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-verna-holds-its-value-best-among-midsize-sedans-440742\nInsurance IDV schedule (IRDAI, on ex-showroom): <6m 5%, 6m-1y 15%, 1-2y 20%, 2-3y 30%, 3-4y 40%, 4-5y 50%.",
+ "resale_source": "Autocar India x Spinny Used Car Study 2026 (Mobility Intelligence Report, 4th ed.), 11,000+ Spinny transactions Jan-Aug 2025, 9 cities.\nDepreciation = original on-road price vs 2025 resale. EVs, >Rs30L cars and low-volume models excluded.\nhttps://www.autocarindia.com/industry/autocar-india-and-spinny-reveal-used-car-study-2026-440057\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-venue-holds-its-value-best-among-compact-suvs-440760\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-kia-seltos-holds-its-value-best-among-midsize-suvs-440769\nhttps://www.autocarindia.com/auto-features/used-car-study-2026-hyundai-verna-holds-its-value-best-among-midsize-sedans-440742\nInsurance IDV schedule (IRDAI, on ex-showroom): <6m 5%, 6m-1y 15%, 1-2y 20%, 2-3y 30%, 3-4y 40%, 4-5y 50%.\naccessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)",
  "cost": {
   "fuel": {
    "Petrol": 102.12,
