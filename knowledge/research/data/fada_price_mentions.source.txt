@@ -1,0 +1,4 @@
+source: FADA monthly retail press releases (PDFs listed at https://fada.in/press-release-list.php), one URL per row in 'source_url'
+accessed: 2026-12-30
+method: scripts/sales/fada_price_mentions.py applies the pre-registered rule (T2 in knowledge/research/preregistration/2026-12-30-recalls-and-timing.md) to the text of the 68 releases parsed by fada_parse.py. 'excerpt' is the matching sentence, cut to 160 characters. 'release_month' is the data month the release covers (as in fada_releases.csv).
+caveats: FADA comments on price rises when dealers cite them; this counts FADA's commentary, not makers' announcements.

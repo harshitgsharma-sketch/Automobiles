@@ -49,7 +49,12 @@ ALIASES = {  # ladder model id -> patterns matched (case-insensitive) in the rec
  "seltos": r"seltos", "sonet": r"sonet", "carens": r"carens", "carnival": r"carnival", "syros": r"syros",
  "slavia": r"slavia", "kushaq": r"kushaq", "kylaq": r"kylaq", "virtus": r"virtus", "taigun": r"taigun",
  "innovacrysta": r"innova crysta|crysta", "hycross": r"hycross", "fortuner": r"fortuner", "hyryder": r"hyryder", "glanza": r"glanza",
- "camry": r"camry", "hilux": r"hilux", "kwid": r"\bkwid\b", "kiger": r"kiger", "triber": r"triber", "duster": r"duster", "magnite": r"magnite",
+ "camry": r"camry",
+ # luxury makers on the portal (Mercedes-Benz, BMW, Volvo); added 2026-12-30 before the recall tests ran
+ "cclass": r"\bc ?[-–]? ?class|\bc ?2[02]0|\bamg ?c ?63|model 20[56]\b", "eclass": r"\be ?[-–]? ?class|\bamg ?e ?[-]?\d\d|model 21[34]\b|\b(207|213|214)\b",
+ "sclass": r"\bs ?[-–]? ?class|\bs ?350|\bs ?63|model 22[23]\b", "maybachs": r"maybach s", "glc": r"\bglc\b", "gle": r"\bgle\b|\bml\b",
+ "gls": r"\bgls\b|\bgl\b", "gla": r"\bgla\b", "3series": r"\b3 series|1/3 series", "5series": r"\b5 series|2 & 5 series",
+ "7series": r"\b7 series", "x1": r"\bx1\b", "x3": r"\bx3\b|x1/3", "x5": r"\bx5\b|x1/3/5", "x7": r"\bx7\b", "hilux": r"hilux", "kwid": r"\bkwid\b", "kiger": r"kiger", "triber": r"triber", "duster": r"duster", "magnite": r"magnite",
 }
 
 class T(html.parser.HTMLParser):
