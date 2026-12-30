@@ -3328,5 +3328,63 @@
   "Diesel": 1050,
   "Strong hybrid": 1800,
   "EV": 1200
- }
+ },
+ "prereg": [
+  {
+   "id": "R1",
+   "claim": "Recalls cluster by brand beyond sales volume (3d)",
+   "verdict": "supported",
+   "stat": "χ² = 1306.9, 142 campaigns; Holm p = 6e-05",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "R2",
+   "claim": "Models reviewers praise more are recalled less (3c)",
+   "verdict": "rejected",
+   "stat": "sentiment gap +0.211 (95% CI -0.211 to 0.611), n = 45; Holm p = 0.353",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "R3",
+   "claim": "Biturbo's service ranking predicts recall rates",
+   "verdict": "rejected",
+   "stat": "ρ = -0.236, n = 7 brands; Holm p = 0.71",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T1",
+   "claim": "December offers are bigger than other months'",
+   "verdict": "supported",
+   "stat": "+1.63 points of the start price, 10 of 16 models; Holm p = 0.0376",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T2",
+   "claim": "Prices go up in January",
+   "verdict": "rejected",
+   "stat": "4 of 29 FADA price-rise mentions in January; Holm p = 0.219",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T3",
+   "claim": "Outgoing models are discounted more before a replacement",
+   "verdict": "untestable",
+   "stat": "1 flagged model(s) (0 with a start price); the pre-registration needs 4",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T4",
+   "claim": "A December purchase loses more at resale than it saves",
+   "verdict": "rejected",
+   "stat": "median December offer 6.7% vs one-year resale penalty 4.3% (worst case)",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  }
+ ]
 }

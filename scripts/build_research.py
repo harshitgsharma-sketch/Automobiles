@@ -295,6 +295,23 @@ for ch in D["channels"]:
      "pred": {k: sum(1 for x in pr if x["status"] == k) for k in ("hit", "miss", "partial", "open", "unclear")},
     }
 
+# ---------- Pre-registered tests (results written by scripts/research/*.py; plans in knowledge/research/preregistration/) ----------
+PREREG = []
+for f in sorted(pathlib.Path("knowledge/research/results").glob("*.json")):
+    RES = json.load(open(f, encoding="utf-8"))
+    def row(key, claim, stat):
+        x = RES.get(key)
+        if x: PREREG.append({"id": key.split("_")[0], "claim": claim, "verdict": x["verdict"], "stat": stat(x),
+                             "plan": RES["preregistration"], "file": str(f)})
+    pfmt = lambda x: f"Holm p = {x['p_holm']:.3g}" if x.get("p_holm") is not None else x.get("reason", "")
+    row("R1_recalls_cluster_by_brand", "Recalls cluster by brand beyond sales volume (3d)", lambda x: f"χ² = {x['stat_chi2']}, {x['n_campaigns']} campaigns; {pfmt(x)}")
+    row("R2_praise_predicts_fewer_recalls", "Models reviewers praise more are recalled less (3c)", lambda x: f"sentiment gap {x['diff']:+} (95% CI {x['ci95'][0]} to {x['ci95'][1]}), n = {x['n']}; {pfmt(x)}")
+    row("R3_biturbo_service_rank_vs_recalls", "Biturbo's service ranking predicts recall rates", lambda x: f"ρ = {x['rho']}, n = {x['n']} brands; {pfmt(x)}")
+    row("T1_december_offers_bigger", "December offers are bigger than other months'", lambda x: f"+{x['mean_diff_pct_points']} points of the start price, {x['n_december_bigger']} of {x['n_pairs']} models; {pfmt(x)}")
+    row("T2_prices_rise_in_january", "Prices go up in January", lambda x: f"{x['n_january']} of {x['n_mentions']} FADA price-rise mentions in January; {pfmt(x)}")
+    row("T3_discount_before_replacement", "Outgoing models are discounted more before a replacement", lambda x: x.get("reason") or pfmt(x))
+    row("T4_december_registration_resale", "A December purchase loses more at resale than it saves", lambda x: f"median December offer {x['median_december_benefit_pct']}% vs one-year resale penalty {x['median_penalty_worst_pct']}% (worst case)")
+
 out = {
  "newness": newness, "agreement": {"rows": agree_rows, "picks": PICKS,
    "counts": {k: sum(1 for r in agree_rows if r["kind"] == k) for k in ("agree", "partly", "disagree")}},
@@ -308,6 +325,7 @@ out = {
  "predictions": preds,
  "sent": {f"{mid}|{ch}": v for (mid, ch), v in SENT.items()},
  "cards": cards, "break_even": BREAK_EVEN,
+ "prereg": PREREG,
 }
 pathlib.Path("data/research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print("newness rho age", newness["rho_age"], "p", newness["p_age"], "| rho sales", newness["rho_sales"], "p", newness["p_sales"])

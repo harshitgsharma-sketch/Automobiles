@@ -103,6 +103,8 @@ function reality() {
       <section class="card" id="reality-resale"><h2>9 · Resale: what five years costs</h2><p class="hint">Autocar India × Spinny Used Car Study 2026: 11,000+ sales across nine cities, measured against the original on-road price.</p>
         ${hbars(RS.resale.filter(r => r.dep_5yr_pct).map(r => ({ label: esc(r.segment), v: +r.dep_5yr_pct, text: `−${r.dep_1yr_pct}% · −${r.dep_3yr_pct}% · −${r.dep_5yr_pct}%`, note: `Best: ${esc(r.best)}${r.worst_or_note ? ' · ' + esc(r.worst_or_note) : ''}` })), { max: 50 })}
         <p class="blurb">Values lost after 1, 3 and 5 years. The market is gentler than the insurance IDV schedule (50% after 5 years). A reputation for reliability doesn't guarantee resale: the Honda City petrol manual is at about half after five years.</p></section>
+      ${(RS.prereg || []).length ? `<section class="card" id="reality-prereg"><h2>10 · Pre-registered tests</h2><p class="hint">Hypothesis, test and pass rule were committed before the code that computes them; Holm correction within each family. Recall counts come from SIAM's voluntary portal, where makers self-report: Tata lists no campaign since 2019 and Skoda-VW lists 61, so a low count can mean little reporting.</p>
+        <div class="tw"><table><thead><tr><th>Test</th><th>Claim</th><th>Result</th><th>Verdict</th></tr></thead><tbody>${RS.prereg.map(t => `<tr><td>${esc(t.id)}</td><td>${esc(t.claim)}</td><td class="count">${esc(t.stat)}</td><td><span class="st ${t.verdict === 'supported' ? 'hit' : t.verdict === 'rejected' ? 'miss' : 'unclear'}">${esc(t.verdict)}</span></td></tr>`).join('')}</tbody></table></div></section>` : ''}
     </div>`;
   scatterNewness($('#newness'));
 }

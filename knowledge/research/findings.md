@@ -42,7 +42,7 @@ Score so far, with n = 7 settled or trending: Autocar 3/3 hits, but low-boldness
 
 - **3a supported (petrols), rejected (diesels):** real vs claimed, n = 10 (`data/mileage_real_vs_claimed.csv`). Mean overall shortfall 26%. Diesel ~15%; strong hybrid 21–23% (but still the highest absolute figure, 21.6–22.1 km/l); NA petrol automatic ~28%; turbo automatic ~30%; Victoris long-term NA petrol 46%. City shortfall 26–58%.
 - **3b not supported by public data, which is old:** J.D. Power India CSI ranked Tata 2nd (2019, 870) and joint 2nd with Maruti (2017). The last editions (2021, 2022) name only the leaders: MG, then Honda/Hyundai/Toyota tied in 2022. Biturbo's "Tata last" may reflect strain from 2021–26 volume growth (share 4.8% → 13.5%) that no published survey covers. Treat it as an untested opinion.
-- **3c / 3d untestable this round:** no India-specific owner-complaint or recall dataset with a 2026 list was found. SIAM's recall portal is the next place to look.
+- **3c / 3d tested 2026-12-30 against SIAM's recall portal:** see *Pre-registered tests, December 2026* below. Recalls cluster by brand (3d, part 1, supported, but this mostly measures who reports). Reviewer praise does not predict fewer recalls (the brief's 3c reading: rejected), which is consistent with 3d part 2 (verdicts ignore recalls). The original 3c (owner complaints in areas reviewers skip) is still untestable: there is no owner-complaint data.
 
 ## 4. Family tree
 
@@ -90,3 +90,44 @@ Score so far, with n = 7 settled or trending: Autocar 3/3 hits, but low-boldness
 - Nov–Dec 2026 sales (the Sierra prediction settles 31 Jan 2027).
 - A current J.D. Power India CSI or equivalent survey.
 - A recall dataset from SIAM.
+
+
+---
+
+## Pre-registered tests, December 2026
+
+Plan committed first: `preregistration/2026-12-30-recalls-and-timing.md`. Code: `scripts/research/tests_recalls_timing.py`. Full output: `results/2026-12-30-recalls-and-timing.json`. The p-values come from permutation tests (seed 20261230), with Holm correction within each family.
+
+### Family R: recalls (SIAM voluntary recall portal, 2019–2026, passenger cars)
+
+| # | Claim | Result | Verdict |
+|---|---|---|---|
+| R1 (3d) | Recalls cluster by brand beyond sales volume | 142 campaigns across 9 brands with ≥ 1% share; χ² = 1,307; Holm p ≈ 6e-5 | **Supported**, but see the caveat below |
+| R2 (3c, as the brief framed it) | Models reviewers praise more are recalled less | n = 45 models; never-recalled mean sentiment 1.02 vs recalled 0.81; gap +0.21 (95% CI −0.21 to 0.61); Holm p = 0.35 | **Rejected**. Praise does not predict recalls, which fits 3d part 2 ("recalls are not reflected in verdicts") |
+| R3 | Biturbo's service ranking predicts recall rates | ρ = −0.24 over 7 brands (wrong sign); Holm p = 0.71 | **Rejected** |
+
+What drives R1 is reporting, not just defects:
+- Skoda-VW lists 61 campaigns (12 per 100,000 sold), Toyota 38 (2.9 per 100,000) and Honda 12 (2.5 per 100,000). Tata lists **none** since 2019, and Kia 1.
+- The portal is voluntary and self-reported, and MG is not on it at all, so it was left out.
+- Biturbo's best-rated brands (Toyota, Honda) are among the most frequent recallers on the portal, and its worst-rated brand (Tata) is absent. Recall counts here reward transparency as much as they punish defects, so R3's rejection says little about Biturbo's service ranking itself.
+- Honda's rate (458 vehicles per 1,000 sold) is inflated by airbag-inflator recalls of cars sold before 2019, while the denominator counts only 2019–2026 sales.
+
+Defect areas, keyword-coded (2019–2026): fuel/engine 93, airbag/restraint 73, electrical/software 61, body/other 42, steering/suspension 24, brakes 18, unknown 5.
+
+Deviations from the plan:
+- Brands and models from makers that are not on the portal (MG, Audi, Land Rover) were left out of R1 and R2, because a recall there cannot be observed.
+- Aliases for the luxury models were added to the matching table before the tests ran (commit d059986).
+
+### Family T: timing beliefs
+
+| # | Belief | Result | Verdict |
+|---|---|---|---|
+| T1 | "Buy in December" (bigger offers) | 16 models paired with Jan/Feb/May/Oct 2026 round-ups from the same outlet: December is +1.6 points of the start price on average, bigger for 10 of 16; Holm p = 0.038 | **Supported**, modestly. The largest December offers (Curvv EV ₹3.35 lakh) were already on offer in October |
+| T2 | "Prices go up in January" | 29 price-rise mentions in FADA's releases 2019–2026; January has 4 (14%), tied with June, November and December; Holm p = 0.22 | **Rejected**. Rises are announced all year, not only for January |
+| T3 | "Wait for the facelift" (bigger discounts on outgoing models) | Only 1 model in the December list (Tiguan, older-spec stock) has an officially announced replacement for Dec 2026 to Jun 2027 | **Untestable** (the plan needs 4) |
+| T4 | "December purchase loses at resale" | One extra year on the papers costs about 4.3–4.6% of the original price (3→5-year slope, Autocar × Spinny study); the median December offer on the same compact and mid-size SUVs is 6.7% of the start price | **Rejected**. The December offer is larger than even the worst-case paper-age penalty, before counting that the offer is paid upfront and the penalty arrives years later |
+
+Caveats:
+- T1 and T4 use *maximum* benefits, which include exchange and scrappage bonuses not every buyer gets. Without those (cash only), T4 could flip, so check the cash part of the offer.
+- T2 counts FADA's commentary, not makers' announcements.
+- T3's replacement flags were set while the December discounts were already known; the rule left no room for judgement.
