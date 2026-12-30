@@ -46,7 +46,7 @@ function compare() {
     ['Starting price', m => `<span class="big3">${priceHTML(m)}</span><div class="count">${m.p === 'e' ? 'estimate' : 'ex-showroom, 2026 listing'}</div>`],
     ['Segment', m => `${esc(seg(m).name)} <span class="count">${esc(seg(m).band)}</span>`],
     ['Fuels', m => esc(m.fuels.join(' · '))],
-    ...['MO', 'BT', 'AC'].map(c => [D.channels[c].name, m => { const v = m.verdicts.filter(x => x.ch === c); const s = RS.sent[m.id + '|' + c]; return v.length ? v.map(x => `<span class="sn s${s}">${sentMark(s)}</span> ${esc(x.v)} <a href="${yt(x.vid)}" target="_blank" rel="noopener">watch</a>`).join('<br>') : '<span class="count">not reviewed</span>'; }]),
+    ...Object.keys(D.channels).map(c => [D.channels[c].name, m => { const v = m.verdicts.filter(x => x.ch === c); const s = RS.sent[m.id + '|' + c]; return v.length ? v.map(x => `<span class="sn s${s}">${sentMark(s)}</span> ${esc(x.v)} <a href="${yt(x.vid)}" target="_blank" rel="noopener">watch</a>`).join('<br>') : '<span class="count">not reviewed</span>'; }]),
     ['Do reviewers agree?', m => { const r = ag(m.id); return r ? `<span class="st ${r.kind}">${r.kind}</span>` : `<span class="count">${m.verdicts.length ? 'one channel only' : '—'}</span>`; }],
     ['Consensus', m => m.consensus ? `${esc(m.consensus)} <a href="${GH + m.kfile}" target="_blank" rel="noopener">notes</a>` : '<span class="count">—</span>'],
     ['Bharat NCAP', m => fact(m, 'Bharat NCAP')],

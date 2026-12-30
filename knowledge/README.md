@@ -16,6 +16,8 @@ Rule of thumb: one reviewer's verdict is an opinion; agreement across independen
 | [MotorOctane](channels/motoroctane.md) | 2026-12-06 | ~4.3K / 9 | Checklist MAHA comparisons; practicality and value first; pushes paid consultancy |
 | [Biturbo Media](channels/biturbomedia.md) | 2026-12-06 | ~300 / 5 | Reliability and service first; wary of GDI turbos and Tata service |
 | [Autocar India](channels/autocarindia1.md) | 2026-12-06 | ~6.6K / 8 | Magazine road tests and long termers; refinement and dynamics weigh more |
+| [EV Gyan](channels/evgyann.md) | 2026-12-30 | ~1K / 8 | Hindi, EV-only; enthusiastic drive reviews, the negatives come from owner interviews |
+| [Gagan Choudhary](channels/gaganchoudhary.md) | 2026-12-30 | ~3K / 16 | Hindi drive impressions from MPVs to luxury; value at the asking price, Toyota/Maruti reliability up, Tata down |
 
 ## Cross-channel view (mid-size and compact SUVs, Dec 2026)
 

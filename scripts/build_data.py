@@ -25,6 +25,16 @@ CH = {
         "weighs": ["Refinement and NVH", "Driving dynamics", "Cabin quality", "Real fuel economy (long termers)"],
         "bias": "First drives come from manufacturer events, often before prices; verdicts hedge on introductory pricing.",
         "subs": "2.56M", "videos": "~6.6K", "read": 10},
+ "EG": {"name": "EV Gyan", "handle": "EVGYANN", "file": "knowledge/channels/evgyann.md",
+        "style": "Hindi EV-only channel: drive reviews, owner long-term interviews, weekly EV news.",
+        "weighs": ["Value for money per km of range", "Real range and charging", "Owner-reported problems", "Brand service (flags Tata)"],
+        "bias": "Enthusiastic about almost every EV it drives; owner interviews are where the negatives come out. Few skip verdicts.",
+        "subs": "411K", "videos": "~1K", "read": 8},
+ "GC": {"name": "Gagan Choudhary", "handle": "GaganChoudhary", "file": "knowledge/channels/gaganchoudhary.md",
+        "style": "Hindi 'drive impressions' and 'pros and cons' videos across the market, from MPVs to luxury cars.",
+        "weighs": ["Value at the asking price", "Reliability and resale (Toyota/Maruti up, Tata down)", "Features against rivals", "Space and comfort for the family"],
+        "bias": "Most videos are manufacturer media cars; dashcam and accessory plugs in descriptions. Verdicts are 'depends who you are' more often than skip.",
+        "subs": "2.16M", "videos": "~3K", "read": 16},
 }
 
 def V(ch, vid, date, verdict, pros="", cons=""):
@@ -93,51 +103,51 @@ m("curvv","Tata Curvv","msuv",["Petrol","Diesel"])
 m("victoris","Maruti Victoris","msuv",["Petrol","CNG","Hybrid"],[V("AC","7FIvX3Jgnig","2025-12","A sensible Grand Vitara in a new suit","price, efficiency, features, 5-star safety","weak engine, carried-over switchgear"),V("AC","mXidGHkxeZc","2026-05","Long term: dependable, fuss-free","comfort, ride","underpowered; 13.7 km/l highway, 8.9 city; fuel gauge failed"),V("BT","1TVJcf1ewfk","2026-06","#3 most dependable C-SUV","cabin better than Grand Vitara","")])
 m("creta","Hyundai Creta","msuv",["Petrol","Diesel"],[V("AC","-zxqBNRZrsI","2026-04","Loses narrowly to the Sierra","better to drive, N Line manual","less space and presence"),V("AC","SdOEiO6PKAs","2025-12","Long term: trouble-free, 'continues to rule'","comfort, 10–11 km/l","small UX annoyances"),V("MO","CV0NbEyvIEw","2026-10","#5 under ₹20L (used to top the list)","","ageing vs new rivals")])
 m("seltos","Kia Seltos (2nd gen)","msuv",["Petrol","Diesel"],[V("MO","MqouZVi_Osg","2026-10","Best value of 8 mid-size SUVs","value, interior quality",""),V("BT","iAzdfstdxs8","2026-06","Makes the most sense for most people","top-scoring engines, all-round",""),V("AC","dwlskRKYd18","2026-01","Builds on a winning formula","much better ride, bigger, well-tuned ADAS","not revolutionary; lost HUD and purifier")])
-m("grandvitara","Maruti Grand Vitara","msuv",["Petrol","CNG","Hybrid"],[],"The only top-25 seller with lower sales than last year (Focus2move, YTD Oct 2026).")
+m("grandvitara","Maruti Grand Vitara","msuv",["Petrol","CNG","Hybrid"],[V("GC","C5xrkMlSZ9E","2024-12","Wins on reliability and resale","reliability, low maintenance, resale","")],"The only top-25 seller with lower sales than last year (Focus2move, YTD Oct 2026).")
 m("hyryder","Toyota Hyryder","msuv",["Petrol","CNG","Hybrid"],[V("BT","1TVJcf1ewfk","2026-06","#1 most dependable C-SUV","Toyota service, proven hybrid","not for fast driving"),V("MO","MqouZVi_Osg","2026-10","Last of 8 on total score","","")])
 m("kushaq","Skoda Kushaq (2026 facelift)","msuv",["Petrol"])
 m("taigun","Volkswagen Taigun","msuv",["Petrol"])
 m("sierra","Tata Sierra","msuv",["Petrol","Diesel"],[V("MO","MqouZVi_Osg","2026-10","Wins the 8-car test on total score","space, wheelbase, features",""),V("AC","-zxqBNRZrsI","2026-04","'Tata has finally beaten the segment champ'","space, presence, comfort, headroom","quality issues on early cars"),V("BT","4u0jMB1uE9A","2026-01","Can become the segment leader","strong turbo, presence, high seat","mileage glitch; NA engine issues; Tata service last")],"Crossed 20,000 deliveries (GoDigit).")
 m("elevate","Honda Elevate (2026 facelift)","msuv",["Petrol"],[V("MO","CV0NbEyvIEw","2026-10","#1 in top 5 under ₹20L","more features after facelift","lowest value score in the 8-car test"),V("BT","1TVJcf1ewfk","2026-06","#2 most dependable C-SUV","engine reliability, Honda service",""),V("AC","esSG1CF66GE","2026-11","Still good; for no-nonsense buyers","superbly engineered, excellent engine","NVH not fully fixed")])
 # 8 MPVs
-m("triber","Renault Triber","mpv",["Petrol"])
+m("triber","Renault Triber","mpv",["Petrol"],[V("GC","O62YnhdqQk8","2026-09","Turbo is a useful update, but late","new turbo-petrol","came late")])
 m("ertiga","Maruti Ertiga","mpv",["Petrol","CNG"],[],"Top-5 seller in 2026; 3-star Global NCAP.")
 m("rumion","Toyota Rumion","mpv",["Petrol","CNG"])
-m("carens","Kia Carens / Carens Clavis","mpv",["Petrol","Diesel"])
-m("xl6","Maruti XL6","mpv",["Petrol","CNG"])
-m("hycross","Toyota Innova Hycross","mpv",["Petrol","Hybrid"],[V("MO","L1u1xbwUvts","2026-05","Third of three: less cabin insulation","widest second row",""),V("BT","1TVJcf1ewfk","2026-06","Most dependable MPV","proven hybrid, Toyota service","")],"5-star Bharat NCAP.")
-m("invicto","Maruti Invicto","mpv",["Hybrid"])
+m("carens","Kia Carens / Carens Clavis","mpv",["Petrol","Diesel"],[V("GC","bmChhYMJvmg","2025-01","Features-loaded: buy it now","features, big doors","")])
+m("xl6","Maruti XL6","mpv",["Petrol","CNG"],[V("GC","2CysyY5DnAA","2022-12","Better than before; still needs features","light clutch, efficiency","needs a standout feature over the Ertiga")])
+m("hycross","Toyota Innova Hycross","mpv",["Petrol","Hybrid"],[V("MO","L1u1xbwUvts","2026-05","Third of three: less cabin insulation","widest second row",""),V("BT","1TVJcf1ewfk","2026-06","Most dependable MPV","proven hybrid, Toyota service",""),V("GC","EwDKMiK1jXg","2023-12","Better pick than the Invicto for most","badge, service, full features","")],"5-star Bharat NCAP.")
+m("invicto","Maruti Invicto","mpv",["Hybrid"],[V("GC","EwDKMiK1jXg","2023-12","Only if you want it cheaper and sooner","same Toyota-built car as the Hycross","fewer features; most buyers better off with the Hycross")])
 # 9 Three-row and large SUVs
-m("safari","Tata Safari","lsuv",["Petrol","Diesel"],[V("MO","L1u1xbwUvts","2026-05","Pick if you want petrol","'perfect petrol engine', good efficiency","")],"5-star Bharat NCAP.")
+m("safari","Tata Safari","lsuv",["Petrol","Diesel"],[V("MO","L1u1xbwUvts","2026-05","Pick if you want petrol","'perfect petrol engine', good efficiency",""),V("GC","6YF343TXPqE","2025-12","Attractive mix of features and price","road presence, comfort, space","electronics and ergonomics niggles")],"5-star Bharat NCAP.")
 m("scorpion","Mahindra Scorpio N","lsuv",["Petrol","Diesel"])
 m("xuv7xo","Mahindra XUV 7XO","lsuv",["Petrol","Diesel"],[V("MO","L1u1xbwUvts","2026-05","Diesel leader: refinement, handling, insulation","ADAS, high-speed stability","thin space-saver spare")],"XUV700 facelift, launched 5 Jan 2026.")
-m("harrier","Tata Harrier","lsuv",["Petrol","Diesel"])
+m("harrier","Tata Harrier","lsuv",["Petrol","Diesel"],[V("GC","6YF343TXPqE","2025-12","Attractive mix of features and price","road presence, comfort, space","electronics and ergonomics niggles")])
 m("hector","MG Hector","lsuv",["Petrol","Diesel"])
-m("alcazar","Hyundai Alcazar","lsuv",["Petrol","Diesel"])
+m("alcazar","Hyundai Alcazar","lsuv",["Petrol","Diesel"],[V("GC","2dT8aSi1A34","2024-12","Value for money at its price","space for 6-7","a Creta is enough for 3-4 people")])
 # 10 Off-road and ladder-frame
 m("thar","Mahindra Thar (3-door)","offroad",["Petrol","Diesel"])
 m("jimny","Maruti Jimny","offroad",["Petrol"])
 m("tharroxx","Mahindra Thar Roxx","offroad",["Petrol","Diesel"],[V("MO","CV0NbEyvIEw","2026-10","#3 in top 5 under ₹20L (MX3)","fun to drive","")])
 m("gurkha","Force Gurkha","offroad",["Diesel"])
 m("hilux","Toyota Hilux (new)","offroad",["Diesel"],[V("AC","ijFIZHdoik8","2026-08","Tough as nails pick-up in an all-new avatar","","")])
-m("fortuner","Toyota Fortuner","offroad",["Petrol","Diesel"])
+m("fortuner","Toyota Fortuner","offroad",["Petrol","Diesel"],[V("GC","2EGes1Qzo0A","2025-12","Overpriced, but there is no alternative","reliability","'not worth Rs 30 lakh', sold at 50")])
 m("gloster","MG Gloster","offroad",["Diesel"])
 # 11 EVs
-m("tiagoev","Tata Tiago EV","ev",["EV"])
-m("cometev","MG Comet EV","ev",["EV"])
-m("punchev","Tata Punch EV","ev",["EV"])
+m("tiagoev","Tata Tiago EV","ev",["EV"],[V("EG","SJS85_Qw6QQ","2025-12","Owner, 11 months: good first EV","low running cost, no software lag","small for highway families; owner says buy bigger if EV is your only car")])
+m("cometev","MG Comet EV","ev",["EV"],[V("EG","i1-CUC3gQLo","2024-12","Depends: a city second car only","easy to park, cheap to run","not for highways or families")])
+m("punchev","Tata Punch EV","ev",["EV"],[V("EG","zU-R65Pur40","2026-02","Most value-for-money Tata EV so far","faster charging, updated cabin, price","Tata service still needs to improve")])
 m("nexonev","Tata Nexon EV","ev",["EV"])
-m("windsor","MG Windsor EV","ev",["EV"])
+m("windsor","MG Windsor EV","ev",["EV"],[V("EG","P09SxDddjC0","2025-12","Owner: no big concerns, one scare","space, screen fixed by update","camera ADAS braked unexpectedly; suspension so-so")])
 m("evitara","Maruti e Vitara","ev",["EV"])
-m("curvvev","Tata Curvv EV","ev",["EV"],[V("AC","oZ0d5PGVakg","2026-04","Long term: easy in the city, not trouble-free","360 camera, wades floods","highway range below expectations; power dead zone")])
+m("curvvev","Tata Curvv EV","ev",["EV"],[V("AC","oZ0d5PGVakg","2026-04","Long term: easy in the city, not trouble-free","360 camera, wades floods","highway range below expectations; power dead zone"),V("EG","aPB9TnGehrk","2025-12","Owner long term: 9 out of 10","comfortable on long drives, zero lag","app glitches; rear room for tall people")])
 m("cretaev","Hyundai Creta Electric","ev",["EV"])
-m("sierraev","Tata Sierra EV","ev",["EV"])
-m("be6","Mahindra BE 6","ev",["EV"])
+m("sierraev","Tata Sierra EV","ev",["EV"],[V("EG","f6SrEBAfSKc","2026-08","Top choice in its segment","rear comfort, range, route planner","")])
+m("be6","Mahindra BE 6","ev",["EV"],[V("EG","LDJgqi9TVAg","2024-12","A turning point for Indian EVs","performance, handling, looks","door did not shut well; some fit and finish")])
 m("harrierev","Tata Harrier EV","ev",["EV"],[V("MO","c8B9wN_eKEU","2026-04","Owner: 'very happy', would recommend","power, cabin tech","")])
-m("xev9e","Mahindra XEV 9e","ev",["EV"],[V("MO","VvPwNjdSZSs","2026-08","10,000 km: good with caveats","highway stability, adaptive suspension","paint quality, ~1h25 fast charge, steering controls")])
+m("xev9e","Mahindra XEV 9e","ev",["EV"],[V("MO","VvPwNjdSZSs","2026-08","10,000 km: good with caveats","highway stability, adaptive suspension","paint quality, ~1h25 fast charge, steering controls"),V("EG","TN2vLTQAujY","2025-12","Mahindra 'killed it' on price","performance for the price","beta software glitches on the drive")])
 # 12 Entry luxury
-m("q3","Audi Q3","lux1",["Petrol"])
-m("kodiaq","Skoda Kodiaq","lux1",["Petrol"])
+m("q3","Audi Q3","lux1",["Petrol"],[V("GC","eiwn8uZJsc8","2026-10","Good, engine has the edge","engine","needed a couple of standout features")])
+m("kodiaq","Skoda Kodiaq","lux1",["Petrol"],[V("GC","CkiSpqE_XEA","2026-06","RS: excellent, for people who get it","fun to drive","fuel cost; Skoda badge at this price")])
 m("a4","Audi A4","lux1",["Petrol"])
 m("camry","Toyota Camry","lux1",["Hybrid"],[V("AC","GnhtS07b6Qo","2025-12","'A Lexus for less'","","")])
 m("gla","Mercedes-Benz GLA","lux1",["Petrol","Diesel"],[V("AC","OXUzH_V2r8c","2024","Easier sell than the X1 for most","quicker, more fun","louder engine, firm ride")])
@@ -145,12 +155,12 @@ m("x1","BMW X1","lux1",["Petrol","Diesel","EV"],[V("AC","OXUzH_V2r8c","2024","Ri
 m("cclass","Mercedes-Benz C-Class","lux1",["Petrol","Diesel"])
 m("3series","BMW 3 Series LWB","lux1",["Petrol","Diesel"])
 m("a6","Audi A6","lux1",["Petrol"])
-m("q5","Audi Q5","lux1",["Petrol"])
+m("q5","Audi Q5","lux1",["Petrol"],[V("GC","Ydj0NKHk3XU","2025-12","Most advanced car in its segment","technology, loaded","India spec unclear at the time")])
 # 13 Luxury
 m("x3","BMW X3","lux2",["Petrol","Diesel"])
 m("5series","BMW 5 Series LWB","lux2",["Petrol"])
 m("glc","Mercedes-Benz GLC","lux2",["Petrol","Diesel"])
-m("eclass","Mercedes-Benz E-Class LWB","lux2",["Petrol","Diesel"])
+m("eclass","Mercedes-Benz E-Class LWB","lux2",["Petrol","Diesel"],[V("GC","F9r69IaxZXs","2024-12","A lovely car, even the base variant","proven, long-lasting","buyers drifting to SUVs")])
 m("velar","Range Rover Velar","lux2",["Petrol","Diesel"])
 m("q7","Audi Q7","lux2",["Petrol"])
 m("x5","BMW X5","lux2",["Petrol","Diesel"])
@@ -160,8 +170,8 @@ m("cayenne","Porsche Cayenne","lux2",["Petrol","Hybrid"])
 m("rrsport","Range Rover Sport","lux2",["Petrol","Diesel"])
 # 14 Flagship luxury
 m("x7","BMW X7","lux3",["Petrol","Diesel"])
-m("gls","Mercedes-Benz GLS","lux3",["Petrol","Diesel"])
-m("7series","BMW 7 Series","lux3",["Petrol","EV"])
+m("gls","Mercedes-Benz GLS","lux3",["Petrol","Diesel"],[V("GC","g8j5TvKlWtI","2024-12","Brand and reliability, but light on features","brand value, reliability, low upkeep","missing HUD, seat massage, sunshades")])
+m("7series","BMW 7 Series","lux3",["Petrol","EV"],[V("GC","O1MKB2qO7Mg","2026-12","All about smoothness, not driving fun","smoothness","less enjoyable to drive than rivals")])
 m("911","Porsche 911","lux3",["Petrol"])
 m("sclass","Mercedes-Benz S-Class","lux3",["Petrol","Diesel"])
 m("rangerover","Range Rover","lux3",["Petrol","Diesel"])
@@ -230,7 +240,13 @@ with open("knowledge/predictions.csv") as f:
 import re
 KFILE = {"honda-elevate": "elevate", "hyundai-creta": "creta", "hyundai-venue": "venue", "kia-seltos": "seltos", "kia-syros": "syros",
          "mahindra-xuv-3xo": "xuv3xo", "maruti-brezza": "brezza", "maruti-victoris": "victoris", "renault-duster": "duster",
-         "skoda-kylaq": "kylaq", "tata-nexon": "nexon", "tata-sierra": "sierra", "toyota-hyryder": "hyryder"}
+         "skoda-kylaq": "kylaq", "tata-nexon": "nexon", "tata-sierra": "sierra", "toyota-hyryder": "hyryder",
+         "maruti-grand-vitara": "grandvitara", "renault-triber": "triber", "kia-carens": "carens", "maruti-xl6": "xl6",
+         "toyota-innova-hycross": "hycross", "maruti-invicto": "invicto", "tata-safari": "safari", "tata-harrier": "harrier",
+         "hyundai-alcazar": "alcazar", "toyota-fortuner": "fortuner", "tata-tiago-ev": "tiagoev", "mg-comet-ev": "cometev",
+         "tata-punch-ev": "punchev", "mg-windsor-ev": "windsor", "tata-curvv-ev": "curvvev", "tata-sierra-ev": "sierraev",
+         "mahindra-be-6": "be6", "mahindra-xev-9e": "xev9e", "audi-q3": "q3", "skoda-kodiaq": "kodiaq", "audi-q5": "q5",
+         "mercedes-benz-e-class-lwb": "eclass", "mercedes-benz-gls": "gls", "bmw-7-series": "7series"}
 _ids = {x["id"] for x in M}
 for f in sorted(pathlib.Path("knowledge/cars").glob("*.md")):
     mid = KFILE.get(f.stem)

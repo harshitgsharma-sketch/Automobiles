@@ -49,6 +49,38 @@
    "subs": "2.56M",
    "videos": "~6.6K",
    "read": 10
+  },
+  "EG": {
+   "name": "EV Gyan",
+   "handle": "EVGYANN",
+   "file": "knowledge/channels/evgyann.md",
+   "style": "Hindi EV-only channel: drive reviews, owner long-term interviews, weekly EV news.",
+   "weighs": [
+    "Value for money per km of range",
+    "Real range and charging",
+    "Owner-reported problems",
+    "Brand service (flags Tata)"
+   ],
+   "bias": "Enthusiastic about almost every EV it drives; owner interviews are where the negatives come out. Few skip verdicts.",
+   "subs": "411K",
+   "videos": "~1K",
+   "read": 8
+  },
+  "GC": {
+   "name": "Gagan Choudhary",
+   "handle": "GaganChoudhary",
+   "file": "knowledge/channels/gaganchoudhary.md",
+   "style": "Hindi 'drive impressions' and 'pros and cons' videos across the market, from MPVs to luxury cars.",
+   "weighs": [
+    "Value at the asking price",
+    "Reliability and resale (Toyota/Maruti up, Tata down)",
+    "Features against rivals",
+    "Space and comfort for the family"
+   ],
+   "bias": "Most videos are manufacturer media cars; dashcam and accessory plugs in descriptions. Verdicts are 'depends who you are' more often than skip.",
+   "subs": "2.16M",
+   "videos": "~3K",
+   "read": 16
   }
  },
  "segments": [
@@ -1259,8 +1291,19 @@
     "CNG",
     "Hybrid"
    ],
-   "verdicts": [],
-   "note": "The only top-25 seller with lower sales than last year (Focus2move, YTD Oct 2026)."
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "C5xrkMlSZ9E",
+     "date": "2024-12",
+     "v": "Wins on reliability and resale",
+     "pros": "reliability, low maintenance, resale",
+     "cons": ""
+    }
+   ],
+   "note": "The only top-25 seller with lower sales than last year (Focus2move, YTD Oct 2026).",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/maruti-grand-vitara.md"
   },
   {
    "id": "hyryder",
@@ -1431,8 +1474,19 @@
    "fuels": [
     "Petrol"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "O62YnhdqQk8",
+     "date": "2026-09",
+     "v": "Turbo is a useful update, but late",
+     "pros": "new turbo-petrol",
+     "cons": "came late"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/renault-triber.md"
   },
   {
    "id": "ertiga",
@@ -1482,8 +1536,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "bmChhYMJvmg",
+     "date": "2025-01",
+     "v": "Features-loaded: buy it now",
+     "pros": "features, big doors",
+     "cons": ""
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/kia-carens.md"
   },
   {
    "id": "xl6",
@@ -1499,8 +1564,19 @@
     "Petrol",
     "CNG"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "2CysyY5DnAA",
+     "date": "2022-12",
+     "v": "Better than before; still needs features",
+     "pros": "light clutch, efficiency",
+     "cons": "needs a standout feature over the Ertiga"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/maruti-xl6.md"
   },
   {
    "id": "hycross",
@@ -1532,9 +1608,19 @@
      "v": "Most dependable MPV",
      "pros": "proven hybrid, Toyota service",
      "cons": ""
+    },
+    {
+     "ch": "GC",
+     "vid": "EwDKMiK1jXg",
+     "date": "2023-12",
+     "v": "Better pick than the Invicto for most",
+     "pros": "badge, service, full features",
+     "cons": ""
     }
    ],
-   "note": "5-star Bharat NCAP."
+   "note": "5-star Bharat NCAP.",
+   "consensus": "3 channels; their overall verdicts **disagree** (agreement table on the site's Reviewers page). Added 2026-12-30.",
+   "kfile": "knowledge/cars/toyota-innova-hycross.md"
   },
   {
    "id": "invicto",
@@ -1549,8 +1635,19 @@
    "fuels": [
     "Hybrid"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "EwDKMiK1jXg",
+     "date": "2023-12",
+     "v": "Only if you want it cheaper and sooner",
+     "pros": "same Toyota-built car as the Hycross",
+     "cons": "fewer features; most buyers better off with the Hycross"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/maruti-invicto.md"
   },
   {
    "id": "safari",
@@ -1574,9 +1671,19 @@
      "v": "Pick if you want petrol",
      "pros": "'perfect petrol engine', good efficiency",
      "cons": ""
+    },
+    {
+     "ch": "GC",
+     "vid": "6YF343TXPqE",
+     "date": "2025-12",
+     "v": "Attractive mix of features and price",
+     "pros": "road presence, comfort, space",
+     "cons": "electronics and ergonomics niggles"
     }
    ],
-   "note": "5-star Bharat NCAP."
+   "note": "5-star Bharat NCAP.",
+   "consensus": "2 channels; their overall verdicts **agree** (agreement table on the site's Reviewers page). Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-safari.md"
   },
   {
    "id": "scorpion",
@@ -1635,8 +1742,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "6YF343TXPqE",
+     "date": "2025-12",
+     "v": "Attractive mix of features and price",
+     "pros": "road presence, comfort, space",
+     "cons": "electronics and ergonomics niggles"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-harrier.md"
   },
   {
    "id": "hector",
@@ -1669,8 +1787,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "2dT8aSi1A34",
+     "date": "2024-12",
+     "v": "Value for money at its price",
+     "pros": "space for 6-7",
+     "cons": "a Creta is enough for 3-4 people"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/hyundai-alcazar.md"
   },
   {
    "id": "thar",
@@ -1786,8 +1915,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "2EGes1Qzo0A",
+     "date": "2025-12",
+     "v": "Overpriced, but there is no alternative",
+     "pros": "reliability",
+     "cons": "'not worth Rs 30 lakh', sold at 50"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/toyota-fortuner.md"
   },
   {
    "id": "gloster",
@@ -1818,8 +1958,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "SJS85_Qw6QQ",
+     "date": "2025-12",
+     "v": "Owner, 11 months: good first EV",
+     "pros": "low running cost, no software lag",
+     "cons": "small for highway families; owner says buy bigger if EV is your only car"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-tiago-ev.md"
   },
   {
    "id": "cometev",
@@ -1834,8 +1985,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "i1-CUC3gQLo",
+     "date": "2024-12",
+     "v": "Depends: a city second car only",
+     "pros": "easy to park, cheap to run",
+     "cons": "not for highways or families"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/mg-comet-ev.md"
   },
   {
    "id": "punchev",
@@ -1850,8 +2012,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "zU-R65Pur40",
+     "date": "2026-02",
+     "v": "Most value-for-money Tata EV so far",
+     "pros": "faster charging, updated cabin, price",
+     "cons": "Tata service still needs to improve"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-punch-ev.md"
   },
   {
    "id": "nexonev",
@@ -1882,8 +2055,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "P09SxDddjC0",
+     "date": "2025-12",
+     "v": "Owner: no big concerns, one scare",
+     "pros": "space, screen fixed by update",
+     "cons": "camera ADAS braked unexpectedly; suspension so-so"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/mg-windsor-ev.md"
   },
   {
    "id": "evitara",
@@ -1922,9 +2106,19 @@
      "v": "Long term: easy in the city, not trouble-free",
      "pros": "360 camera, wades floods",
      "cons": "highway range below expectations; power dead zone"
+    },
+    {
+     "ch": "EG",
+     "vid": "aPB9TnGehrk",
+     "date": "2025-12",
+     "v": "Owner long term: 9 out of 10",
+     "pros": "comfortable on long drives, zero lag",
+     "cons": "app glitches; rear room for tall people"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "2 channels; their overall verdicts **partly** (agreement table on the site's Reviewers page). Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-curvv-ev.md"
   },
   {
    "id": "cretaev",
@@ -1955,8 +2149,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "f6SrEBAfSKc",
+     "date": "2026-08",
+     "v": "Top choice in its segment",
+     "pros": "rear comfort, range, route planner",
+     "cons": ""
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/tata-sierra-ev.md"
   },
   {
    "id": "be6",
@@ -1971,8 +2176,19 @@
    "fuels": [
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "EG",
+     "vid": "LDJgqi9TVAg",
+     "date": "2024-12",
+     "v": "A turning point for Indian EVs",
+     "pros": "performance, handling, looks",
+     "cons": "door did not shut well; some fit and finish"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (EV Gyan), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/mahindra-be-6.md"
   },
   {
    "id": "harrierev",
@@ -2020,9 +2236,19 @@
      "v": "10,000 km: good with caveats",
      "pros": "highway stability, adaptive suspension",
      "cons": "paint quality, ~1h25 fast charge, steering controls"
+    },
+    {
+     "ch": "EG",
+     "vid": "TN2vLTQAujY",
+     "date": "2025-12",
+     "v": "Mahindra 'killed it' on price",
+     "pros": "performance for the price",
+     "cons": "beta software glitches on the drive"
     }
    ],
-   "note": ""
+   "note": "",
+   "consensus": "2 channels; their overall verdicts **partly** (agreement table on the site's Reviewers page). Added 2026-12-30.",
+   "kfile": "knowledge/cars/mahindra-xev-9e.md"
   },
   {
    "id": "q3",
@@ -2037,8 +2263,19 @@
    "fuels": [
     "Petrol"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "eiwn8uZJsc8",
+     "date": "2026-10",
+     "v": "Good, engine has the edge",
+     "pros": "engine",
+     "cons": "needed a couple of standout features"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/audi-q3.md"
   },
   {
    "id": "kodiaq",
@@ -2053,8 +2290,19 @@
    "fuels": [
     "Petrol"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "CkiSpqE_XEA",
+     "date": "2026-06",
+     "v": "RS: excellent, for people who get it",
+     "pros": "fun to drive",
+     "cons": "fuel cost; Skoda badge at this price"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/skoda-kodiaq.md"
   },
   {
    "id": "a4",
@@ -2213,8 +2461,19 @@
    "fuels": [
     "Petrol"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "Ydj0NKHk3XU",
+     "date": "2025-12",
+     "v": "Most advanced car in its segment",
+     "pros": "technology, loaded",
+     "cons": "India spec unclear at the time"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/audi-q5.md"
   },
   {
    "id": "x3",
@@ -2280,8 +2539,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "F9r69IaxZXs",
+     "date": "2024-12",
+     "v": "A lovely car, even the base variant",
+     "pros": "proven, long-lasting",
+     "cons": "buyers drifting to SUVs"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/mercedes-benz-e-class-lwb.md"
   },
   {
    "id": "velar",
@@ -2441,8 +2711,19 @@
     "Petrol",
     "Diesel"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "g8j5TvKlWtI",
+     "date": "2024-12",
+     "v": "Brand and reliability, but light on features",
+     "pros": "brand value, reliability, low upkeep",
+     "cons": "missing HUD, seat massage, sunshades"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/mercedes-benz-gls.md"
   },
   {
    "id": "7series",
@@ -2458,8 +2739,19 @@
     "Petrol",
     "EV"
    ],
-   "verdicts": [],
-   "note": ""
+   "verdicts": [
+    {
+     "ch": "GC",
+     "vid": "O1MKB2qO7Mg",
+     "date": "2026-12",
+     "v": "All about smoothness, not driving fun",
+     "pros": "smoothness",
+     "cons": "less enjoyable to drive than rivals"
+    }
+   ],
+   "note": "",
+   "consensus": "One channel so far (Gagan Choudhary), so this is an opinion, not a consensus. Added 2026-12-30.",
+   "kfile": "knowledge/cars/bmw-7-series.md"
   },
   {
    "id": "911",
@@ -2832,13 +3124,13 @@
    "claim": "Tata Punch EV gets a major update in 2026 priced about Rs 8-15 lakh",
    "horizon": "2026",
    "check_by": "2026-12-31",
-   "status": "open",
+   "status": "hit",
    "evidence": "Tata Motors is going to get a major update on the Punch EV",
    "kind": "explicit",
    "boldness": "low",
-   "checked": "",
-   "result": "",
-   "result_source": ""
+   "checked": "2026-12-30",
+   "result": "Punch EV facelift launched 20 Feb 2026 at Rs 9.69-12.59 lakh",
+   "result_source": "https://www.cardekho.com/india-car-news/tata-punch-ev-facelift-launched-priced-from-rs-969-lakh-35678.htm"
   },
   {
    "date": "2026-01",

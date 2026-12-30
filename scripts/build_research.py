@@ -63,6 +63,12 @@ SENT = {
  ("elevate","MO"):1, ("elevate","BT"):1, ("elevate","AC"):1, ("hycross","MO"):-1, ("hycross","BT"):2,
  ("safari","MO"):2, ("xuv7xo","MO"):2, ("tharroxx","MO"):1, ("hilux","AC"):1, ("curvvev","AC"):0, ("harrierev","MO"):1,
  ("xev9e","MO"):0, ("camry","AC"):1, ("gla","AC"):1, ("x1","AC"):0, ("defender","BT"):0,
+ # EV Gyan (EG) and Gagan Choudhary (GC), added 2026-12-30 with the same rule, coded from the transcripts
+ ("tiagoev","EG"):1, ("cometev","EG"):0, ("punchev","EG"):1, ("windsor","EG"):0, ("sierraev","EG"):2, ("be6","EG"):1,
+ ("curvvev","EG"):1, ("xev9e","EG"):1,
+ ("triber","GC"):1, ("carens","GC"):1, ("invicto","GC"):0, ("hycross","GC"):1, ("xl6","GC"):1, ("q3","GC"):1, ("q5","GC"):1,
+ ("7series","GC"):0, ("eclass","GC"):1, ("fortuner","GC"):0, ("harrier","GC"):1, ("safari","GC"):1, ("alcazar","GC"):1,
+ ("kodiaq","GC"):1, ("gls","GC"):0, ("grandvitara","GC"):1,
 }
 for (mid, ch) in SENT: assert mid in MID and any(v["ch"] == ch for v in MID[mid]["verdicts"]), (mid, ch)
 for m in D["models"]:
@@ -276,11 +282,11 @@ def break_even(p, state="Delhi", years=5):
     return None
 BREAK_EVEN = {p["k"]: break_even(p) for p in COST["presets"][1:]}
 cards = {}
-for ch in ("MO", "BT", "AC"):
+for ch in D["channels"]:
     vals = [(mid, v) for (mid, c), v in SENT.items() if c == ch]
     segs = {}
     for mid, _ in vals: segs[MID[mid]["seg"]] = segs.get(MID[mid]["seg"], 0) + 1
-    pr = [x for x in preds if x["channel"].lower() == {"MO": "motoroctane", "BT": "biturbomedia", "AC": "autocarindia1"}[ch]]
+    pr = [x for x in preds if x["channel"].lower() == D["channels"][ch]["handle"].lower()]
     cards[ch] = {
      "n": len(vals), "mean": round(sum(v for _, v in vals) / len(vals), 2),
      "top": sum(1 for _, v in vals if v == 2), "neg": sum(1 for _, v in vals if v < 0),

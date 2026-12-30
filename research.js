@@ -4,7 +4,8 @@ let RS = null;
 const L = x => x == null ? '—' : fmt(x);
 const rs0 = n => '₹' + Math.round(n).toLocaleString('en-IN');
 const pct = x => (x > 0 ? '' : '') + x + '%';
-const CHN = { MO: 'MotorOctane', BT: 'Biturbo Media', AC: 'Autocar India' };
+const CHN = { MO: 'MotorOctane', BT: 'Biturbo Media', AC: 'Autocar India', EG: 'EV Gyan', GC: 'Gagan Choudhary' };
+const CHS = Object.keys(CHN);
 
 // ---------- facts shown in the model drawer ----------
 function modelFacts(m) {
@@ -69,8 +70,8 @@ function reality() {
       <p class="blurb">A feature checklist rewards whatever launched last. That is a fair test result, but a weak 10-year buying signal: the four cars Biturbo ranks most dependable (Hyryder, Elevate, Victoris and the Seltos it recommends) are spread across the chart, and the best seller, the Creta, sits 7th.</p></section>
     <div class="g2 mt">
       <section class="card" id="reality-agree"><h2>2 · Agree on good, disagree on best</h2><p class="hint">Models reviewed by two or more channels. + praise, 0 mixed, − negative or skipped.</p>
-        <div class="tw"><table><thead><tr><th>Model</th><th>MO</th><th>BT</th><th>AC</th><th></th></tr></thead><tbody>
-        ${A.rows.map(r => `<tr><td><button class="lnk" data-m="${r.id}">${esc(r.name)}</button></td>${['MO', 'BT', 'AC'].map(c => `<td class="sn s${r.s[c] ?? 'x'}">${r.s[c] == null ? '' : r.s[c] > 1 ? '++' : r.s[c] > 0 ? '+' : r.s[c] < 0 ? '−' : '0'}</td>`).join('')}<td><span class="st ${r.kind}">${r.kind}</span></td></tr>`).join('')}
+        <div class="tw"><table><thead><tr><th>Model</th>${CHS.map(c => `<th title="${CHN[c]}">${c}</th>`).join('')}<th></th></tr></thead><tbody>
+        ${A.rows.map(r => `<tr><td><button class="lnk" data-m="${r.id}">${esc(r.name)}</button></td>${CHS.map(c => `<td class="sn s${r.s[c] ?? 'x'}">${r.s[c] == null ? '' : r.s[c] > 1 ? '++' : r.s[c] > 0 ? '+' : r.s[c] < 0 ? '−' : '0'}</td>`).join('')}<td><span class="st ${r.kind}">${r.kind}</span></td></tr>`).join('')}
         </tbody></table></div>
         <h3>Top pick per segment</h3><div class="tw"><table><thead><tr><th>Segment</th><th>MotorOctane</th><th>Biturbo</th><th>Autocar</th></tr></thead><tbody>${A.picks.map(p => `<tr><td>${esc(p.seg)}</td><td>${esc(p.MO)}</td><td>${esc(p.BT)}</td><td>${esc(p.AC)}</td></tr>`).join('')}</tbody></table></div>
         <p class="blurb">All four clashes (Brezza, Slavia, Hyryder, Hycross) set Biturbo's reliability-and-service lens against MotorOctane's checklist. Which reviewer to follow matters at the "which one" stage. Try the <a href="#match">Match</a> tab.</p></section>
