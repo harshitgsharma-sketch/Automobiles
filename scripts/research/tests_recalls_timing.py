@@ -178,7 +178,7 @@ SEG = {"Tata Nexon": "Compact SUV", "Hyundai Venue": "Compact SUV", "Kia Sonet":
 
 def t4():
     res = {r["segment"]: r for r in rd("resale_study_2026.csv")}
-    slope = {s: (float(res[s]["dep_5yr_pct"]) - float(res[s]["dep_3yr_pct"])) / 2 for s in set(SEG.values())}
+    slope = {s: (float(res[s]["dep_5yr_pct"]) - float(res[s]["dep_3yr_pct"])) / 2 for s in sorted(set(SEG.values()))}
     dec = [r for r in rd("discounts_dec2026.csv") if r["model"] in SEG and r["benefit_pct_of_start"]]
     rows = [{"model": r["model"], "segment": SEG[r["model"]], "dec_benefit_pct": float(r["benefit_pct_of_start"]),
              "penalty_worst_pct": round(slope[SEG[r["model"]]], 2), "penalty_half_pct": round(slope[SEG[r["model"]]] / 2, 2)} for r in dec]

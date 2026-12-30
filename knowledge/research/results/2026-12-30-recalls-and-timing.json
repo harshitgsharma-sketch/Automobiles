@@ -659,8 +659,8 @@
  },
  "T4_december_registration_resale": {
   "segment_slope_pct_per_year": {
-   "Midsize SUV": 4.3,
-   "Compact SUV": 4.61
+   "Compact SUV": 4.61,
+   "Midsize SUV": 4.3
   },
   "rows": [
    {
