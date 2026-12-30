@@ -238,12 +238,12 @@ function match() {
 // ---------- Predictions scorecard ----------
 function scorecard() {
   const P = RS.predictions, chs = {};
-  P.forEach(p => { const c = chs[p.channel] ||= { hit: 0, miss: 0, open: 0, unclear: 0 }; c[p.status] = (c[p.status] || 0) + 1; });
+  P.forEach(p => { const c = chs[p.channel] ||= { hit: 0, miss: 0, partial: 0, open: 0, unclear: 0 }; c[p.status] = (c[p.status] || 0) + 1; });
   const name = h => (Object.values(D.channels).find(c => c.handle.toLowerCase() === h.toLowerCase()) || {}).name || h;
   $('#view').innerHTML = `<section class="intro"><h2>Did the reviewers call it right?</h2><p>Every checkable claim from the videos, settled against launches, prices and sales. Implicit calls ("wait for the update", "not a Creta killer") are logged too. Bold claims count for more than safe ones; with this few claims, no channel can be ranked yet.</p></section>
-    <div class="kpis">${Object.entries(chs).map(([h, c]) => `<div class="card kpi"><div class="v">${c.hit || 0}<span class="of"> / ${(c.hit || 0) + (c.miss || 0) + (c.unclear || 0) + (c.open || 0)}</span></div><div class="l">${esc(name(h))}: hits${c.open ? `, ${c.open} still open` : ''}${c.unclear ? `, ${c.unclear} unclear` : ''}</div></div>`).join('')}
+    <div class="kpis">${Object.entries(chs).map(([h, c]) => `<div class="card kpi"><div class="v">${c.hit || 0}<span class="of"> / ${(c.hit || 0) + (c.miss || 0) + (c.partial || 0) + (c.unclear || 0) + (c.open || 0)}</span></div><div class="l">${esc(name(h))}: hits${c.partial ? `, ${c.partial} partial` : ''}${c.open ? `, ${c.open} still open` : ''}${c.unclear ? `, ${c.unclear} unclear` : ''}</div></div>`).join('')}
       <div class="card kpi"><div class="v">${P.length}</div><div class="l">claims logged</div></div></div>
     <section class="card"><div class="tw"><table><thead><tr><th>Said</th><th>Channel</th><th>Claim</th><th>Boldness</th><th>Outcome</th></tr></thead><tbody>
-    ${P.map(p => `<tr><td>${esc(p.date)}</td><td>${esc(name(p.channel))}</td><td>${esc(p.claim)} <a href="${yt(p.video_id)}" target="_blank" rel="noopener">video</a>${p.kind === 'implicit' ? ' <span class="count">(implicit)</span>' : ''}<div class="count">${esc(p.result)} ${p.result_source ? `<a href="${esc(p.result_source)}" target="_blank" rel="noopener">source</a>` : ''}</div></td><td>${esc(p.boldness)}</td><td><span class="st ${esc(p.status)}">${esc(p.status)}</span><div class="count">by ${esc(p.check_by)}</div></td></tr>`).join('')}
+    ${P.map(p => `<tr><td>${esc(p.date)}</td><td>${esc(name(p.channel))}</td><td>${esc(p.claim)} <a href="${yt(p.video_id)}" target="_blank" rel="noopener">video</a>${p.kind === 'implicit' ? ' <span class="count">(implicit)</span>' : ''}<div class="count">${esc(p.result)} ${p.result_source ? `<a href="${esc(p.result_source)}" target="_blank" rel="noopener">source</a>` : ''}</div></td><td>${esc(p.boldness)}</td><td><span class="st ${esc(p.status)}">${esc(p.status)}</span><div class="count">by ${esc(p.check_by)}${p.graded_by && p.graded_by.startsWith('auto') ? ' · graded from sales data' : ''}</div></td></tr>`).join('')}
     </tbody></table></div></section>`;
 }

@@ -84,6 +84,19 @@ PICKS = [  # each channel's single top pick per segment, from knowledge/channels
 
 # ---------- 3. Predictions with outcomes ----------
 preds = list(csv.DictReader(open("knowledge/predictions.csv", encoding="utf-8")))
+# Status shown on the site comes from the append-only grades ledger (latest grade wins), so
+# machine-graded calls count too. "partial" is shown as its own outcome.
+_grades = {}
+for g in csv.DictReader(open("knowledge/predictions_grades.csv", encoding="utf-8")):
+    _grades[g["pred_id"]] = g
+for i, x in enumerate(preds, 1):
+    x["id"] = f"AP-{i:04d}"
+    g = _grades.get(x["id"])
+    if g:
+        x["status"] = g["outcome"]
+        if not x.get("result"): x["result"] = f'{g["rule"]} = {g["value"]}'.strip(" =")
+        if not x.get("result_source"): x["result_source"] = g["source"]
+        x["graded_by"] = g["method"]
 
 # ---------- 4. Real vs claimed mileage ----------
 mil = []
@@ -273,7 +286,7 @@ for ch in ("MO", "BT", "AC"):
      "top": sum(1 for _, v in vals if v == 2), "neg": sum(1 for _, v in vals if v < 0),
      "segs": segs, "negs": [mid for mid, v in vals if v < 0],
      "clashes": [r["id"] for r in agree_rows if r["kind"] == "disagree" and ch in r["s"]],
-     "pred": {k: sum(1 for x in pr if x["status"] == k) for k in ("hit", "miss", "open", "unclear")},
+     "pred": {k: sum(1 for x in pr if x["status"] == k) for k in ("hit", "miss", "partial", "open", "unclear")},
     }
 
 out = {
