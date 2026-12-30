@@ -1,0 +1,6 @@
+source: FADA (Federation of Automobile Dealers Associations) monthly vehicle retail press releases, https://fada.in/press-release-list.php
+publisher's data basis: vehicle registrations from the Ministry of Road Transport & Highways' Vahan system; RTO coverage per release in fada_releases.csv
+accessed: 2026-12-30 (each row's own source_url and accessed columns name the exact PDF; fada_releases.csv lists all 68)
+built by: scripts/sales/fada_fetch.py (download) and scripts/sales/fada_parse.py (parse); rerun monthly, see knowledge/research/REFRESH.md
+rule: one value per month and category; the month's own release first, else the comparison column of the nearest later release (column 'basis').
+caveats: RTO coverage grew from 1,072 of 1,431 RTOs (Dec 2018) to 1,469 of 1,470 (Nov 2026); Andhra Pradesh, Madhya Pradesh, Telangana and Lakshadweep were missing before they joined Vahan, so levels before ~2022 are not like-for-like with later years. Use growth within one release (fada_observations.csv) for comparisons across that break. No release exists for March or April 2020 (lockdown). Tractors (TRAC) start in 2019-01 (from the 2020 releases' year-ago columns; none for 2019-03), construction equipment (CE) in 2024-06.
