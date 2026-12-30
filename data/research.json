@@ -2725,8 +2725,18 @@
    "rank1": "MG 860",
    "rank2": "Honda 852 (tie)",
    "rank3": "Hyundai 852 / Toyota 852 (tie)",
-   "note": "latest public edition found; full table not published",
+   "note": "full table not published",
    "source": "https://www.jdpower.com/business/press-releases/2022-india-customer-service-index-csi-study"
+  },
+  {
+   "year": "2023",
+   "owners_purchased": "2020-07 to 2022-09",
+   "sample": "5480",
+   "rank1": "MG 852",
+   "rank2": "Skoda 848",
+   "rank3": "Nissan 845",
+   "note": "Mass market only; re-launched with NielsenIQ after a hiatus since 2021; MG first for the third consecutive year",
+   "source": "https://www.jdpower.com/business/press-releases/2023-india-customer-service-index-csi-study"
   }
  ],
  "predictions": [
