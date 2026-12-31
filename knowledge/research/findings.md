@@ -132,3 +132,34 @@ Caveats:
 - T1 and T4 use *maximum* benefits, which include exchange and scrappage bonuses not every buyer gets. Without those (cash only), T4 could flip, so check the cash part of the offer.
 - T2 counts FADA's commentary, not makers' announcements.
 - T3's replacement flags were set while the December discounts were already known; the rule left no room for judgement.
+
+---
+
+## EV reality check, December 2026
+
+Plan committed first: `preregistration/2026-12-30-ev-reality-check.md`. Code: `scripts/research/ev_reality.py`. Output: `results/2026-12-30-ev-reality-check.json`.
+
+**E1 (6b): EVs lose value faster.** Before: plausible but untested. After: **untestable** (0 qualifying pairs).
+- The Autocar India × Spinny 2026 study is the only qualifying used-car report, and it publishes no EV figure. It says EVs "lack predictable resale benchmarks".
+- Blog figures (EVs keep 40–55% at three years vs 55–65% for petrol) were left out under the plan: they name no dataset and contradict each other.
+- The site's 10-point extra EV depreciation stays a labelled assumption. It is worth about ₹1.9 lakh over five years on a ₹17.5 lakh EV.
+
+**E2: five-year cost, EV vs strong hybrid vs CNG** (₹ lakh; depreciation, energy, insurance and service):
+
+| Where | km/month | CNG | Strong hybrid | EV, 80% home charging | EV, 50% home charging | Verdict |
+|---|---|---|---|---|---|---|
+| Delhi | 500 | 8.71 | 11.16 | 11.60 | 11.81 | CNG |
+| Delhi | 1,000 | 10.16 | 12.57 | 12.03 | 12.45 | CNG |
+| Delhi | 2,000 | 13.06 | 15.38 | 12.89 | 13.73 | EV with 80/20, not robust (5.1% above CNG with 50/50) |
+| Rajasthan | 500 | 8.99 | 11.40 | 11.67 | 11.85 | CNG |
+| Rajasthan | 1,000 | 10.66 | 12.96 | 12.16 | 12.53 | CNG |
+| Rajasthan | 2,000 | 13.99 | 16.08 | 13.15 | 13.89 | **EV (robust)** |
+
+- At ₹109/kg Udaipur CNG (the higher tracker), CNG still wins at 1,000 km: 10.97 against an EV's 12.16.
+- An EV beats the strong hybrid from 1,000 km a month in both places.
+
+Deviations from the plan:
+- **Public charging.** The plan asked for the median of four operators' published DC prices, but those prices sit inside the operators' apps and the ChargeDekho table that collected them is gone. I used the midpoint of Spinny's published range (₹15–28, so ₹21.5).
+- **Delhi home tariff.** No 2026-27 DERC schedule was found, and the listings disagree (₹4.50 vs ₹6.25 for 201–400 units). I used ₹6.25, which works against the EV.
+
+**E3: state EV policy.** Eight of 12 states charge 0% road tax on EVs. Karnataka and Kerala now charge it, Gujarat 1%. West Bengal's EV treatment was not found. No primary source for a car purchase subsidy was found in any state. See `data/ev_policy_states.csv`.

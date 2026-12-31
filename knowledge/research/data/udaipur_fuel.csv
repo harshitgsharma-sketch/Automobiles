@@ -1,0 +1,5 @@
+fuel,rs_per_unit,unit,as_of,source,url,accessed,note
+Petrol,113.37,litre,2026-12-13,Business Today fuel tracker,https://www.businesstoday.in/fuel-price/petrol-price-in-udaipur-today,2026-12-30,
+Diesel,98.59,litre,2026-07,Business Today fuel tracker,https://www.businesstoday.in/fuel-price/diesel-price-in-udaipur-today,2026-12-30,latest dated figure found is from July 2026; older than 60 days
+CNG,99.9,kg,2026-10,Shriram Finance fuel tracker,https://www.shriramfinance.in/cng-price-in-udaipur,2026-12-30,"trackers disagree: Rs 94.20 (Goodreturns, 24 Jun 2026), Rs 99.90 (CarDekho, Sep 2026), Rs 109.20 (V3Cars, 27 Nov, unit label inconsistent). Rs 99.90 is used; Rs 109.20 is the sensitivity case"
+CNG_alt,109.2,kg,2026-11-27,V3Cars,https://www.v3cars.com/rajasthan/cng-price-in-udaipur,2026-12-30,same table labels the price per litre in one place; treat with caution

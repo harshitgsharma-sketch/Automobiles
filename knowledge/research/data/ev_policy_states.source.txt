@@ -1,0 +1,8 @@
+source: the url column. Road-tax rows come from the repo's road_tax_states.csv (motomotar.com aggregator, updated 10 Dec 2026), cross-checked against news reports where found. The registration-fee waiver for battery-electric vehicles is national (MoRTH notification of 2 Aug 2021).
+urls:
+- https://motomotar.com/car-buying-guide/rto-road-tax-by-state/
+- https://www.freepressjournal.in/amp/business/karnataka-govt-withdraws-ev-tax-exemption-imposes-510-per-cent-lifetime-road-tax-on-electric-cars-to-boost-revenue
+- https://www.businesstoday.in/auto/story/big-relief-for-ev-buyers-tn-govt-extends-100-motor-vehicle-tax-waiver-till-dec-31-2027-508811-2025-12-31
+- https://www.carbike360.com/articles/rajasthan-ev-incentives-2025-subsidies-and-tax-exemptions-to-boost-electric-vehicle-sales
+accessed: 2026-12-30
+note: aggregator data, so confirm with the state transport department before relying on a row. Purchase subsidies for cars were not found in any primary source; the column says so instead of guessing.

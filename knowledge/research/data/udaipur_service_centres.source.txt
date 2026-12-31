@@ -1,0 +1,10 @@
+source: listing pages in the url column (directory listings; confirm with the maker's own locator before relying on them)
+urls:
+- https://www.cardekho.com/Maruti/Udaipur/car-service-center.htm
+- https://www.cardekho.com:443/Maruti/Udaipur/cardealers
+- https://carhp.in/service-centres/hyundai/udaipur
+- https://www.cardekho.com/Tata/Udaipur/car-service-center.htm
+- https://www.cardekho.com:443/Toyota/Udaipur/car-service-center.htm
+- https://www.cardekho.com:443/Kia/Udaipur/car-service-center.htm
+accessed: 2026-12-30
+gaps: Mahindra, Honda, MG, Skoda-VW, Renault and Nissan listings were not read this round (pages exist on CarDekho for most; not yet checked). Maruti Suzuki's own locator returned no Udaipur entries in the search snapshot. Counts here are lower bounds.

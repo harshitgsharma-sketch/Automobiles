@@ -310,7 +310,24 @@ for f in sorted(pathlib.Path("knowledge/research/results").glob("*.json")):
     row("T1_december_offers_bigger", "December offers are bigger than other months'", lambda x: f"+{x['mean_diff_pct_points']} points of the start price, {x['n_december_bigger']} of {x['n_pairs']} models; {pfmt(x)}")
     row("T2_prices_rise_in_january", "Prices go up in January", lambda x: f"{x['n_january']} of {x['n_mentions']} FADA price-rise mentions in January; {pfmt(x)}")
     row("T3_discount_before_replacement", "Outgoing models are discounted more before a replacement", lambda x: x.get("reason") or pfmt(x))
+    row("E1_ev_depreciation_6b", "EVs lose value faster than equivalent petrol cars (6b)", lambda x: x.get("reason") or f"mean gap {x.get('mean_gap')} points, n = {x['n_pairs']}")
+    if "E2_five_year_cost" in RES:
+        e = RES["E2_five_year_cost"]
+        PREREG.append({"id": "E2", "claim": "An EV is the cheapest five-year choice against a strong hybrid and CNG", "verdict": "rejected" if e["verdict"].startswith("rejected") else "mixed",
+                       "stat": "cheapest with 80/20 charging: " + "; ".join(f"{k} km/month: {v}" for k, v in e["summary"].items()) + f". EV robustly cheapest: {e['verdict'].replace('supported at ', '')}",
+                       "plan": RES["preregistration"], "file": str(f)})
     row("T4_december_registration_resale", "A December purchase loses more at resale than it saves", lambda x: f"median December offer {x['median_december_benefit_pct']}% vs one-year resale penalty {x['median_penalty_worst_pct']}% (worst case)")
+
+# ---------- EV reality + Udaipur page ----------
+def _csv(n): return list(csv.DictReader(open(f"knowledge/research/data/{n}.csv", encoding="utf-8")))
+_evp = pathlib.Path("knowledge/research/results/2026-12-30-ev-reality-check.json")
+EV = json.load(open(_evp, encoding="utf-8")) if _evp.exists() else None
+_raj = next(r for r in csv.DictReader(open("knowledge/research/data/road_tax_states.csv", encoding="utf-8")) if r["state"] == "Rajasthan")
+UDAIPUR = {"tax": _raj, "tax_source": src("road_tax_states.csv"), "fuel": _csv("udaipur_fuel"), "fuel_source": src("udaipur_fuel.csv"),
+           "service": _csv("udaipur_service_centres"), "service_source": src("udaipur_service_centres.csv"),
+           "heat_hill": _csv("heat_hill_effects"), "tariffs": _csv("ev_charging_tariffs"),
+           "ev_rows": [r for r in EV["E2_five_year_cost"]["rows"] if r["state"] == "Rajasthan"] if EV else []}
+EVOUT = {"result": EV, "policy": _csv("ev_policy_states"), "policy_source": src("ev_policy_states.csv")} if EV else None
 
 out = {
  "newness": newness, "agreement": {"rows": agree_rows, "picks": PICKS,
@@ -325,7 +342,7 @@ out = {
  "predictions": preds,
  "sent": {f"{mid}|{ch}": v for (mid, ch), v in SENT.items()},
  "cards": cards, "break_even": BREAK_EVEN,
- "prereg": PREREG,
+ "prereg": PREREG, "ev": EVOUT, "udaipur": UDAIPUR,
 }
 pathlib.Path("data/research.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print("newness rho age", newness["rho_age"], "p", newness["p_age"], "| rho sales", newness["rho_sales"], "p", newness["p_sales"])

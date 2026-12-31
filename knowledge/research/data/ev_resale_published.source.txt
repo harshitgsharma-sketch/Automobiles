@@ -1,0 +1,8 @@
+source: none qualified. The pre-registration (2026-12-30-ev-reality-check.md) allows only published used-car reports, valuation studies or platform reports with a named outlet or platform, a date and a URL.
+accessed: 2026-12-30
+checked and why each was left out:
+- Autocar India x Spinny Mobility Intelligence Report 2026 (https://www.autocarindia.com/industry-amp/autocar-india-and-spinny-reveal-used-car-study-2026-440057): the qualifying study, but it publishes no EV figure; it says EVs "lack predictable resale benchmarks" because of battery-health concerns.
+- Business Standard, 24 Oct 2025 (https://www.business-standard.com/industry/auto/india-used-electric-car-resale-market-battery-valuation-challenges-125102400824_1.html): EV share of used sales (0.08% in 2022, 0.43% in 2024) and a Spinny CEO quote that the gap is narrowing; no retention figures.
+- Blogs and calculator sites (bijliwaligaadi.com, ev.care, evcarsinindia.com, evautoindia.co.in, allaboutevs.com, evtech.news): give EV vs petrol retention (for example 40-55% vs 55-65% at three years) but name no dataset or method, and contradict each other (14%/year vs 27%/year on the same domain). Not a published report under the plan's rule.
+- Model-level "resale value" pages on Autocar India and CarDekho: generated estimates, not transaction data.
+result: 0 qualifying pairs, so E1 (6b) is untestable.

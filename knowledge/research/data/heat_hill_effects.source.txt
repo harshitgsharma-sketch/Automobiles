@@ -1,0 +1,9 @@
+source: see the url column
+urls:
+- https://www.osti.gov/biblio/1023057
+- https://spectrumnews1.com/oh/cleveland/transportation/2023/07/21/extreme-heat-can-reduce-ev-battery-range-by-31---study-says
+- https://insideevs.com/news/721984/hot-weather-ev-range-loss-study-2024/
+- https://www.nrel.gov/news/program/2014/10332.html
+- https://journals.sagepub.com/doi/10.3141/2139-03
+accessed: 2026-12-30
+note: none of these were measured in Udaipur. They bound the likely effect of Udaipur's summer heat (often above 40°C in May-June) and the Aravalli roads; they are not a local measurement.
