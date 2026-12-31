@@ -1,0 +1,2 @@
+# Only for the monthly refresh (scripts/sales/fada_parse.py reads PDFs); CI does not need it.
+pdfplumber>=0.11

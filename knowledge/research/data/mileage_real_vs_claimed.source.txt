@@ -1,0 +1,2 @@
+source: Autocar India road tests and long-term reports, named per row in the 'source' column (magazine and https://www.autocarindia.com); claimed figures are the official ARAI/MIDC numbers quoted in the same tests
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9; the exact access date was not recorded; row-level URLs were not recorded)

@@ -1,0 +1,5 @@
+source: FADA (Federation of Automobile Dealers Associations) monthly vehicle retail press releases, https://fada.in/press-release-list.php
+publisher's data basis: vehicle registrations from the Ministry of Road Transport & Highways' Vahan system; RTO coverage per release in fada_releases.csv
+accessed: 2026-12-30 (each row's own source_url and accessed columns name the exact PDF; fada_releases.csv lists all 68)
+built by: scripts/sales/fada_fetch.py (download) and scripts/sales/fada_parse.py (parse); rerun monthly, see knowledge/research/REFRESH.md
+method: read from the 'Retail Strength Index' urban/rural bar charts (published from the June 2024 release) by word position; each chart panel is identified by matching the urban and rural month-on-month growth its shares imply against the growth table FADA prints in the same release (column 'method' gives the error). Orientation is consistent: rural is the larger share for 2W, 3W, tractors, CE and the total; urban for PV and CV.

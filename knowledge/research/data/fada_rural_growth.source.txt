@@ -1,0 +1,4 @@
+source: FADA (Federation of Automobile Dealers Associations) monthly vehicle retail press releases, https://fada.in/press-release-list.php
+publisher's data basis: vehicle registrations from the Ministry of Road Transport & Highways' Vahan system; RTO coverage per release in fada_releases.csv
+accessed: 2026-12-30 (each row's own source_url and accessed columns name the exact PDF; fada_releases.csv lists all 68)
+built by: scripts/sales/fada_fetch.py (download) and scripts/sales/fada_parse.py (parse); rerun monthly, see knowledge/research/REFRESH.md

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-30",
  "channels": {
   "MO": {
    "name": "MotorOctane",
@@ -212,6 +212,10 @@
    "seg": "entry",
    "from": 3.5,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -225,6 +229,10 @@
    "seg": "entry",
    "from": 3.7,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -247,6 +255,10 @@
    "seg": "entry",
    "from": 4.3,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -268,6 +280,10 @@
    "seg": "entry",
    "from": 4.57,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -290,6 +306,10 @@
    "seg": "entry",
    "from": 4.7,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -303,6 +323,10 @@
    "seg": "entry",
    "from": 4.99,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -325,6 +349,10 @@
    "seg": "hatch",
    "from": 5.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -337,6 +365,10 @@
    "seg": "hatch",
    "from": 5.5,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -359,6 +391,10 @@
    "seg": "hatch",
    "from": 5.79,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -389,6 +425,10 @@
    "seg": "hatch",
    "from": 5.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.autocarindia.com/auto-features/2026-maruti-baleno-vs-rivals-price-specifications-compared-441032",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -419,6 +459,10 @@
    "seg": "hatch",
    "from": 6.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -431,6 +475,10 @@
    "seg": "hatch",
    "from": 6.3,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel",
@@ -445,6 +493,10 @@
    "seg": "hatch",
    "from": 6.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -467,6 +519,10 @@
    "seg": "sedan4m",
    "from": 5.98,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -480,6 +536,10 @@
    "seg": "sedan4m",
    "from": 6.3,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -502,6 +562,10 @@
    "seg": "sedan4m",
    "from": 7.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -531,6 +595,10 @@
    "seg": "micro",
    "from": 5.59,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -544,6 +612,10 @@
    "seg": "micro",
    "from": 5.6,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -557,6 +629,10 @@
    "seg": "micro",
    "from": 5.64,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -579,6 +655,10 @@
    "seg": "micro",
    "from": 5.8,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -591,6 +671,10 @@
    "seg": "micro",
    "from": 7.2,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -604,6 +688,10 @@
    "seg": "micro",
    "from": 7.51,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -617,6 +705,10 @@
    "seg": "csuv",
    "from": 7.9,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -648,6 +740,10 @@
    "seg": "csuv",
    "from": 7.94,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -680,6 +776,10 @@
    "seg": "csuv",
    "from": 7.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -693,6 +793,10 @@
    "seg": "csuv",
    "from": 7.45,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/hyundai/creta",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel",
@@ -718,6 +822,10 @@
    "seg": "csuv",
    "from": 7.4,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.drivespark.com/four-wheelers/2026/2026-maruti-suzuki-brezza-facelift-launched-at-rs-7-40-lakh-specs-features-images-087791.html",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -758,6 +866,10 @@
    "seg": "csuv",
    "from": 8.49,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel",
@@ -791,6 +903,10 @@
    "seg": "csuv",
    "from": 8.7,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -823,6 +939,10 @@
    "seg": "sedan",
    "from": 10.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -852,6 +972,10 @@
    "seg": "sedan",
    "from": 10.71,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -873,6 +997,10 @@
    "seg": "sedan",
    "from": 10.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -894,6 +1022,10 @@
    "seg": "sedan",
    "from": 12.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.autocarindia.com/car-news/2026-honda-city-launched-at-rs-12-lakh-439789",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -924,6 +1056,10 @@
    "seg": "msuv",
    "from": 10.49,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.rushlane.com/amp/new-renault-duster-launch-price-rs-10-49-lakh-12542041.html",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -964,6 +1100,10 @@
    "seg": "msuv",
    "from": 10.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -977,6 +1117,10 @@
    "seg": "msuv",
    "from": 10.5,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG",
@@ -1018,6 +1162,10 @@
    "seg": "msuv",
    "from": 10.96,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/hyundai/creta",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1058,6 +1206,10 @@
    "seg": "msuv",
    "from": 10.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.autocarindia.com/car-news/new-kia-seltos-launched-at-rs-1099-lakh-438710",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1098,6 +1250,10 @@
    "seg": "msuv",
    "from": 10.8,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG",
@@ -1112,6 +1268,10 @@
    "seg": "msuv",
    "from": 10.9,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG",
@@ -1145,6 +1305,10 @@
    "seg": "msuv",
    "from": 10.69,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.autocarindia.com/car-news-amp/skoda-launches-kushaq-facelift-at-rs-10-69-lakh-439233",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1157,6 +1321,10 @@
    "seg": "msuv",
    "from": 10.6,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1169,6 +1337,10 @@
    "seg": "msuv",
    "from": 11.49,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1209,6 +1381,10 @@
    "seg": "msuv",
    "from": 11.6,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1248,6 +1424,10 @@
    "seg": "mpv",
    "from": 5.8,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1260,6 +1440,10 @@
    "seg": "mpv",
    "from": 8.8,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -1273,6 +1457,10 @@
    "seg": "mpv",
    "from": 10.4,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -1286,6 +1474,10 @@
    "seg": "mpv",
    "from": 11.1,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1299,6 +1491,10 @@
    "seg": "mpv",
    "from": 11.5,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "CNG"
@@ -1312,6 +1508,10 @@
    "seg": "mpv",
    "from": 19.5,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -1342,6 +1542,10 @@
    "seg": "mpv",
    "from": 25.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Hybrid"
    ],
@@ -1354,6 +1558,10 @@
    "seg": "lsuv",
    "from": 13.29,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1376,6 +1584,10 @@
    "seg": "lsuv",
    "from": 13.49,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1389,6 +1601,10 @@
    "seg": "lsuv",
    "from": 13.66,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1411,6 +1627,10 @@
    "seg": "lsuv",
    "from": 14.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1424,6 +1644,10 @@
    "seg": "lsuv",
    "from": 14.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1437,6 +1661,10 @@
    "seg": "lsuv",
    "from": 14.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carwale.com/new/7-seater-cars/",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1450,6 +1678,10 @@
    "seg": "offroad",
    "from": 10.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1463,6 +1695,10 @@
    "seg": "offroad",
    "from": 12.3,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1475,6 +1711,10 @@
    "seg": "offroad",
    "from": 12.52,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1497,6 +1737,10 @@
    "seg": "offroad",
    "from": 15.95,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Diesel"
    ],
@@ -1509,6 +1753,10 @@
    "seg": "offroad",
    "from": 30.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Diesel"
    ],
@@ -1530,6 +1778,10 @@
    "seg": "offroad",
    "from": 34.76,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.autocarindia.com/cars/toyota/fortuner/price-in-mumbai",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1543,6 +1795,10 @@
    "seg": "offroad",
    "from": 39.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Diesel"
    ],
@@ -1555,6 +1811,10 @@
    "seg": "ev",
    "from": 6.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1567,6 +1827,10 @@
    "seg": "ev",
    "from": 7.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1579,6 +1843,10 @@
    "seg": "ev",
    "from": 9.79,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1591,6 +1859,10 @@
    "seg": "ev",
    "from": 12.49,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1603,6 +1875,10 @@
    "seg": "ev",
    "from": 14.85,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1615,6 +1891,10 @@
    "seg": "ev",
    "from": 16.19,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1627,6 +1907,10 @@
    "seg": "ev",
    "from": 17.5,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1648,6 +1932,10 @@
    "seg": "ev",
    "from": 17.99,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1660,6 +1948,10 @@
    "seg": "ev",
    "from": 18.79,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1672,6 +1964,10 @@
    "seg": "ev",
    "from": 18.9,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1684,6 +1980,10 @@
    "seg": "ev",
    "from": 21.79,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1705,6 +2005,10 @@
    "seg": "ev",
    "from": 21.9,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.zigwheels.com/newcars/electric-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "EV"
    ],
@@ -1726,6 +2030,10 @@
    "seg": "lux1",
    "from": 44.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1738,6 +2046,10 @@
    "seg": "lux1",
    "from": 46.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1750,6 +2062,10 @@
    "seg": "lux1",
    "from": 46.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1762,6 +2078,10 @@
    "seg": "lux1",
    "from": 47.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Hybrid"
    ],
@@ -1783,6 +2103,10 @@
    "seg": "lux1",
    "from": 50.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1805,6 +2129,10 @@
    "seg": "lux1",
    "from": 50.9,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel",
@@ -1828,6 +2156,10 @@
    "seg": "lux1",
    "from": 56.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1841,6 +2173,10 @@
    "seg": "lux1",
    "from": 62.7,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1854,6 +2190,10 @@
    "seg": "lux1",
    "from": 64.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1866,6 +2206,10 @@
    "seg": "lux1",
    "from": 65.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1878,6 +2222,10 @@
    "seg": "lux2",
    "from": 72.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1891,6 +2239,10 @@
    "seg": "lux2",
    "from": 72.9,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1903,6 +2255,10 @@
    "seg": "lux2",
    "from": 77.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1916,6 +2272,10 @@
    "seg": "lux2",
    "from": 78.5,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1929,6 +2289,10 @@
    "seg": "lux2",
    "from": 81.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1942,6 +2306,10 @@
    "seg": "lux2",
    "from": 87.2,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -1954,6 +2322,10 @@
    "seg": "lux2",
    "from": 97.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1967,6 +2339,10 @@
    "seg": "lux2",
    "from": 98.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -1989,6 +2365,10 @@
    "seg": "lux2",
    "from": 100.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2002,6 +2382,10 @@
    "seg": "lux2",
    "from": 140.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -2015,6 +2399,10 @@
    "seg": "lux2",
    "from": 140.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2028,6 +2416,10 @@
    "seg": "lux3",
    "from": 126.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2041,6 +2433,10 @@
    "seg": "lux3",
    "from": 130.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2054,6 +2450,10 @@
    "seg": "lux3",
    "from": 180.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "EV"
@@ -2067,6 +2467,10 @@
    "seg": "lux3",
    "from": 200.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -2079,6 +2483,10 @@
    "seg": "lux3",
    "from": 220.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2092,6 +2500,10 @@
    "seg": "lux3",
    "from": 231.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Diesel"
@@ -2105,6 +2517,10 @@
    "seg": "lux3",
    "from": 270.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -2117,6 +2533,10 @@
    "seg": "lux3",
    "from": 280.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -2129,6 +2549,10 @@
    "seg": "ultra",
    "from": 400.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -2141,6 +2565,10 @@
    "seg": "ultra",
    "from": 418.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -2154,6 +2582,10 @@
    "seg": "ultra",
    "from": 600.0,
    "p": "e",
+   "price_as_of": "2026-12-14",
+   "price_src": "",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol",
     "Hybrid"
@@ -2167,6 +2599,10 @@
    "seg": "ultra",
    "from": 600.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Hybrid"
    ],
@@ -2179,6 +2615,10 @@
    "seg": "ultra",
    "from": 750.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Hybrid"
    ],
@@ -2191,6 +2631,10 @@
    "seg": "ultra",
    "from": 889.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Hybrid"
    ],
@@ -2203,6 +2647,10 @@
    "seg": "ultra",
    "from": 1050.0,
    "p": "l",
+   "price_as_of": "2026-12-14",
+   "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
+   "price_age_days": 16,
+   "price_stale": false,
    "fuels": [
     "Petrol"
    ],
@@ -2361,6 +2809,216 @@
    "checked": "2026-12-12",
    "result": "Creta share fell 4.4 points YoY, but Seltos (+88%) and Victoris (+24%) grew far more than the Sierra; cause can't be isolated",
    "result_source": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html"
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "Tata Sierra EV launches in 2026 priced about Rs 15-24 lakh",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "somewhere between 15 to 24 lakh rupees",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-30",
+   "result": "Launched 30 Jun 2026 at Rs 18.79-24.79 lakh (top variant just above the range)",
+   "result_source": "https://www.autocarindia.com/car-news/tata-sierra-ev-launched-at-rs-1879-lakh-440084"
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "Tata Punch EV gets a major update in 2026 priced about Rs 8-15 lakh",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "open",
+   "evidence": "Tata Motors is going to get a major update on the Punch EV",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "",
+   "result": "",
+   "result_source": ""
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "JSW enters India with its own-brand car in 2026: a plug-in hybrid at about Rs 35-45 lakh",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "JSW is going to enter India this year",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "2026-12-30",
+   "result": "JSW Combat PHEV launched Dec 2026 at Rs 40.99 lakh (bookings 5 Dec; deliveries from Jan 2027)",
+   "result_source": "https://www.autocarindia.com/car-news-amp/jsw-combat-launched-at-rs-4099-lakh-441491"
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "Maruti e Vitara is officially launched and on sale in 2026",
+   "horizon": "2026",
+   "check_by": "2026-10-31",
+   "status": "open",
+   "evidence": "So it will be launched officially now",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "",
+   "result": "",
+   "result_source": ""
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "Hyundai launches the Bayon crossover in the second half of 2026",
+   "horizon": "H2 2026",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "launch it in the second half of 2026",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "2026-12-30",
+   "result": "Launched 26 Oct 2026 from Rs 9.99 lakh",
+   "result_source": "https://www.businesstoday.in/auto/story/hyundai-bayon-suv-launched-at-rs-9-99-lakh-cng-model-to-come-in-january-563626-2026-10-26"
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "MG Majestor launches in February 2026 priced about Rs 55-60 lakh",
+   "horizon": "1 month",
+   "check_by": "2026-02-28",
+   "status": "miss",
+   "evidence": "It is going to launch in February",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "2026-12-30",
+   "result": "Launched 27 May 2026 (three months late) at Rs 40.99 lakh, well below the range",
+   "result_source": "https://www.autocarindia.com/car-news/mg-majestor-launched-at-rs-4099-lakh-439622"
+  },
+  {
+   "date": "2026-01",
+   "channel": "motoroctane",
+   "video_id": "ZYpCGXU_EmA",
+   "claim": "The new Renault Duster will not have much sales impact (petrol turbos only at launch)",
+   "horizon": "2026",
+   "check_by": "2026-10-31",
+   "status": "open",
+   "evidence": "we are not expecting it to have that kind of an impact",
+   "kind": "implicit",
+   "boldness": "medium",
+   "checked": "",
+   "result": "",
+   "result_source": ""
+  },
+  {
+   "date": "2026-01",
+   "channel": "autocarindia1",
+   "video_id": "t_5Xvb4Si50",
+   "claim": "Skoda Kushaq facelift launches later in January 2026",
+   "horizon": "weeks",
+   "check_by": "2026-01-31",
+   "status": "miss",
+   "evidence": "The updated Kushaq comes later this month",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-30",
+   "result": "Launched 21 Mar 2026 at Rs 10.69 lakh, about seven weeks after the stated month",
+   "result_source": "https://www.rushlane.com/2026-skoda-kushaq-facelift-launch-price-rs-10-69-lakh-to-rs-18-99-lakh-12542342.html"
+  },
+  {
+   "date": "2026-01",
+   "channel": "autocarindia1",
+   "video_id": "t_5Xvb4Si50",
+   "claim": "Kia Sorento launches in India in 2026 priced around Rs 30-35 lakh",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "partial",
+   "evidence": "in the region of 30 to 35 lakh rupees ex-showroom",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "2026-12-30",
+   "result": "Launched 4 Sep 2026 (on time) but from Rs 27.99 lakh, below the stated range",
+   "result_source": "https://www.autocarindia.com/car-news/kia-sorento-launched-at-rs-2799-lakh-440657"
+  },
+  {
+   "date": "2026-01",
+   "channel": "autocarindia1",
+   "video_id": "t_5Xvb4Si50",
+   "claim": "MG's big launch for 2026 is the Majestor SUV",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "MG's big, literally so launch for 2026 will be of the Majestor",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-30",
+   "result": "Launched 27 May 2026 at Rs 40.99 lakh",
+   "result_source": "https://www.autocarindia.com/car-news/mg-majestor-launched-at-rs-4099-lakh-439622"
+  },
+  {
+   "date": "2026-01",
+   "channel": "autocarindia1",
+   "video_id": "t_5Xvb4Si50",
+   "claim": "Honda Elevate gets a mild makeover in 2026",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "hit",
+   "evidence": "Honda's Elevate will also get a mild makeover in 2026",
+   "kind": "explicit",
+   "boldness": "low",
+   "checked": "2026-12-30",
+   "result": "2026 Elevate facelift reviewed by Autocar in Nov 2026",
+   "result_source": "https://www.youtube.com/watch?v=esSG1CF66GE"
+  },
+  {
+   "date": "2026-01",
+   "channel": "autocarindia1",
+   "video_id": "t_5Xvb4Si50",
+   "claim": "A larger, three-row Renault Duster comes to India in 2026",
+   "horizon": "2026",
+   "check_by": "2026-12-31",
+   "status": "open",
+   "evidence": "a larger Duster is also coming this year",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "",
+   "result": "",
+   "result_source": ""
+  },
+  {
+   "date": "2026-05",
+   "channel": "biturbomedia",
+   "video_id": "9VW3I33HIxM",
+   "claim": "Once Hyundai launches brand-new models it will overtake Tata and Mahindra and regain No. 2 in passenger vehicles",
+   "horizon": "~1 year",
+   "check_by": "2027-06-30",
+   "status": "open",
+   "evidence": "they will immediately overtake Tata and Mahindra",
+   "kind": "implicit",
+   "boldness": "high",
+   "checked": "",
+   "result": "",
+   "result_source": ""
+  },
+  {
+   "date": "2026-05",
+   "channel": "biturbomedia",
+   "video_id": "9VW3I33HIxM",
+   "claim": "The Hyundai Bayon will not sell more than 6,000-7,000 units a month",
+   "horizon": "after launch",
+   "check_by": "2027-03-31",
+   "status": "open",
+   "evidence": "will not be able to sell more than 6000 to 7000 units",
+   "kind": "explicit",
+   "boldness": "medium",
+   "checked": "",
+   "result": "",
+   "result_source": ""
   }
  ],
  "sources": [

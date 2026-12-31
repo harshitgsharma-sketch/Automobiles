@@ -78,11 +78,11 @@ function copyLink(btn) {
 function reviewerCards(k) {
   if (!RS || !RS.cards) return '';
   const c = RS.cards[k], w = RS.match.channels[k], dims = RS.match.dims;
-  const pr = c.pred, prn = pr.hit + pr.miss + pr.open + pr.unclear;
+  const pr = c.pred, prn = pr.hit + pr.miss + (pr.partial || 0) + pr.open + pr.unclear;
   const nm = id => short((D.models.find(m => m.id === id) || { name: id }).name);
   return `<h3>Report card</h3><div class="facts">
     <div class="fact"><b>Coverage</b><span>${c.n} models rated, ${c.top} as a top pick, ${c.neg} negative or skipped${c.negs.length ? ` (${c.negs.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ')})` : ''}</span></div>
-    <div class="fact"><b>Predictions</b><span>${prn ? `${pr.hit} of ${prn} came true${pr.open ? `, ${pr.open} open` : ''}${pr.unclear ? `, ${pr.unclear} unclear` : ''}` : 'none logged'} · <a href="#predictions">details</a></span></div>
+    <div class="fact"><b>Predictions</b><span>${prn ? `${pr.hit} of ${prn} came true${pr.partial ? `, ${pr.partial} partly` : ''}${pr.open ? `, ${pr.open} open` : ''}${pr.unclear ? `, ${pr.unclear} unclear` : ''}` : 'none logged'} · <a href="#predictions">details</a></span></div>
     <div class="fact"><b>Clashes</b><span>${c.clashes.length ? c.clashes.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ') : 'none with the other channels'}</span></div>
     <div class="fact"><b>What it rewards</b><span><span class="prof">${dims.map(([d, n]) => `<span class="pr1"><span>${esc(n)}</span><i><b style="width:${(w[d] || 0) / 0.45 * 100}%"></b></i><em>${Math.round((w[d] || 0) * 100)}%</em></span>`).join('')}</span></span></div>
   </div>`;

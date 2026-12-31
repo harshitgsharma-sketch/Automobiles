@@ -1,0 +1,3 @@
+source: model-level monthly sales (manufacturer dispatches as reported by the trade press), one URL per row in source_url. Seeded from the October 2026 mid-size SUV table, https://www.rushlane.com/4-2m-to-4-5m-suv-sales-oct-2026-creta-victoris-seltos-vitara-hyryder-12561699.html (same data as msuv_sales_oct2026.csv)
+accessed: per row (2026-12-12 for the seed rows, the date msuv_sales_oct2026.csv was compiled; commit 4a3e1c9)
+note: dispatches (wholesale), not retail registrations; FADA's series in fada_*.csv is retail. Append a month at a time; never overwrite a row.

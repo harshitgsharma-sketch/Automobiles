@@ -1,1 +1,2 @@
 sources: https://www.spinny.com/blog/every-car-tested-by-bharat-ncap-so-far/ ; https://www.godigit.com/car-guides/bharat-ncap-rated-cars ; https://www.autopunditz.com/post/safest-cars-india-2026-bharat-ncap-rankings (secondary; check bncap.in)
+accessed: on or before 2026-12-14 (added in commit 4a3e1c9 or earlier; the exact access date was not recorded)
