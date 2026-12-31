@@ -316,6 +316,8 @@ for f in sorted(pathlib.Path("knowledge/research/results").glob("*.json")):
         PREREG.append({"id": "E2", "claim": "An EV is the cheapest five-year choice against a strong hybrid and CNG", "verdict": "rejected" if e["verdict"].startswith("rejected") else "mixed",
                        "stat": "cheapest with 80/20 charging: " + "; ".join(f"{k} km/month: {v}" for k, v in e["summary"].items()) + f". EV robustly cheapest: {e['verdict'].replace('supported at ', '')}",
                        "plan": RES["preregistration"], "file": str(f)})
+    for k, nm in (("M1_two_wheelers", "two-wheeler"), ("M2_tractors", "tractor"), ("M3_passenger_vehicles", "passenger-vehicle")):
+        row(k, f"A wetter monsoon is followed by faster {nm} retail growth", lambda x: x.get("reason") or f"ρ = {x['rho']:.2f} over {x['n']} food years; {pfmt(x)}")
     row("T4_december_registration_resale", "A December purchase loses more at resale than it saves", lambda x: f"median December offer {x['median_december_benefit_pct']}% vs one-year resale penalty {x['median_penalty_worst_pct']}% (worst case)")
 
 # ---------- EV reality + Udaipur page ----------

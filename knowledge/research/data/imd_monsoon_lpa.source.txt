@@ -1,0 +1,6 @@
+source: India Meteorological Department end-of-season figures for all-India June-September rainfall, % of the long-period average (LPA). The url column gives each year's source.
+urls:
+- https://internal.imd.gov.in/press_release/20230930_pr_2553.pdf
+- https://mausam.imd.gov.in/Forecast/marquee_data/Salient_Features_SW_MONSOON%20_2026_30_sep.pdf
+accessed: 2026-12-30
+note: 2019-2022 come from PTI news reports quoting IMD; 2023, 2025 and 2026 come from IMD's own documents; 2024 from the Ministry of Earth Sciences. Values were read from search-result excerpts of these pages on 2026-12-30, not re-typed from the PDFs, so the owner should spot-check them against the IMD documents.

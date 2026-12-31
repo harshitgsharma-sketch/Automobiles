@@ -1,0 +1,329 @@
+{
+ "notes": [
+  {
+   "month": "2026-11",
+   "published": "2026-12",
+   "title_en": "Market pulse: November 2026",
+   "title_hi": "बाज़ार की नब्ज़: नवंबर 2026",
+   "market": [
+    {
+     "cat": "PV",
+     "units": 473673,
+     "yoy_pct": 20.2
+    },
+    {
+     "cat": "2W",
+     "units": 3385408,
+     "yoy_pct": 33.0
+    },
+    {
+     "cat": "TRAC",
+     "units": 78226,
+     "yoy_pct": -37.9
+    }
+   ],
+   "winners": [
+    {
+     "maker": "Tata",
+     "share": 14.2,
+     "change_pts": 0.99
+    },
+    {
+     "maker": "Maruti Suzuki",
+     "share": 40.2,
+     "change_pts": 0.82
+    },
+    {
+     "maker": "Kia",
+     "share": 6.7,
+     "change_pts": 0.63
+    }
+   ],
+   "losers": [
+    {
+     "maker": "Toyota",
+     "share": 5.3,
+     "change_pts": -1.63
+    },
+    {
+     "maker": "Hyundai",
+     "share": 12.0,
+     "change_pts": -0.59
+    },
+    {
+     "maker": "Mahindra",
+     "share": 13.5,
+     "change_pts": -0.21
+    }
+   ],
+   "settled": [
+    {
+     "id": "AP-0001",
+     "channel": "motoroctane",
+     "claim": "Brezza update due in 3-4 months, likely with under-body CNG freeing the boot",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0003",
+     "channel": "autocarindia1",
+     "claim": "2026 Seltos priced from about Rs 11 lakh to about Rs 20 lakh ex-showroom, announced 2 Jan 2026",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0004",
+     "channel": "autocarindia1",
+     "claim": "Victoris will sell in large numbers in its first year on introductory pricing",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0005",
+     "channel": "autocarindia1",
+     "claim": "Hyundai Creta 'continues to rule' its segment",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0006",
+     "channel": "biturbomedia",
+     "claim": "New Renault Duster is not a Creta killer",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0007",
+     "channel": "motoroctane",
+     "claim": "Brezza buyers should wait for the update (CNG boot space)",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0008",
+     "channel": "biturbomedia",
+     "claim": "Sierra will take sales from the Creta",
+     "outcome": "unclear",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0009",
+     "channel": "motoroctane",
+     "claim": "Tata Sierra EV launches in 2026 priced about Rs 15-24 lakh",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0011",
+     "channel": "motoroctane",
+     "claim": "JSW enters India with its own-brand car in 2026: a plug-in hybrid at about Rs 35-45 lakh",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0013",
+     "channel": "motoroctane",
+     "claim": "Hyundai launches the Bayon crossover in the second half of 2026",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0014",
+     "channel": "motoroctane",
+     "claim": "MG Majestor launches in February 2026 priced about Rs 55-60 lakh",
+     "outcome": "miss",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0016",
+     "channel": "autocarindia1",
+     "claim": "Skoda Kushaq facelift launches later in January 2026",
+     "outcome": "miss",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0017",
+     "channel": "autocarindia1",
+     "claim": "Kia Sorento launches in India in 2026 priced around Rs 30-35 lakh",
+     "outcome": "partial",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0018",
+     "channel": "autocarindia1",
+     "claim": "MG's big launch for 2026 is the Majestor SUV",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0019",
+     "channel": "autocarindia1",
+     "claim": "Honda Elevate gets a mild makeover in 2026",
+     "outcome": "hit",
+     "method": "hand"
+    },
+    {
+     "id": "AP-0012",
+     "channel": "motoroctane",
+     "claim": "Maruti e Vitara is officially launched and on sale in 2026",
+     "outcome": "hit",
+     "method": "auto:model_units:2026-10"
+    },
+    {
+     "id": "AP-0015",
+     "channel": "motoroctane",
+     "claim": "The new Renault Duster will not have much sales impact (petrol turbos only at launch)",
+     "outcome": "hit",
+     "method": "auto:model_ratio:2026-10"
+    },
+    {
+     "id": "AP-0010",
+     "channel": "motoroctane",
+     "claim": "Tata Punch EV gets a major update in 2026 priced about Rs 8-15 lakh",
+     "outcome": "hit",
+     "method": "hand"
+    }
+   ],
+   "price_rises": 2,
+   "stale_prices": 0,
+   "n_prices": 112,
+   "en": [
+    "Retail sales in November 2026, against November 2025: cars and SUVs +20.2%; two-wheelers +33.0%; tractors -37.9%.",
+    "Share gained (cars and SUVs): Tata +1.0 pts to 14.2%, Maruti Suzuki +0.8 pts to 40.2%, Kia +0.6 pts to 6.7%.",
+    "Share lost: Toyota -1.6 pts to 5.3%, Hyundai -0.6 pts to 12.0%, Mahindra -0.2 pts to 13.5%.",
+    "October and November swings mostly reflect when Diwali falls (20 Oct in 2025, 8 Nov in 2026).",
+    "Predictions settled: 18 (AP-0001 hit, AP-0003 hit, AP-0004 hit, AP-0005 hit, AP-0006 hit, AP-0007 hit).",
+    "Price rises mentioned in FADA's release: 2. Ladder prices older than 60 days: 0 of 112."
+   ],
+   "hi": [
+    "नवंबर 2026 में खुदरा बिक्री, नवंबर 2025 की तुलना में: कारें और SUV +20.2%; दोपहिया +33.0%; ट्रैक्टर -37.9%।",
+    "हिस्सेदारी बढ़ी (कारें और SUV): Tata +1.0 अंक, अब 14.2%, Maruti Suzuki +0.8 अंक, अब 40.2%, Kia +0.6 अंक, अब 6.7%।",
+    "हिस्सेदारी घटी: Toyota -1.6 अंक, अब 5.3%, Hyundai -0.6 अंक, अब 12.0%, Mahindra -0.2 अंक, अब 13.5%।",
+    "अक्टूबर-नवंबर का उतार-चढ़ाव ज़्यादातर दिवाली की तारीख़ से आता है (2025 में 20 अक्टूबर, 2026 में 8 नवंबर)।",
+    "तय हुईं भविष्यवाणियाँ: 18 (AP-0001 सही, AP-0003 सही, AP-0004 सही, AP-0005 सही, AP-0006 सही, AP-0007 सही)।",
+    "FADA की रिलीज़ में दाम बढ़ने के ज़िक्र: 2। 60 दिन से पुरानी कीमतें: 112 में से 0।"
+   ],
+   "source": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf"
+  },
+  {
+   "month": "2026-10",
+   "published": "2026-11",
+   "title_en": "Market pulse: October 2026",
+   "title_hi": "बाज़ार की नब्ज़: अक्टूबर 2026",
+   "market": [
+    {
+     "cat": "PV",
+     "units": 507768,
+     "yoy_pct": -8.4
+    },
+    {
+     "cat": "2W",
+     "units": 2321419,
+     "yoy_pct": -26.3
+    },
+    {
+     "cat": "TRAC",
+     "units": 79285,
+     "yoy_pct": 7.8
+    }
+   ],
+   "winners": [],
+   "losers": [],
+   "settled": [],
+   "price_rises": 1,
+   "stale_prices": 0,
+   "n_prices": 112,
+   "en": [
+    "Retail sales in October 2026, against October 2025: cars and SUVs -8.4%; two-wheelers -26.3%; tractors +7.8%.",
+    "Maker-by-maker figures are not in this month's release.",
+    "October and November swings mostly reflect when Diwali falls (20 Oct in 2025, 8 Nov in 2026).",
+    "Predictions settled: 0.",
+    "Price rises mentioned in FADA's release: 1. Ladder prices older than 60 days: 0 of 112."
+   ],
+   "hi": [
+    "अक्टूबर 2026 में खुदरा बिक्री, अक्टूबर 2025 की तुलना में: कारें और SUV -8.4%; दोपहिया -26.3%; ट्रैक्टर +7.8%।",
+    "इस महीने की रिलीज़ में कंपनीवार आंकड़े नहीं हैं।",
+    "अक्टूबर-नवंबर का उतार-चढ़ाव ज़्यादातर दिवाली की तारीख़ से आता है (2025 में 20 अक्टूबर, 2026 में 8 नवंबर)।",
+    "तय हुईं भविष्यवाणियाँ: 0।",
+    "FADA की रिलीज़ में दाम बढ़ने के ज़िक्र: 1। 60 दिन से पुरानी कीमतें: 112 में से 0।"
+   ],
+   "source": "https://fada.in/images/press-release/16aed49cca8e14FADA_Press_Release_Oct_26.pdf"
+  },
+  {
+   "month": "2026-09",
+   "published": "2026-10",
+   "title_en": "Market pulse: September 2026",
+   "title_hi": "बाज़ार की नब्ज़: सितंबर 2026",
+   "market": [
+    {
+     "cat": "PV",
+     "units": 427213,
+     "yoy_pct": 42.7
+    },
+    {
+     "cat": "2W",
+     "units": 1790188,
+     "yoy_pct": 39.0
+    },
+    {
+     "cat": "TRAC",
+     "units": 76906,
+     "yoy_pct": 18.7
+    }
+   ],
+   "winners": [
+    {
+     "maker": "Mahindra",
+     "share": 13.4,
+     "change_pts": 0.84
+    },
+    {
+     "maker": "Kia",
+     "share": 6.2,
+     "change_pts": 0.65
+    },
+    {
+     "maker": "Nissan",
+     "share": 0.7,
+     "change_pts": 0.25
+    }
+   ],
+   "losers": [
+    {
+     "maker": "Maruti Suzuki",
+     "share": 39.6,
+     "change_pts": -1.58
+    },
+    {
+     "maker": "Tata",
+     "share": 13.4,
+     "change_pts": -0.34
+    },
+    {
+     "maker": "Toyota",
+     "share": 6.6,
+     "change_pts": -0.22
+    }
+   ],
+   "settled": [],
+   "price_rises": 2,
+   "stale_prices": 0,
+   "n_prices": 112,
+   "en": [
+    "Retail sales in September 2026, against September 2025: cars and SUVs +42.7%; two-wheelers +39.0%; tractors +18.7%.",
+    "Share gained (cars and SUVs): Mahindra +0.8 pts to 13.4%, Kia +0.7 pts to 6.2%, Nissan +0.2 pts to 0.7%.",
+    "Share lost: Maruti Suzuki -1.6 pts to 39.6%, Tata -0.3 pts to 13.4%, Toyota -0.2 pts to 6.6%.",
+    "Predictions settled: 0.",
+    "Price rises mentioned in FADA's release: 2. Ladder prices older than 60 days: 0 of 112."
+   ],
+   "hi": [
+    "सितंबर 2026 में खुदरा बिक्री, सितंबर 2025 की तुलना में: कारें और SUV +42.7%; दोपहिया +39.0%; ट्रैक्टर +18.7%।",
+    "हिस्सेदारी बढ़ी (कारें और SUV): Mahindra +0.8 अंक, अब 13.4%, Kia +0.7 अंक, अब 6.2%, Nissan +0.2 अंक, अब 0.7%।",
+    "हिस्सेदारी घटी: Maruti Suzuki -1.6 अंक, अब 39.6%, Tata -0.3 अंक, अब 13.4%, Toyota -0.2 अंक, अब 6.6%।",
+    "तय हुईं भविष्यवाणियाँ: 0।",
+    "FADA की रिलीज़ में दाम बढ़ने के ज़िक्र: 2। 60 दिन से पुरानी कीमतें: 112 में से 0।"
+   ],
+   "source": "https://fada.in/images/press-release/16ac46ad2e0388FADA%20Releases%20September%202026%20Vehicle%20Retail%20Data.pdf"
+  }
+ ]
+}

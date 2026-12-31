@@ -163,3 +163,25 @@ Deviations from the plan:
 - **Delhi home tariff.** No 2026-27 DERC schedule was found, and the listings disagree (₹4.50 vs ₹6.25 for 201–400 units). I used ₹6.25, which works against the EV.
 
 **E3: state EV policy.** Eight of 12 states charge 0% road tax on EVs. Karnataka and Kerala now charge it, Gujarat 1%. West Bengal's EV treatment was not found. No primary source for a car purchase subsidy was found in any state. See `data/ev_policy_states.csv`.
+
+---
+
+## Monsoon and rural demand, December 2026
+
+Plan committed first: `preregistration/2026-12-30-monsoon-rural-demand.md`. Code: `scripts/research/monsoon_rural.py`. Rainfall: IMD all-India June–September % of LPA. Sales: FADA retail by food year (October–September).
+
+| # | Claim | Result | Verdict |
+|---|---|---|---|
+| M1 | Wetter monsoon → faster two-wheeler growth | ρ = −0.61, 7 food years, Holm p = 0.95 | **Rejected** (wrong sign) |
+| M2 | Wetter monsoon → faster tractor growth | ρ = +0.55, 6 food years, Holm p = 0.41 | **Rejected**. Right sign, far too few years |
+| M3 | Wetter monsoon → faster passenger-vehicle growth (standing in for entry cars) | ρ = +0.04, 7 food years, Holm p = 0.95 | **Rejected** |
+| M0 | The same on FADA's rural split | 2 complete food years, 1 growth pair | **Untestable** |
+
+How to read this:
+- With 6–7 years, only a very strong link could pass. The COVID slump and rebound (food years 2019–20), the 2025 GST cut and the 2022–23 chip shortage swamp the rain signal in all-India totals.
+- "Rejected" here means the claim is not shown, not that it is false.
+- Tractors, the most rain-exposed series, point the expected way.
+- FADA's rural split only began in 2024, so a rural test needs about six more years of releases.
+- Without the COVID years only 5 pairs remain, below the plan's minimum, so the sensitivity run is untestable.
+
+Hand-off: `results/rural_demand_food_year.csv` is the series for CURIOSITY-LAB's M3 link. CURIOSITY-LAB is not edited here.

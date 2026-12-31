@@ -1,0 +1,206 @@
+{
+ "preregistration": "knowledge/research/preregistration/2026-12-30-monsoon-rural-demand.md",
+ "M1_two_wheelers": {
+  "n": 7,
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "rho": -0.61263747,
+  "p": 0.92936508,
+  "pairs": [
+   {
+    "food_year": 2019,
+    "monsoon_pct_lpa": 110.0,
+    "growth_pct": -15.13
+   },
+   {
+    "food_year": 2020,
+    "monsoon_pct_lpa": 109.0,
+    "growth_pct": -2.12
+   },
+   {
+    "food_year": 2021,
+    "monsoon_pct_lpa": 99.0,
+    "growth_pct": 9.19
+   },
+   {
+    "food_year": 2022,
+    "monsoon_pct_lpa": 106.0,
+    "growth_pct": 18.56
+   },
+   {
+    "food_year": 2023,
+    "monsoon_pct_lpa": 94.0,
+    "growth_pct": 11.11
+   },
+   {
+    "food_year": 2024,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 4.9
+   },
+   {
+    "food_year": 2025,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 22.83
+   }
+  ],
+  "sensitivity_without_covid_years": {
+   "n": 5,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "verdict": "untestable",
+   "p": null,
+   "reason": "5 paired food years; the plan needs 6"
+  },
+  "p_holm": 0.9515873,
+  "verdict": "rejected"
+ },
+ "M2_tractors": {
+  "n": 6,
+  "years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "rho": 0.55078248,
+  "p": 0.13611111,
+  "pairs": [
+   {
+    "food_year": 2020,
+    "monsoon_pct_lpa": 109.0,
+    "growth_pct": 16.65
+   },
+   {
+    "food_year": 2021,
+    "monsoon_pct_lpa": 99.0,
+    "growth_pct": -0.38
+   },
+   {
+    "food_year": 2022,
+    "monsoon_pct_lpa": 106.0,
+    "growth_pct": 29.27
+   },
+   {
+    "food_year": 2023,
+    "monsoon_pct_lpa": 94.0,
+    "growth_pct": -2.83
+   },
+   {
+    "food_year": 2024,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 8.6
+   },
+   {
+    "food_year": 2025,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 23.33
+   }
+  ],
+  "sensitivity_without_covid_years": {
+   "n": 5,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "verdict": "untestable",
+   "p": null,
+   "reason": "5 paired food years; the plan needs 6"
+  },
+  "p_holm": 0.40833333,
+  "verdict": "rejected"
+ },
+ "M3_passenger_vehicles": {
+  "n": 7,
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "rho": 0.0360375,
+  "p": 0.47579365,
+  "pairs": [
+   {
+    "food_year": 2019,
+    "monsoon_pct_lpa": 110.0,
+    "growth_pct": -12.99
+   },
+   {
+    "food_year": 2020,
+    "monsoon_pct_lpa": 109.0,
+    "growth_pct": 22.03
+   },
+   {
+    "food_year": 2021,
+    "monsoon_pct_lpa": 99.0,
+    "growth_pct": 8.83
+   },
+   {
+    "food_year": 2022,
+    "monsoon_pct_lpa": 106.0,
+    "growth_pct": 18.15
+   },
+   {
+    "food_year": 2023,
+    "monsoon_pct_lpa": 94.0,
+    "growth_pct": 5.43
+   },
+   {
+    "food_year": 2024,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 6.02
+   },
+   {
+    "food_year": 2025,
+    "monsoon_pct_lpa": 108.0,
+    "growth_pct": 24.56
+   }
+  ],
+  "sensitivity_without_covid_years": {
+   "n": 5,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "verdict": "untestable",
+   "p": null,
+   "reason": "5 paired food years; the plan needs 6"
+  },
+  "p_holm": 0.9515873,
+  "verdict": "rejected"
+ },
+ "M0_rural_split": {
+  "rural_2w_mean_monthly_units": {
+   "2024": 938237,
+   "2025": 1117174
+  },
+  "growth": {
+   "2025": 19.07
+  },
+  "verdict": "untestable",
+  "reason": "FADA's rural split starts in 2024: 2 complete food years, 1 growth pair(s); the plan needs 6"
+ }
+}
