@@ -2,6 +2,20 @@
 
 > **Part 4 of 6 · [Is it actually true?](https://github.com/harshitgsharma-sketch)**, a series that tests popular beliefs with public data. ← [Asset-Classes](https://github.com/harshitgsharma-sketch/Asset-Classes) · [Ayurveda](https://github.com/harshitgsharma-sketch/Ayurveda) →
 
+**In one line:** car reviewers' dated predictions came true 14 times and missed twice (4 are still open). But their comparison rankings mostly follow how new a car is, so pick a reviewer whose priorities match yours.
+
+**Like you're 10:** it's a ladder with every car in India on it, cheapest at the bottom, priciest at the top. For each car you can see what YouTube reviewers said, and we check the reviewers like you'd check a weather forecaster: by looking at whether their past forecasts came true.
+
+### What we found (before you buy)
+
+- **Real mileage** is 26% below the brochure figure on average in Autocar's road tests.
+- **Depreciation** is 46% of a petrol SUV's five-year cost, more than its fuel. The price you pay matters more than the mileage.
+- **CNG beats petrol** over five years from just 400 km a month. Diesel needs about 1,050, EV 1,200 and a strong hybrid 1,800.
+- **Crash tests:** 34 of 36 Bharat NCAP results are 5 stars, but testing is voluntary, so ask whether a car was tested at all.
+- **Cars got cheaper:** after inflation, a base Maruti Swift costs 61% less than in 2005.
+
+---
+
 **India Car Ladder** - live at https://harshitgsharma-sketch.github.io/Automobiles/
 
 Every car segment in India from ₹3.5 lakh entry hatchbacks to ₹10 crore ultra-luxury, with approximate starting prices and what YouTube reviewers say about each model.
