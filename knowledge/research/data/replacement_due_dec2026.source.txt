@@ -1,0 +1,4 @@
+source: upcoming-car listings and launch news, one URL per row (e.g. https://www.autocarindia.com/upcoming-cars , https://www.spinny.com/blog/upcoming-cars-in-india-in-2027/)
+accessed: 2026-12-30
+method: rule fixed in knowledge/research/preregistration/2026-12-30-recalls-and-timing.md (T3): 'yes' only if a facelift or new generation was officially announced or launched for 2026-12 to 2027-06, or the December offer note says older-spec stock. Tracker estimates do not count.
+deviation: the December discount figures were already in the repo (discounts_dec2026.csv) when these flags were set, so the flagging was not blind to them; the rule above leaves no judgement on the discount.

@@ -234,9 +234,37 @@
     "name": "Toyota Innova Hycross",
     "s": {
      "BT": 2,
+     "GC": 1,
      "MO": -1
     },
     "kind": "disagree"
+   },
+   {
+    "id": "safari",
+    "name": "Tata Safari",
+    "s": {
+     "GC": 1,
+     "MO": 2
+    },
+    "kind": "agree"
+   },
+   {
+    "id": "curvvev",
+    "name": "Tata Curvv EV",
+    "s": {
+     "AC": 0,
+     "EG": 1
+    },
+    "kind": "partly"
+   },
+   {
+    "id": "xev9e",
+    "name": "Mahindra XEV 9e",
+    "s": {
+     "EG": 1,
+     "MO": 0
+    },
+    "kind": "partly"
    }
   ],
   "picks": [
@@ -260,8 +288,8 @@
    }
   ],
   "counts": {
-   "agree": 9,
-   "partly": 3,
+   "agree": 10,
+   "partly": 5,
    "disagree": 4
   }
  },
@@ -2157,7 +2185,7 @@
    {
     "id": "grandvitara",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.7,
      "running": 0.9,
@@ -2229,7 +2257,7 @@
    {
     "id": "triber",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.4,
      "running": 0.4,
@@ -2265,7 +2293,7 @@
    {
     "id": "carens",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.65,
      "running": 0.65,
@@ -2277,7 +2305,7 @@
    {
     "id": "xl6",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.7,
      "running": 0.85,
@@ -2301,7 +2329,7 @@
    {
     "id": "invicto",
     "a": {
-     "space": null,
+     "space": 0.3333333333333333,
      "driving": null,
      "reliability": 0.7,
      "running": 0.9,
@@ -2349,7 +2377,7 @@
    {
     "id": "harrier",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.25,
      "running": 0.65,
@@ -2373,7 +2401,7 @@
    {
     "id": "alcazar",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.7,
      "running": 0.65,
@@ -2445,7 +2473,7 @@
    {
     "id": "tiagoev",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.25,
      "running": 1.0,
@@ -2457,7 +2485,7 @@
    {
     "id": "cometev",
     "a": {
-     "space": null,
+     "space": 0.3333333333333333,
      "driving": null,
      "reliability": 0.5,
      "running": 1.0,
@@ -2469,7 +2497,7 @@
    {
     "id": "punchev",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.25,
      "running": 1.0,
@@ -2493,7 +2521,7 @@
    {
     "id": "windsor",
     "a": {
-     "space": null,
+     "space": 0.3333333333333333,
      "driving": null,
      "reliability": 0.5,
      "running": 1.0,
@@ -2517,7 +2545,7 @@
    {
     "id": "curvvev",
     "a": {
-     "space": 0.3333333333333333,
+     "space": 0.5,
      "driving": 0.3333333333333333,
      "reliability": 0.25,
      "running": 1.0,
@@ -2541,7 +2569,7 @@
    {
     "id": "sierraev",
     "a": {
-     "space": null,
+     "space": 1.0,
      "driving": null,
      "reliability": 0.25,
      "running": 1.0,
@@ -2553,7 +2581,7 @@
    {
     "id": "be6",
     "a": {
-     "space": null,
+     "space": 0.6666666666666666,
      "driving": null,
      "reliability": 0.5,
      "running": 1.0,
@@ -2697,8 +2725,18 @@
    "rank1": "MG 860",
    "rank2": "Honda 852 (tie)",
    "rank3": "Hyundai 852 / Toyota 852 (tie)",
-   "note": "latest public edition found; full table not published",
+   "note": "full table not published",
    "source": "https://www.jdpower.com/business/press-releases/2022-india-customer-service-index-csi-study"
+  },
+  {
+   "year": "2023",
+   "owners_purchased": "2020-07 to 2022-09",
+   "sample": "5480",
+   "rank1": "MG 852",
+   "rank2": "Skoda 848",
+   "rank3": "Nissan 845",
+   "note": "Mass market only; re-launched with NielsenIQ after a hiatus since 2021; MG first for the third consecutive year",
+   "source": "https://www.jdpower.com/business/press-releases/2023-india-customer-service-index-csi-study"
   }
  ],
  "predictions": [
@@ -2861,14 +2899,15 @@
    "claim": "Tata Punch EV gets a major update in 2026 priced about Rs 8-15 lakh",
    "horizon": "2026",
    "check_by": "2026-12-31",
-   "status": "open",
+   "status": "hit",
    "evidence": "Tata Motors is going to get a major update on the Punch EV",
    "kind": "explicit",
    "boldness": "low",
-   "checked": "",
-   "result": "",
-   "result_source": "",
-   "id": "AP-0010"
+   "checked": "2026-12-30",
+   "result": "Punch EV facelift launched 20 Feb 2026 at Rs 9.69-12.59 lakh",
+   "result_source": "https://www.cardekho.com/india-car-news/tata-punch-ev-facelift-launched-priced-from-rs-969-lakh-35678.htm",
+   "id": "AP-0010",
+   "graded_by": "hand"
   },
   {
    "date": "2026-01",
@@ -3131,7 +3170,31 @@
   "camry|AC": 1,
   "gla|AC": 1,
   "x1|AC": 0,
-  "defender|BT": 0
+  "defender|BT": 0,
+  "tiagoev|EG": 1,
+  "cometev|EG": 0,
+  "punchev|EG": 1,
+  "windsor|EG": 0,
+  "sierraev|EG": 2,
+  "be6|EG": 1,
+  "curvvev|EG": 1,
+  "xev9e|EG": 1,
+  "triber|GC": 1,
+  "carens|GC": 1,
+  "invicto|GC": 0,
+  "hycross|GC": 1,
+  "xl6|GC": 1,
+  "q3|GC": 1,
+  "q5|GC": 1,
+  "7series|GC": 0,
+  "eclass|GC": 1,
+  "fortuner|GC": 0,
+  "harrier|GC": 1,
+  "safari|GC": 1,
+  "alcazar|GC": 1,
+  "kodiaq|GC": 1,
+  "gls|GC": 0,
+  "grandvitara|GC": 1
  },
  "cards": {
   "MO": {
@@ -3160,10 +3223,10 @@
     "hycross"
    ],
    "pred": {
-    "hit": 7,
+    "hit": 8,
     "miss": 1,
     "partial": 0,
-    "open": 1,
+    "open": 0,
     "unclear": 0
    }
   },
@@ -3224,6 +3287,50 @@
     "open": 1,
     "unclear": 0
    }
+  },
+  "EG": {
+   "n": 8,
+   "mean": 0.88,
+   "top": 1,
+   "neg": 0,
+   "segs": {
+    "ev": 8
+   },
+   "negs": [],
+   "clashes": [],
+   "pred": {
+    "hit": 0,
+    "miss": 0,
+    "partial": 0,
+    "open": 0,
+    "unclear": 0
+   }
+  },
+  "GC": {
+   "n": 16,
+   "mean": 0.75,
+   "top": 0,
+   "neg": 0,
+   "segs": {
+    "mpv": 5,
+    "lux1": 3,
+    "lux3": 2,
+    "lux2": 1,
+    "offroad": 1,
+    "lsuv": 3,
+    "msuv": 1
+   },
+   "negs": [],
+   "clashes": [
+    "hycross"
+   ],
+   "pred": {
+    "hit": 0,
+    "miss": 0,
+    "partial": 0,
+    "open": 0,
+    "unclear": 0
+   }
   }
  },
  "break_even": {
@@ -3231,5 +3338,63 @@
   "Diesel": 1050,
   "Strong hybrid": 1800,
   "EV": 1200
- }
+ },
+ "prereg": [
+  {
+   "id": "R1",
+   "claim": "Recalls cluster by brand beyond sales volume (3d)",
+   "verdict": "supported",
+   "stat": "χ² = 1306.9, 142 campaigns; Holm p = 6e-05",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "R2",
+   "claim": "Models reviewers praise more are recalled less (3c)",
+   "verdict": "rejected",
+   "stat": "sentiment gap +0.211 (95% CI -0.211 to 0.611), n = 45; Holm p = 0.353",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "R3",
+   "claim": "Biturbo's service ranking predicts recall rates",
+   "verdict": "rejected",
+   "stat": "ρ = -0.236, n = 7 brands; Holm p = 0.71",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T1",
+   "claim": "December offers are bigger than other months'",
+   "verdict": "supported",
+   "stat": "+1.63 points of the start price, 10 of 16 models; Holm p = 0.0376",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T2",
+   "claim": "Prices go up in January",
+   "verdict": "rejected",
+   "stat": "4 of 29 FADA price-rise mentions in January; Holm p = 0.219",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T3",
+   "claim": "Outgoing models are discounted more before a replacement",
+   "verdict": "untestable",
+   "stat": "1 flagged model(s) (0 with a start price); the pre-registration needs 4",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  },
+  {
+   "id": "T4",
+   "claim": "A December purchase loses more at resale than it saves",
+   "verdict": "rejected",
+   "stat": "median December offer 6.7% vs one-year resale penalty 4.3% (worst case)",
+   "plan": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+   "file": "knowledge/research/results/2026-12-30-recalls-and-timing.json"
+  }
+ ]
 }

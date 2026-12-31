@@ -46,7 +46,7 @@ function compare() {
     ['Starting price', m => `<span class="big3">${priceHTML(m)}</span><div class="count">${m.p === 'e' ? 'estimate' : 'ex-showroom, 2026 listing'}</div>`],
     ['Segment', m => `${esc(seg(m).name)} <span class="count">${esc(seg(m).band)}</span>`],
     ['Fuels', m => esc(m.fuels.join(' · '))],
-    ...['MO', 'BT', 'AC'].map(c => [D.channels[c].name, m => { const v = m.verdicts.filter(x => x.ch === c); const s = RS.sent[m.id + '|' + c]; return v.length ? v.map(x => `<span class="sn s${s}">${sentMark(s)}</span> ${esc(x.v)} <a href="${yt(x.vid)}" target="_blank" rel="noopener">watch</a>`).join('<br>') : '<span class="count">not reviewed</span>'; }]),
+    ...Object.keys(D.channels).map(c => [D.channels[c].name, m => { const v = m.verdicts.filter(x => x.ch === c); const s = RS.sent[m.id + '|' + c]; return v.length ? v.map(x => `<span class="sn s${s}">${sentMark(s)}</span> ${esc(x.v)} <a href="${yt(x.vid)}" target="_blank" rel="noopener">watch</a>`).join('<br>') : '<span class="count">not reviewed</span>'; }]),
     ['Do reviewers agree?', m => { const r = ag(m.id); return r ? `<span class="st ${r.kind}">${r.kind}</span>` : `<span class="count">${m.verdicts.length ? 'one channel only' : '—'}</span>`; }],
     ['Consensus', m => m.consensus ? `${esc(m.consensus)} <a href="${GH + m.kfile}" target="_blank" rel="noopener">notes</a>` : '<span class="count">—</span>'],
     ['Bharat NCAP', m => fact(m, 'Bharat NCAP')],
@@ -84,7 +84,7 @@ function reviewerCards(k) {
     <div class="fact"><b>Coverage</b><span>${c.n} models rated, ${c.top} as a top pick, ${c.neg} negative or skipped${c.negs.length ? ` (${c.negs.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ')})` : ''}</span></div>
     <div class="fact"><b>Predictions</b><span>${prn ? `${pr.hit} of ${prn} came true${pr.partial ? `, ${pr.partial} partly` : ''}${pr.open ? `, ${pr.open} open` : ''}${pr.unclear ? `, ${pr.unclear} unclear` : ''}` : 'none logged'} · <a href="#predictions">details</a></span></div>
     <div class="fact"><b>Clashes</b><span>${c.clashes.length ? c.clashes.map(id => `<button class="lnk" data-m="${id}">${esc(nm(id))}</button>`).join(', ') : 'none with the other channels'}</span></div>
-    <div class="fact"><b>What it rewards</b><span><span class="prof">${dims.map(([d, n]) => `<span class="pr1"><span>${esc(n)}</span><i><b style="width:${(w[d] || 0) / 0.45 * 100}%"></b></i><em>${Math.round((w[d] || 0) * 100)}%</em></span>`).join('')}</span></span></div>
+    ${w ? `<div class="fact"><b>What it rewards</b><span><span class="prof">${dims.map(([d, n]) => `<span class="pr1"><span>${esc(n)}</span><i><b style="width:${(w[d] || 0) / 0.45 * 100}%"></b></i><em>${Math.round((w[d] || 0) * 100)}%</em></span>`).join('')}</span></span></div>` : '<div class="fact"><b>What it rewards</b><span class="count">Not weighted yet: the Match view uses the first three channels only.</span></div>'}
   </div>`;
 }
 function agreementBlock() {

@@ -1,0 +1,4 @@
+source: SIAM voluntary recall portal (Society of Indian Automobile Manufacturers, uploaded at the Ministry of Heavy Industries' request), https://www.siam.in/siam-voluntary-recall
+accessed: 2026-12-30
+method: one GET of the public page (the full list is on one page; no robots.txt restrictions); parsed by scripts/recalls/siam_recalls.py. 547 campaigns 2012-2026, 477 from passenger-car makers.
+caveats: the portal is voluntary and self-reported by makers. Coverage differs sharply by maker (Mercedes-Benz 149 campaigns, Tata 2, Kia 1), so a low count can mean little reporting rather than few defects. Vehicles = the portal's "Total no. of target Recall Vehicles". 'area' and 'models' are this repo's keyword coding, not SIAM's.

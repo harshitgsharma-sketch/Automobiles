@@ -4,7 +4,8 @@ let RS = null;
 const L = x => x == null ? '—' : fmt(x);
 const rs0 = n => '₹' + Math.round(n).toLocaleString('en-IN');
 const pct = x => (x > 0 ? '' : '') + x + '%';
-const CHN = { MO: 'MotorOctane', BT: 'Biturbo Media', AC: 'Autocar India' };
+const CHN = { MO: 'MotorOctane', BT: 'Biturbo Media', AC: 'Autocar India', EG: 'EV Gyan', GC: 'Gagan Choudhary' };
+const CHS = Object.keys(CHN);
 
 // ---------- facts shown in the model drawer ----------
 function modelFacts(m) {
@@ -69,8 +70,8 @@ function reality() {
       <p class="blurb">A feature checklist rewards whatever launched last. That is a fair test result, but a weak 10-year buying signal: the four cars Biturbo ranks most dependable (Hyryder, Elevate, Victoris and the Seltos it recommends) are spread across the chart, and the best seller, the Creta, sits 7th.</p></section>
     <div class="g2 mt">
       <section class="card" id="reality-agree"><h2>2 · Agree on good, disagree on best</h2><p class="hint">Models reviewed by two or more channels. + praise, 0 mixed, − negative or skipped.</p>
-        <div class="tw"><table><thead><tr><th>Model</th><th>MO</th><th>BT</th><th>AC</th><th></th></tr></thead><tbody>
-        ${A.rows.map(r => `<tr><td><button class="lnk" data-m="${r.id}">${esc(r.name)}</button></td>${['MO', 'BT', 'AC'].map(c => `<td class="sn s${r.s[c] ?? 'x'}">${r.s[c] == null ? '' : r.s[c] > 1 ? '++' : r.s[c] > 0 ? '+' : r.s[c] < 0 ? '−' : '0'}</td>`).join('')}<td><span class="st ${r.kind}">${r.kind}</span></td></tr>`).join('')}
+        <div class="tw"><table><thead><tr><th>Model</th>${CHS.map(c => `<th title="${CHN[c]}">${c}</th>`).join('')}<th></th></tr></thead><tbody>
+        ${A.rows.map(r => `<tr><td><button class="lnk" data-m="${r.id}">${esc(r.name)}</button></td>${CHS.map(c => `<td class="sn s${r.s[c] ?? 'x'}">${r.s[c] == null ? '' : r.s[c] > 1 ? '++' : r.s[c] > 0 ? '+' : r.s[c] < 0 ? '−' : '0'}</td>`).join('')}<td><span class="st ${r.kind}">${r.kind}</span></td></tr>`).join('')}
         </tbody></table></div>
         <h3>Top pick per segment</h3><div class="tw"><table><thead><tr><th>Segment</th><th>MotorOctane</th><th>Biturbo</th><th>Autocar</th></tr></thead><tbody>${A.picks.map(p => `<tr><td>${esc(p.seg)}</td><td>${esc(p.MO)}</td><td>${esc(p.BT)}</td><td>${esc(p.AC)}</td></tr>`).join('')}</tbody></table></div>
         <p class="blurb">All four clashes (Brezza, Slavia, Hyryder, Hycross) set Biturbo's reliability-and-service lens against MotorOctane's checklist. Which reviewer to follow matters at the "which one" stage. Try the <a href="#match">Match</a> tab.</p></section>
@@ -96,12 +97,14 @@ function reality() {
         <p class="blurb">A top Creta cost 1.58× the base in 2015; mid-size SUVs now run 1.76–1.90×. In real terms the base car got cheaper (see the story <a href="#story-real">Cars got cheaper</a>); the extra money goes on the upper variants.</p></section>
     </div>
     <div class="g2 mt">
-      <section class="card" id="reality-service"><h2>8 · Service: Biturbo vs the last survey</h2><p class="hint">J.D. Power India Customer Service Index (dealer service satisfaction). No edition after 2022 was found.</p>
+      <section class="card" id="reality-service"><h2>8 · Service: Biturbo vs the last survey</h2><p class="hint">J.D. Power India Customer Service Index (dealer service satisfaction). The 2023 edition is the latest found.</p>
         <div class="tw"><table><thead><tr><th>Year</th><th>Owners who bought</th><th>Top ranked</th></tr></thead><tbody>${RS.jdpower.map(r => `<tr><td>${esc(r.year)}</td><td>${esc(r.owners_purchased || '—')}</td><td>${esc([r.rank1, r.rank2, r.rank3].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>
-        <p class="blurb">Biturbo ranks Tata service last. The surveys disagree: Tata was 2nd in 2019 and joint 2nd in 2017. But the latest survey covers cars bought in 2019–21, before Tata's share rose from about 5% to 13.5%. Treat Biturbo's view as a plausible but untested opinion.</p></section>
+        <p class="blurb">Biturbo ranks Tata service last and Skoda near the bottom. The surveys disagree: Tata was 2nd in 2019 and joint 2nd in 2017, and Skoda was 2nd in 2023. But the latest survey covers cars bought in 2020–22, before Tata's share rose from about 5% to 13.5%. Treat Biturbo's view as a plausible but untested opinion.</p></section>
       <section class="card" id="reality-resale"><h2>9 · Resale: what five years costs</h2><p class="hint">Autocar India × Spinny Used Car Study 2026: 11,000+ sales across nine cities, measured against the original on-road price.</p>
         ${hbars(RS.resale.filter(r => r.dep_5yr_pct).map(r => ({ label: esc(r.segment), v: +r.dep_5yr_pct, text: `−${r.dep_1yr_pct}% · −${r.dep_3yr_pct}% · −${r.dep_5yr_pct}%`, note: `Best: ${esc(r.best)}${r.worst_or_note ? ' · ' + esc(r.worst_or_note) : ''}` })), { max: 50 })}
         <p class="blurb">Values lost after 1, 3 and 5 years. The market is gentler than the insurance IDV schedule (50% after 5 years). A reputation for reliability doesn't guarantee resale: the Honda City petrol manual is at about half after five years.</p></section>
+      ${(RS.prereg || []).length ? `<section class="card" id="reality-prereg"><h2>10 · Pre-registered tests</h2><p class="hint">Hypothesis, test and pass rule were committed before the code that computes them; Holm correction within each family. Recall counts come from SIAM's voluntary portal, where makers self-report: Tata lists no campaign since 2019 and Skoda-VW lists 61, so a low count can mean little reporting.</p>
+        <div class="tw"><table><thead><tr><th>Test</th><th>Claim</th><th>Result</th><th>Verdict</th></tr></thead><tbody>${RS.prereg.map(t => `<tr><td>${esc(t.id)}</td><td>${esc(t.claim)}</td><td class="count">${esc(t.stat)}</td><td><span class="st ${t.verdict === 'supported' ? 'hit' : t.verdict === 'rejected' ? 'miss' : 'unclear'}">${esc(t.verdict)}</span></td></tr>`).join('')}</tbody></table></div></section>` : ''}
     </div>`;
   scatterNewness($('#newness'));
 }

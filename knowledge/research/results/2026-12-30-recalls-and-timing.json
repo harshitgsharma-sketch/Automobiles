@@ -1,0 +1,736 @@
+{
+ "preregistration": "knowledge/research/preregistration/2026-12-30-recalls-and-timing.md",
+ "seed": 20261230,
+ "R1_recalls_cluster_by_brand": {
+  "stat_chi2": 1306.9,
+  "n_campaigns": 142,
+  "p": 2e-05,
+  "brands": [
+   {
+    "brand": "Honda",
+    "pv_retail_2019_2026": 475574,
+    "share_pct": 1.99,
+    "campaigns": 12,
+    "expected_campaigns": 2.9,
+    "vehicles_recalled": 218013,
+    "vehicles_per_1000_sold": 458.42,
+    "campaigns_per_100k_sold": 2.52
+   },
+   {
+    "brand": "Hyundai",
+    "pv_retail_2019_2026": 3386093,
+    "share_pct": 14.16,
+    "campaigns": 7,
+    "expected_campaigns": 20.8,
+    "vehicles_recalled": 32207,
+    "vehicles_per_1000_sold": 9.51,
+    "campaigns_per_100k_sold": 0.21
+   },
+   {
+    "brand": "Kia",
+    "pv_retail_2019_2026": 1408719,
+    "share_pct": 5.89,
+    "campaigns": 1,
+    "expected_campaigns": 8.7,
+    "vehicles_recalled": 1380,
+    "vehicles_per_1000_sold": 0.98,
+    "campaigns_per_100k_sold": 0.07
+   },
+   {
+    "brand": "Mahindra",
+    "pv_retail_2019_2026": 2526669,
+    "share_pct": 10.56,
+    "campaigns": 5,
+    "expected_campaigns": 15.5,
+    "vehicles_recalled": 50265,
+    "vehicles_per_1000_sold": 19.89,
+    "campaigns_per_100k_sold": 0.2
+   },
+   {
+    "brand": "Maruti Suzuki",
+    "pv_retail_2019_2026": 10093131,
+    "share_pct": 42.19,
+    "campaigns": 17,
+    "expected_campaigns": 62.0,
+    "vehicles_recalled": 509739,
+    "vehicles_per_1000_sold": 50.5,
+    "campaigns_per_100k_sold": 0.17
+   },
+   {
+    "brand": "Renault",
+    "pv_retail_2019_2026": 397419,
+    "share_pct": 1.66,
+    "campaigns": 1,
+    "expected_campaigns": 2.4,
+    "vehicles_recalled": 75305,
+    "vehicles_per_1000_sold": 189.49,
+    "campaigns_per_100k_sold": 0.25
+   },
+   {
+    "brand": "Skoda-VW",
+    "pv_retail_2019_2026": 499623,
+    "share_pct": 2.09,
+    "campaigns": 61,
+    "expected_campaigns": 3.1,
+    "vehicles_recalled": 228840,
+    "vehicles_per_1000_sold": 458.03,
+    "campaigns_per_100k_sold": 12.21
+   },
+   {
+    "brand": "Tata",
+    "pv_retail_2019_2026": 3002187,
+    "share_pct": 12.55,
+    "campaigns": 0,
+    "expected_campaigns": 18.5,
+    "vehicles_recalled": 0,
+    "vehicles_per_1000_sold": 0.0,
+    "campaigns_per_100k_sold": 0.0
+   },
+   {
+    "brand": "Toyota",
+    "pv_retail_2019_2026": 1314021,
+    "share_pct": 5.49,
+    "campaigns": 38,
+    "expected_campaigns": 8.1,
+    "vehicles_recalled": 56721,
+    "vehicles_per_1000_sold": 43.17,
+    "campaigns_per_100k_sold": 2.89
+   }
+  ],
+  "left_out_not_on_portal": [
+   "MG"
+  ],
+  "p_holm": 6e-05,
+  "verdict": "supported"
+ },
+ "R2_praise_predicts_fewer_recalls": {
+  "n": 45,
+  "n_recalled": 24,
+  "n_not_recalled": 21,
+  "mean_not_recalled": 1.024,
+  "mean_recalled": 0.812,
+  "diff": 0.211,
+  "p": 0.17653647,
+  "ci95": [
+   -0.211,
+   0.611
+  ],
+  "models": [
+   {
+    "id": "altok10",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 2.0,
+    "recalled": true
+   },
+   {
+    "id": "kwid",
+    "brand": "Renault",
+    "mean_sentiment": -1.0,
+    "recalled": false
+   },
+   {
+    "id": "tiago",
+    "brand": "Tata",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "wagonr",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "grandi10",
+    "brand": "Hyundai",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "swift",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 2.0,
+    "recalled": false
+   },
+   {
+    "id": "baleno",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 1.5,
+    "recalled": true
+   },
+   {
+    "id": "glanza",
+    "brand": "Toyota",
+    "mean_sentiment": 2.0,
+    "recalled": true
+   },
+   {
+    "id": "dzire",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "amaze",
+    "brand": "Honda",
+    "mean_sentiment": 2.0,
+    "recalled": true
+   },
+   {
+    "id": "exter",
+    "brand": "Hyundai",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "venue",
+    "brand": "Hyundai",
+    "mean_sentiment": 1.5,
+    "recalled": false
+   },
+   {
+    "id": "nexon",
+    "brand": "Tata",
+    "mean_sentiment": 2.0,
+    "recalled": false
+   },
+   {
+    "id": "brezza",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 0.5,
+    "recalled": true
+   },
+   {
+    "id": "xuv3xo",
+    "brand": "Mahindra",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "slavia",
+    "brand": "Skoda-VW",
+    "mean_sentiment": 0.0,
+    "recalled": true
+   },
+   {
+    "id": "virtus",
+    "brand": "Skoda-VW",
+    "mean_sentiment": -1.0,
+    "recalled": true
+   },
+   {
+    "id": "verna",
+    "brand": "Hyundai",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "city",
+    "brand": "Honda",
+    "mean_sentiment": 1.5,
+    "recalled": true
+   },
+   {
+    "id": "duster",
+    "brand": "Renault",
+    "mean_sentiment": 0.5,
+    "recalled": false
+   },
+   {
+    "id": "creta",
+    "brand": "Hyundai",
+    "mean_sentiment": 0.5,
+    "recalled": true
+   },
+   {
+    "id": "seltos",
+    "brand": "Kia",
+    "mean_sentiment": 1.333,
+    "recalled": false
+   },
+   {
+    "id": "grandvitara",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "hyryder",
+    "brand": "Toyota",
+    "mean_sentiment": 0.5,
+    "recalled": true
+   },
+   {
+    "id": "elevate",
+    "brand": "Honda",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "triber",
+    "brand": "Renault",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "carens",
+    "brand": "Kia",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "xl6",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "hycross",
+    "brand": "Toyota",
+    "mean_sentiment": 0.667,
+    "recalled": false
+   },
+   {
+    "id": "invicto",
+    "brand": "Maruti Suzuki",
+    "mean_sentiment": 0.0,
+    "recalled": false
+   },
+   {
+    "id": "safari",
+    "brand": "Tata",
+    "mean_sentiment": 1.5,
+    "recalled": false
+   },
+   {
+    "id": "xuv7xo",
+    "brand": "Mahindra",
+    "mean_sentiment": 2.0,
+    "recalled": false
+   },
+   {
+    "id": "harrier",
+    "brand": "Tata",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "alcazar",
+    "brand": "Hyundai",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "hilux",
+    "brand": "Toyota",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "fortuner",
+    "brand": "Toyota",
+    "mean_sentiment": 0.0,
+    "recalled": true
+   },
+   {
+    "id": "tiagoev",
+    "brand": "Tata",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "punchev",
+    "brand": "Tata",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "kodiaq",
+    "brand": "Skoda-VW",
+    "mean_sentiment": 1.0,
+    "recalled": false
+   },
+   {
+    "id": "camry",
+    "brand": "Toyota",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "gla",
+    "brand": "Mercedes-Benz",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "x1",
+    "brand": "BMW",
+    "mean_sentiment": 0.0,
+    "recalled": true
+   },
+   {
+    "id": "eclass",
+    "brand": "Mercedes-Benz",
+    "mean_sentiment": 1.0,
+    "recalled": true
+   },
+   {
+    "id": "gls",
+    "brand": "Mercedes-Benz",
+    "mean_sentiment": 0.0,
+    "recalled": true
+   },
+   {
+    "id": "7series",
+    "brand": "BMW",
+    "mean_sentiment": 0.0,
+    "recalled": true
+   }
+  ],
+  "excluded": [
+   [
+    "kylaq",
+    "launched 2025-02"
+   ],
+   [
+    "syros",
+    "launched 2025-02"
+   ],
+   [
+    "victoris",
+    "launched 2025-09"
+   ],
+   [
+    "sierra",
+    "launched 2025-11"
+   ],
+   [
+    "tharroxx",
+    "launched 2024-08"
+   ],
+   [
+    "cometev",
+    "maker not on the SIAM portal"
+   ],
+   [
+    "windsor",
+    "maker not on the SIAM portal"
+   ],
+   [
+    "curvvev",
+    "launched 2024-08"
+   ],
+   [
+    "sierraev",
+    "launched 2026-06"
+   ],
+   [
+    "be6",
+    "launched 2024-11"
+   ],
+   [
+    "harrierev",
+    "launched 2025-06"
+   ],
+   [
+    "xev9e",
+    "launched 2024-11"
+   ],
+   [
+    "q3",
+    "maker not on the SIAM portal"
+   ],
+   [
+    "q5",
+    "maker not on the SIAM portal"
+   ],
+   [
+    "defender",
+    "maker not on the SIAM portal"
+   ]
+  ],
+  "p_holm": 0.35307294,
+  "verdict": "rejected"
+ },
+ "R3_biturbo_service_rank_vs_recalls": {
+  "n": 7,
+  "rho": -0.236,
+  "p": 0.70952381,
+  "rho_campaign_rate": -0.4,
+  "pairs": [
+   {
+    "brand": "Toyota",
+    "biturbo_rank": 1,
+    "vehicles_per_1000_sold": 43.17
+   },
+   {
+    "brand": "Honda",
+    "biturbo_rank": 2,
+    "vehicles_per_1000_sold": 458.42
+   },
+   {
+    "brand": "Hyundai",
+    "biturbo_rank": 3.5,
+    "vehicles_per_1000_sold": 9.51
+   },
+   {
+    "brand": "Maruti Suzuki",
+    "biturbo_rank": 3.5,
+    "vehicles_per_1000_sold": 50.5
+   },
+   {
+    "brand": "Renault",
+    "biturbo_rank": 5.5,
+    "vehicles_per_1000_sold": 189.49
+   },
+   {
+    "brand": "Skoda-VW",
+    "biturbo_rank": 5.5,
+    "vehicles_per_1000_sold": 458.03
+   },
+   {
+    "brand": "Tata",
+    "biturbo_rank": 7,
+    "vehicles_per_1000_sold": 0.0
+   }
+  ],
+  "p_holm": 0.70952381,
+  "verdict": "rejected"
+ },
+ "recall_areas_2019_2026": {
+  "fuel/engine": 93,
+  "airbag/restraint": 73,
+  "electrical/software": 61,
+  "body/other": 42,
+  "steering/suspension": 24,
+  "brakes": 18,
+  "unknown": 5
+ },
+ "T1_december_offers_bigger": {
+  "n_pairs": 16,
+  "skipped_no_start_price": [
+   "Kia Carens Clavis EV",
+   "Kia Carnival"
+  ],
+  "pairs": [
+   {
+    "model": "Hyundai Creta Electric",
+    "dec_pct": 4.72,
+    "other_mean_pct": 3.89,
+    "months": 2
+   },
+   {
+    "model": "Hyundai Creta N Line",
+    "dec_pct": 6.73,
+    "other_mean_pct": 3.46,
+    "months": 3
+   },
+   {
+    "model": "Hyundai Creta petrol",
+    "dec_pct": 9.58,
+    "other_mean_pct": 5.32,
+    "months": 3
+   },
+   {
+    "model": "Hyundai Venue",
+    "dec_pct": 2.52,
+    "other_mean_pct": 1.47,
+    "months": 3
+   },
+   {
+    "model": "Kia Seltos",
+    "dec_pct": 3.64,
+    "other_mean_pct": 4.5,
+    "months": 2
+   },
+   {
+    "model": "Kia Sonet",
+    "dec_pct": 6.26,
+    "other_mean_pct": 8.2,
+    "months": 2
+   },
+   {
+    "model": "Kia Syros",
+    "dec_pct": 6.32,
+    "other_mean_pct": 9.2,
+    "months": 2
+   },
+   {
+    "model": "Tata Curvv",
+    "dec_pct": 12.5,
+    "other_mean_pct": 6.5,
+    "months": 4
+   },
+   {
+    "model": "Tata Curvv EV",
+    "dec_pct": 19.14,
+    "other_mean_pct": 19.14,
+    "months": 1
+   },
+   {
+    "model": "Tata Harrier EV",
+    "dec_pct": 13.77,
+    "other_mean_pct": 12.62,
+    "months": 1
+   },
+   {
+    "model": "Tata Harrier diesel",
+    "dec_pct": 6.43,
+    "other_mean_pct": 4.82,
+    "months": 4
+   },
+   {
+    "model": "Tata Nexon",
+    "dec_pct": 12.08,
+    "other_mean_pct": 7.55,
+    "months": 4
+   },
+   {
+    "model": "Tata Nexon EV",
+    "dec_pct": 4.8,
+    "other_mean_pct": 3.6,
+    "months": 1
+   },
+   {
+    "model": "Tata Punch EV",
+    "dec_pct": 14.81,
+    "other_mean_pct": 14.81,
+    "months": 1
+   },
+   {
+    "model": "Tata Sierra",
+    "dec_pct": 10.44,
+    "other_mean_pct": 2.61,
+    "months": 1
+   },
+   {
+    "model": "Tata Tiago EV",
+    "dec_pct": 20.74,
+    "other_mean_pct": 20.74,
+    "months": 1
+   }
+  ],
+  "mean_diff_pct_points": 1.63,
+  "median_diff": 1.1,
+  "p": 0.01879883,
+  "n_december_bigger": 10,
+  "p_holm": 0.03759766,
+  "verdict": "supported"
+ },
+ "T2_prices_rise_in_january": {
+  "n_mentions": 29,
+  "n_january": 4,
+  "share_january": 0.138,
+  "p": 0.21916606,
+  "by_month": {
+   "1": 4,
+   "2": 1,
+   "3": 2,
+   "4": 1,
+   "5": 0,
+   "6": 4,
+   "7": 2,
+   "8": 3,
+   "9": 1,
+   "10": 3,
+   "11": 4,
+   "12": 4
+  },
+  "january_most_common": true,
+  "months_tied_top": [
+   1,
+   6,
+   11,
+   12
+  ],
+  "p_holm": 0.21916606,
+  "verdict": "rejected"
+ },
+ "T3_discount_before_replacement": {
+  "n_flagged": 1,
+  "flagged": [
+   "VW Tiguan R-Line"
+  ],
+  "n_flagged_with_pct": 0,
+  "median_others_pct": 6.7,
+  "p": null,
+  "verdict": "untestable",
+  "reason": "1 flagged model(s) (0 with a start price); the pre-registration needs 4"
+ },
+ "T4_december_registration_resale": {
+  "segment_slope_pct_per_year": {
+   "Compact SUV": 4.61,
+   "Midsize SUV": 4.3
+  },
+  "rows": [
+   {
+    "model": "Tata Curvv",
+    "segment": "Midsize SUV",
+    "dec_benefit_pct": 12.5,
+    "penalty_worst_pct": 4.3,
+    "penalty_half_pct": 2.15
+   },
+   {
+    "model": "Hyundai Creta N Line",
+    "segment": "Midsize SUV",
+    "dec_benefit_pct": 6.7,
+    "penalty_worst_pct": 4.3,
+    "penalty_half_pct": 2.15
+   },
+   {
+    "model": "Tata Sierra",
+    "segment": "Midsize SUV",
+    "dec_benefit_pct": 10.4,
+    "penalty_worst_pct": 4.3,
+    "penalty_half_pct": 2.15
+   },
+   {
+    "model": "Hyundai Creta petrol",
+    "segment": "Midsize SUV",
+    "dec_benefit_pct": 9.6,
+    "penalty_worst_pct": 4.3,
+    "penalty_half_pct": 2.15
+   },
+   {
+    "model": "Tata Nexon",
+    "segment": "Compact SUV",
+    "dec_benefit_pct": 12.1,
+    "penalty_worst_pct": 4.61,
+    "penalty_half_pct": 2.3
+   },
+   {
+    "model": "Kia Syros",
+    "segment": "Compact SUV",
+    "dec_benefit_pct": 6.3,
+    "penalty_worst_pct": 4.61,
+    "penalty_half_pct": 2.3
+   },
+   {
+    "model": "Kia Sonet",
+    "segment": "Compact SUV",
+    "dec_benefit_pct": 6.3,
+    "penalty_worst_pct": 4.61,
+    "penalty_half_pct": 2.3
+   },
+   {
+    "model": "Kia Seltos",
+    "segment": "Midsize SUV",
+    "dec_benefit_pct": 3.6,
+    "penalty_worst_pct": 4.3,
+    "penalty_half_pct": 2.15
+   },
+   {
+    "model": "Hyundai Venue",
+    "segment": "Compact SUV",
+    "dec_benefit_pct": 2.5,
+    "penalty_worst_pct": 4.61,
+    "penalty_half_pct": 2.3
+   }
+  ],
+  "median_december_benefit_pct": 6.7,
+  "median_penalty_worst_pct": 4.3,
+  "median_penalty_half_pct": 2.15,
+  "verdict": "rejected",
+  "note": "penalty is % of the original on-road price, benefit % of the ex-showroom start price; on-road is higher, so the penalty in ex-showroom terms is somewhat larger than shown"
+ }
+}
