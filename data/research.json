@@ -3069,14 +3069,15 @@
    "claim": "A larger, three-row Renault Duster comes to India in 2026",
    "horizon": "2026",
    "check_by": "2026-12-31",
-   "status": "open",
+   "status": "miss",
    "evidence": "a larger Duster is also coming this year",
    "kind": "explicit",
    "boldness": "medium",
    "checked": "",
-   "result": "",
-   "result_source": "",
-   "id": "AP-0020"
+   "result": "settled by hand: no India launch of a three-row Duster (Renault Boreal) by 31 Dec 2026",
+   "result_source": "https://www.carwale.com/renault-cars/boreal-bigster/",
+   "id": "AP-0020",
+   "graded_by": "hand"
   },
   {
    "date": "2026-05",
@@ -3282,9 +3283,9 @@
    "clashes": [],
    "pred": {
     "hit": 5,
-    "miss": 1,
+    "miss": 2,
     "partial": 1,
-    "open": 1,
+    "open": 0,
     "unclear": 0
    }
   },

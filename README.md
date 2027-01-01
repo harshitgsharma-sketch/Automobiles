@@ -2,7 +2,7 @@
 
 > **Part 4 of 6 · [Is it actually true?](https://github.com/harshitgsharma-sketch)**, a series that tests popular beliefs with public data. ← [Asset-Classes](https://github.com/harshitgsharma-sketch/Asset-Classes) · [Ayurveda](https://github.com/harshitgsharma-sketch/Ayurveda) →
 
-**In one line:** car reviewers' dated predictions came true 14 times and missed twice (4 are still open). But their comparison rankings mostly follow how new a car is, so pick a reviewer whose priorities match yours.
+**In one line:** car reviewers' dated predictions came true 14 times and missed 3 times (3 are still open). But their comparison rankings mostly follow how new a car is, so pick a reviewer whose priorities match yours.
 
 **Like you're 10:** it's a ladder with every car in India on it, cheapest at the bottom, priciest at the top. For each car you can see what YouTube reviewers said, and we check the reviewers like you'd check a weather forecaster: by looking at whether their past forecasts came true.
 

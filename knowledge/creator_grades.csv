@@ -18,6 +18,6 @@ automobiles:AP-0016,Autocar India,Skoda Kushaq,2026-01,0,1,2026-01,graded,,"even
 automobiles:AP-0017,Autocar India,Kia Sorento,2026-01,0,12,2026-12,not graded: partial,,"event or figure named in the claim, checked by hand",
 automobiles:AP-0018,Autocar India,MG Majestor,2026-01,0,12,2026-12,graded,,"event or figure named in the claim, checked by hand",1
 automobiles:AP-0019,Autocar India,Honda Elevate,2026-01,0,12,2026-12,graded,,"event or figure named in the claim, checked by hand",1
-automobiles:AP-0020,Autocar India,Renault Duster (three-row),2026-01,0,12,2026-12,pending,,"event or figure named in the claim, checked by hand",
+automobiles:AP-0020,Autocar India,Renault Duster (three-row),2026-01,0,12,2026-12,graded,,"event or figure named in the claim, checked by hand",0
 automobiles:AP-0021,Biturbo Media,Hyundai,2026-05,1,14,2027-06,pending,,oem_rank (PV|HYUNDAI),
 automobiles:AP-0022,Biturbo Media,Hyundai Bayon,2026-05,-1,11,2027-03,pending,,"event or figure named in the claim, checked by hand",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "channels": {
   "MO": {
    "name": "MotorOctane",
@@ -246,7 +246,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -263,7 +263,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -289,7 +289,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -314,7 +314,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -340,7 +340,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cars24.com/article/cheapest-cars-in-india/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -357,7 +357,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -383,7 +383,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -399,7 +399,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -425,7 +425,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -459,7 +459,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.autocarindia.com/auto-features/2026-maruti-baleno-vs-rivals-price-specifications-compared-441032",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -493,7 +493,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -509,7 +509,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -527,7 +527,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -553,7 +553,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -570,7 +570,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -596,7 +596,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -629,7 +629,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -646,7 +646,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -663,7 +663,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -689,7 +689,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -705,7 +705,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -722,7 +722,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -739,7 +739,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -774,7 +774,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -810,7 +810,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -827,7 +827,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/hyundai/creta",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -856,7 +856,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.drivespark.com/four-wheelers/2026/2026-maruti-suzuki-brezza-facelift-launched-at-rs-7-40-lakh-specs-features-images-087791.html",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -900,7 +900,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.timesbull.com/auto/best-compact-suvs-under-rs-15-lakh-in-india-2026-nexon-brezza-venue-more-720084.html",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -937,7 +937,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -973,7 +973,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1006,7 +1006,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1031,7 +1031,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1056,7 +1056,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.autocarindia.com/car-news/2026-honda-city-launched-at-rs-12-lakh-439789",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1090,7 +1090,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.rushlane.com/amp/new-renault-duster-launch-price-rs-10-49-lakh-12542041.html",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1134,7 +1134,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1151,7 +1151,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1196,7 +1196,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/hyundai/creta",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1240,7 +1240,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.autocarindia.com/car-news/new-kia-seltos-launched-at-rs-1099-lakh-438710",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1284,7 +1284,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1313,7 +1313,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1350,7 +1350,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.autocarindia.com/car-news-amp/skoda-launches-kushaq-facelift-at-rs-10-69-lakh-439233",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1366,7 +1366,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1382,7 +1382,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1426,7 +1426,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.godigit.com/car-guides/best-suv-cars-under-20-lakh-in-india",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1469,7 +1469,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1496,7 +1496,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1513,7 +1513,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1530,7 +1530,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1558,7 +1558,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1586,7 +1586,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1630,7 +1630,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Hybrid"
@@ -1657,7 +1657,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1693,7 +1693,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1710,7 +1710,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1736,7 +1736,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1764,7 +1764,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1781,7 +1781,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carwale.com/new/7-seater-cars/",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1809,7 +1809,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1826,7 +1826,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -1842,7 +1842,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1868,7 +1868,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Diesel"
@@ -1884,7 +1884,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Diesel"
@@ -1909,7 +1909,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.autocarindia.com/cars/toyota/fortuner/price-in-mumbai",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -1937,7 +1937,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Diesel"
@@ -1953,7 +1953,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -1980,7 +1980,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2007,7 +2007,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2034,7 +2034,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2050,7 +2050,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2077,7 +2077,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2093,7 +2093,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2128,7 +2128,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2144,7 +2144,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2171,7 +2171,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2198,7 +2198,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2223,7 +2223,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.zigwheels.com/newcars/electric-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "EV"
@@ -2258,7 +2258,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2285,7 +2285,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2312,7 +2312,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2328,7 +2328,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Hybrid"
@@ -2353,7 +2353,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2379,7 +2379,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2406,7 +2406,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2423,7 +2423,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2440,7 +2440,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2456,7 +2456,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2483,7 +2483,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2500,7 +2500,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2516,7 +2516,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2533,7 +2533,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2561,7 +2561,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2578,7 +2578,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2594,7 +2594,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2611,7 +2611,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2637,7 +2637,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2654,7 +2654,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2671,7 +2671,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.carbike360.com/cars/best-luxury-cars",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2688,7 +2688,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2705,7 +2705,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2733,7 +2733,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2761,7 +2761,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2777,7 +2777,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2794,7 +2794,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2811,7 +2811,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2827,7 +2827,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2843,7 +2843,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
@@ -2859,7 +2859,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2876,7 +2876,7 @@
    "p": "e",
    "price_as_of": "2026-12-14",
    "price_src": "",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol",
@@ -2893,7 +2893,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Hybrid"
@@ -2909,7 +2909,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Hybrid"
@@ -2925,7 +2925,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Hybrid"
@@ -2941,7 +2941,7 @@
    "p": "l",
    "price_as_of": "2026-12-14",
    "price_src": "https://www.cardekho.com/new-cars+above-1-crore",
-   "price_age_days": 16,
+   "price_age_days": 18,
    "price_stale": false,
    "fuels": [
     "Petrol"
